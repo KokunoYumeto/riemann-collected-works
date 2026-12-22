@@ -1,0 +1,198 @@
+% Compilable reading copy of Riemann's works. Run pdfLaTeX twice.
+\documentclass[11pt,leqno]{article}
+\usepackage[a4paper,left=20.5mm,right=20.5mm,top=17.5mm,bottom=17.5mm]{geometry}
+\usepackage{pict2e}
+\input{werke_macros.tex}
+\usepackage[LGR,T1]{fontenc}
+\usepackage{textalpha}
+\usepackage[ngerman,french,italian,latin,english,shorthands=off]{babel}
+\usepackage{xcolor,booktabs}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\definecolor{Reading}{HTML}{A04119}
+\usepackage[unicode,bookmarksopen=true,bookmarksopenlevel=0,hidelinks,plainpages=false,pdfpagelabels,hypertexnames=false,hyperfootnotes=false,pdfpagemode=UseOutlines]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Bernhard Riemann, Collected Mathematical Works and Scientific Remains. AI-transcribed original texts and English AI translation},
+ pdfsubject={The 1892 collection, the 1902 supplements and selections from the 1898 French edition. Reading copy. Generated under the coordination of Floris Alderliefste.},
+ pdfauthor={Bernhard Riemann, with the contributions of Richard Dedekind, Heinrich Weber, Max Noether, Wilhelm Wirtinger, Charles Hermite, Felix Klein, Léonce Laugel and the other contributors credited in the text},
+ pdfcreator={pdfLaTeX},pdfdisplaydoctitle=true,pdfstartview=FitH}
+% Preserve explicit reading links. Give automatic page and display anchors a volume-specific name.
+\renewcommand*{\HyperDestNameFilter}[1]{\ifnum\pdfmatch{^(AMS[.]|page[.]|Doc-Start)}{#1}>0 rie-auto-\fi#1}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{1.55em}
+\setlength{\emergencystretch}{2em}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Book}[3]{\hypertarget{#1}{}\bookmark[dest=#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .45pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[100]{#1}}}
+\newcommand{\Banner}[2]{\noindent\Series{#1}\par\vspace{7pt}\noindent{\huge\color{Ink}#2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\SectionLine}[1]{\par\addvspace{10pt}\noindent{\sffamily\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\renewcommand{\SourceUncertain}[2]{{\color{Reading}\if\relax\detokenize{#1}\relax\textnormal{[?]}\else#1\fi}}
+\colorlet{FlowBlue}{Sea}\colorlet{FlowInk}{Ink}\colorlet{FlowRule}{Hairline}
+\input{flow.tex}
+\newcommand{\PageRow}[3]{\noindent\makebox[.113\linewidth][l]{\color{Ochre}\sffamily\small #1}%
+ \parbox[t]{.665\linewidth}{\raggedright\Go{rie-en-#2}{#3}}\hfill
+ \makebox[.092\linewidth][r]{\Go{rie-orig-#2}{\PageFor{rie-orig-#2}}}\makebox[.097\linewidth][r]{\Go{rie-en-#2}{\PageFor{rie-en-#2}}}\par\vspace{6pt}}
+\newcommand{\TopRow}{\par\noindent{\footnotesize\color{Ink}\sffamily\bfseries ITEM\hfill ORIGINAL\hspace{13pt} ENGLISH}\par\smallskip\Rule\medskip}
+\newcommand{\IndexBottom}{\par\vfill\Rule\medskip\noindent{\small\sffamily\Go{rie-title}{Title}\quad\Go{rie-contents}{Works I--XVII}\quad\Go{rie-rest}{Works XVIII--XXXI}\quad\Go{rie-more}{Supplements and French texts}\hfill\thepage\par}}
+\begin{document}
+
+
+\Book{rie-title}{0}{Bernhard Riemann}
+\noindent\Series{BILINGUAL READING COPY}\hfill{\small\sffamily\color{Sea}1892\quad 1898\quad 1902}
+\vspace*{16mm}
+\par\noindent{\LARGE\color{Ink}Bernhard Riemann}\par
+\vspace{6mm}
+\noindent{\fontsize{31}{36}\selectfont\color{Ink}Collected Mathematical Works\\and Scientific Remains\par}
+\vspace{8mm}\Rule\vspace{6mm}
+\noindent{\large Edited by Heinrich Weber with the collaboration of Richard Dedekind\par}
+\smallskip
+\noindent{\large Supplements edited by Max Noether and Wilhelm Wirtinger\par}
+\par\medskip
+\noindent With Charles Hermite's preface and Félix Klein's address from L.~Laugel's French edition, and an extract from his translation of paper VI.
+\par\vspace{13mm}
+\begingroup
+\newcommand{\ReadingChoice}[4]{%
+  \par\vskip 12pt\noindent
+  \Go{#1}{\hbox to\linewidth{%
+    \vbox{\hbox{\fontsize{21}{25}\selectfont #2}%
+          \kern 5pt\hbox{\large\color{Ink}#3}}%
+    \hfil\raisebox{10pt}{\large\sffamily PDF p.~#4\enspace{\Large\(\longrightarrow\)}}}}%
+  \par\vskip 12pt\Rule}
+\noindent\Series{READ THE TEXTS}\par\vskip 7pt\Rule
+\ReadingChoice{rie-orig-R-0007}{AI-transcribed original texts}
+  {German, Italian, Latin and French}{\PageFor{rie-orig-R-0007}}
+\ReadingChoice{rie-en-R-0007}{English translations}
+  {AI translations of the collected works, supplements and French selections}
+  {\PageFor{rie-en-R-0007}}
+\vskip 12pt
+\noindent Select a printed page number in the margin to switch languages at that passage.\par
+\vspace{10mm}
+\noindent\begin{minipage}[t]{.56\linewidth}
+\Series{CONTENTS}\par\vspace{7pt}
+\large\raggedright
+\Go{rie-contents}{Papers I--XVII}\par\smallskip
+\Go{rie-rest}{Papers XVIII--XXXI and appendices}\par\smallskip
+\Go{rie-more}{Supplements and French texts}
+\end{minipage}\hfill
+\begin{minipage}[t]{.40\linewidth}
+\Series{EDITORIAL APPENDIX}\par\vspace{7pt}
+\large\raggedright
+\Go{rie-notation}{Notation}\par\smallskip
+\Go{rie-terms}{Glossary}\par\smallskip
+\Go{app-R-bib}{English references}\par\smallskip
+\Go{rie-sources}{Sources and readings}
+\end{minipage}\par
+\endgroup
+\vfill
+\Rule\medskip
+\begingroup\small\noindent
+This reading copy preserves the printed numbering and the editors' notes. \textcolor{Reading}{Russet type} marks a provisional reading. The English translation and the transcription await further comparison with the printed editions.\par\medskip
+\noindent Generated under the coordination of Floris Alderliefste.\par
+\endgroup\clearpage
+
+\Book{rie-contents}{0}{Papers I to XVII}\Banner{COLLECTED WORKS}{Papers I to XVII}
+\noindent The columns give PDF pages. The original folios remain in the texts. Each subject heading opens the English text. Notes follow the papers in the order of the printed volume.\par\medskip
+\TopRow
+\PageRow{}{R-0006}{Frontispiece and signature}
+\PageRow{}{R-0007}{Title of the second edition}
+\PageRow{}{R-0009}{Preface to the first edition}
+\PageRow{}{R-0012}{Preface to the second edition}
+\PageRow{}{R-0014}{Contents of the German volume}
+\PageRow{I}{R-0019}{Functions of a complex variable}
+\PageRow{II}{R-0065}{The distribution of electrostatic charge}
+\PageRow{III}{R-0071}{Nobili's coloured rings}
+\PageRow{IV}{R-0083}{The Gaussian hypergeometric series}
+\PageRow{V}{R-0100}{Riemann's notice of paper IV}
+\PageRow{VI}{R-0104}{Theory of Abelian functions}
+\PageRow{VII}{R-0161}{On the number of primes less than a given magnitude}
+\PageRow{VIII}{R-0172}{The propagation of plane air waves of finite amplitude}
+\PageRow{IX}{R-0192}{Riemann's notice of paper VIII}
+\PageRow{X}{R-0198}{The motion of a homogeneous fluid ellipsoid}
+\PageRow{XI}{R-0228}{The vanishing of the theta functions}
+\PageRow{XII}{R-0243}{Representation by a trigonometric series}
+\PageRow{XIII}{R-0288}{The hypotheses underlying geometry}
+\PageRow{XIV}{R-0304}{A contribution to electrodynamics}
+\PageRow{XV}{R-0310}{Periods of a single-valued function}
+\PageRow{XVI}{R-0314}{Letter to Enrico Betti}
+\PageRow{XVII}{R-0317}{The surface of least area with a given boundary}
+\IndexBottom\clearpage\normalfont\normalsize
+\Book{rie-rest}{0}{Papers XVIII to XXXI and appendices}\Banner{COLLECTED WORKS}{Papers XVIII to XXXI and appendices}
+\TopRow
+\PageRow{XVIII}{R-0354}{The mechanics of the ear}
+\PageRow{XIX}{R-0369}{Integration and differentiation}
+\PageRow{XX}{R-0383}{Residual charge in electrical condensers}
+\PageRow{XXI}{R-0395}{Linear differential equations with algebraic coefficients}
+\PageRow{XXII}{R-0407}{On families of isothermal curves}
+\PageRow{XXIII}{R-0440}{A continued fraction for a quotient of hypergeometric series}
+\PageRow{XXIV}{R-0447}{The potential of a ring}
+\PageRow{XXV}{R-0453}{The propagation of heat in an ellipsoid}
+\PageRow{XXVI}{R-0456}{Electricity on cylinders and conformal mapping}
+\PageRow{XXVII}{R-0461}{Surfaces of least area}
+\PageRow{XXVIII}{R-0471}{Limiting cases of elliptic modular functions}
+\PageRow{Note}{R-0482}{Richard Dedekind on the preceding fragments}
+\PageRow{XXIX}{R-0495}{A fragment on analysis situs}
+\PageRow{XXX}{R-0499}{Convergence of the multiple theta series}
+\PageRow{XXXI}{R-0503}{On the theory of Abelian functions}
+\PageRow{}{R-0521}{Philosophical fragments}
+\PageRow{A. I}{R-0525}{Psychology and metaphysics}
+\PageRow{A. II}{R-0537}{Theory of knowledge}
+\PageRow{A. III}{R-0542}{Natural philosophy}
+\PageRow{}{R-0555}{The life of Bernhard Riemann, by Richard Dedekind}
+\bigskip\SectionLine{Notes in the German volume}\noindent \Go{rie-en-R-0062}{I}\quad \Go{rie-en-R-0079}{III}\quad \Go{rie-en-R-0102}{IV}\quad \Go{rie-en-R-0159}{VI}\quad \Go{rie-en-R-0170}{VII}\quad \Go{rie-en-R-0195}{VIII}\quad \Go{rie-en-R-0282}{XII}\quad \Go{rie-en-R-0350}{XVII}\quad \Go{rie-en-R-0421}{XXII}\par
+\IndexBottom\clearpage\normalfont\normalsize
+\Book{rie-more}{0}{Supplements and French texts}\Banner{ADDITIONAL TEXTS}{Supplements and French texts}
+\SectionLine{Leipzig, 1902\quad Nachträge}
+\TopRow
+\PageRow{}{N-0575}{Title and imprint}
+\PageRow{}{N-0577}{Preface by Max Noether and Wilhelm Wirtinger}
+\PageRow{}{N-0581}{Contents of the supplements}
+\PageRow{I}{N-0583}{Lectures on integrals of algebraic differentials}
+\PageRow{II}{N-0649}{Integrals at a branch point}
+\PageRow{III}{N-0651}{Lectures on the hypergeometric series}
+\PageRow{IV}{N-0677}{Mathematical notes A to G}
+\PageRow{V}{N-0691}{Reports on the papers and lectures}
+\bigskip\SectionLine{Paris, 1898\quad Selections from the Œuvres mathématiques}
+\TopRow
+\PageRow{}{F-0006}{Half-title, imprint and title}
+\PageRow{}{F-0010}{Dedication}
+\PageRow{}{F-0012}{Preface by Charles Hermite}
+\PageRow{}{F-0018}{Félix Klein on Riemann and modern mathematics}
+\PageRow{VI}{F-0166}{Theory of Abelian functions, extract on pp. 125--128}
+\bigskip
+\SectionLine{Reading across the editions}
+\noindent The supplements have their own item numbers and pagination. The French opening texts include the dedication, Hermite's preface on pp.~VII--XI and Klein's address on pp.~XIII--XXXV. For comparison with paper VI, the selection also gives pp.~125--128 of L.~Laugel's translation. The extract begins and ends within the argument.\par
+\SectionLine{Editorial appendix}
+\noindent\Go{rie-notation}{Notation}\quad\Go{rie-terms}{Glossary}\quad\Go{app-R-bib}{English references}\quad\Go{rie-sources}{Sources and readings}\par
+\IndexBottom\clearpage\normalfont\normalsize
+\input{orig}
+\input{en}
+\input{appendix}
+\clearpage\normalfont\normalsize
+\Book{rie-sources}{0}{Sources and readings}\Banner{EDITORIAL APPENDIX}{Sources and readings}
+\SectionLine{The Leipzig editions}
+\noindent Bernhard Riemann, \emph{Gesammelte mathematische Werke und wissenschaftlicher Nachlass}, second edition, revised by Heinrich Weber with the collaboration of Richard Dedekind (Leipzig, B.~G. Teubner, 1892). Dedekind wrote the explanations of paper XXVIII and the biographical sketch. The frontispiece reproduces the portrait and signature in the University of Toronto copy.\par
+\medskip
+\noindent\emph{Nachträge}, edited by Max Noether and Wilhelm Wirtinger (Leipzig, B.~G. Teubner, 1902). The preface identifies the editors' respective contributions to the arrangement of the manuscripts and lecture notes. The papers retain their own signatures.\par
+\medskip
+\noindent\href{https://archive.org/details/gesammeltemathem00riemuoft}{\textcolor{Sea}{University of Toronto copy, including the supplements}}\par
+\noindent For comparison, see the copies at \href{https://archive.org/details/bernhardriemann00riemgoog}{\textcolor{Sea}{Michigan (1892)}} and \href{https://archive.org/details/bernhardriemann01riemgoog}{\textcolor{Sea}{Stanford (1892 and 1902)}}.
+\SectionLine{The Paris edition}
+\noindent \emph{Œuvres mathématiques de Riemann}, translated by Léonce Laugel (Paris, Gauthier-Villars et fils, 1898). The opening texts and the extract from paper VI follow the University of Michigan copy. Laugel's own note on p.~128 bears his initials. Charles Hermite wrote the preface. Félix Klein delivered the address in Vienna on 27 September 1894. The English rendering of the address follows its French text.
+\SectionLine{Printed readings}
+\noindent A printed formula and its surrounding words belong together. The translation retains the notation of each printing, including the editors' brackets, numbered displays and signed annotations. The glossary gives local senses of terms. The colours of the links distinguish navigation from \textcolor{Reading}{provisional readings} of the print. The two texts retain the same reading wherever the print is uncertain.\par
+\SectionLine{Transcription and translation}
+\noindent The AI transcription was made with Claude Opus 5.5 at extra-high effort. The English AI translation was made with GPT-6.2 Sol at reasoning effort ultra. GPT-6.3 Astra at maximum reasoning effort compared selected passages with the scans, translated the restored passages and prepared the bilingual reader. Separate GPT-6.2 Sol sessions compared the two languages. The print comparisons are selective.
+\SectionLine{Translation and source files}
+\noindent The source files record the edition, scan position, item and printed page at each margin number. Use the printed page in the third column of the glossary to compare passages. The editable source includes a guide to translating the \LaTeX{} and a register of the printed notation.\par
+\SectionLine{Rights}
+\noindent This edition draws on the public-domain printings of 1892, 1898 and 1902. The historical texts retain their original attribution. Any rights we hold in the new AI transcription, English translation and editorial material are dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{\textcolor{Sea}{CC0 1.0}}.\par
+\IndexBottom
+\end{document}

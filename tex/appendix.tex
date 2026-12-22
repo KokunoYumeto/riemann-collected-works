@@ -1,0 +1,623 @@
+
+% The source and target columns have distinct destinations in bilingual copies.
+\clearpage\begingroup\normalfont\normalsize\pagestyle{empty}
+\definecolor{AppInk}{HTML}{1E3546}\definecolor{AppTeal}{HTML}{185964}\definecolor{AppRed}{HTML}{88471F}
+\definecolor{AppLine}{HTML}{A8BBC0}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\setlength{\emergencystretch}{2em}
+\newcommand{\ApGo}[2]{\hyperlink{#1}{\textcolor{AppTeal}{#2}}}
+\newcommand{\ApRule}{{\color{AppLine}\hrule height .48pt}}
+\newbox\AppSheet
+\newcommand{\ApBegin}[4]{\clearpage\thispagestyle{empty}\hypertarget{#1}{}%
+\bookmark[dest=#1,level=#2]{#3}\noindent{\small\sffamily\bfseries\color{AppRed}EDITORIAL APPENDIX\hfill #4}\par
+\vspace{7pt}{\LARGE\color{AppInk}#3\par}\vspace{9pt}\ApRule\vspace{9pt}}
+\newcommand{\ApStart}{\setbox\AppSheet=\vbox\bgroup\hsize=\linewidth\raggedright}
+\newcommand{\ApFinish}[1]{\par\egroup
+\typeout{APPSIZE #1 \the\dimexpr\ht\AppSheet+\dp\AppSheet\relax\space IN \the\textheight}%
+\ifdim\dimexpr\ht\AppSheet+\dp\AppSheet\relax>\dimexpr\textheight-116pt\relax
+\hbox to\linewidth{\hfil\resizebox*{!}{\dimexpr\textheight-116pt\relax}{\box\AppSheet}\hfil}%
+\else\unvbox\AppSheet\fi\par\vfill\ApRule\medskip\noindent{\small\sffamily \ApGo{rie-title}{Title}\quad\ApGo{rie-notation}{Notation}\quad\ApGo{rie-terms}{Glossary}\quad\ApGo{app-R-bib}{English references}\quad\ApGo{rie-sources}{Sources}\hfill\thepage\par}\clearpage}
+\newcommand{\ApCol}[2]{\parbox[t]{#1\linewidth}{\raggedright\strut#2\strut}}
+\newcommand{\ApCols}[4]{\noindent\ApCol{.345}{#1}\hfill\ApCol{.348}{#2}\hfill\ApCol{.172}{#3}\hfill\ApCol{.081}{\raggedleft#4}\par}
+\newcommand{\ApLabel}{\ApStart\fontsize{10.5}{12.7}\selectfont
+{\sffamily\bfseries\footnotesize\color{AppInk}\ApCols{Source expression}{English rendering}{Print}{Ref.}}\vspace{4pt}\ApRule\medskip}
+\newcommand{\ApItem}[8]{\noindent\ApCols{\hypertarget{app-R-term-#1}{}\ApGo{#2}{#3}}{\ApGo{#4}{#5}}{\footnotesize #6}{\sffamily\small\ApGo{app-R-ref-#7}{[#7]}}%
+\if\relax\detokenize{#8}\relax\else\nobreak\noindent{\footnotesize\color{AppInk}\itshape #8\par}\fi\vspace{6.5pt}}
+\newcommand{\ApBib}[4]{\par\noindent\ApCol{.082}{\hypertarget{app-R-ref-#1}{}{\sffamily\small\ApGo{app-R-term-#4}{[#1]}}}\hfill
+ \ApCol{.91}{#2\enspace\href{#3}{\textcolor{AppTeal}{\footnotesize\sffamily Source}}}\par\vspace{9pt}}
+
+\newcommand{\SignLine}[4]{\par\noindent\ApCol{.194}{\ApGo{rie-orig-#1}{\small\sffamily #2}}\hfill
+ \ApCol{.216}{\ApGo{rie-en-#1}{\(\displaystyle #3\)}}\hfill\ApCol{.565}{#4}\par\vspace{11pt}}
+\ApBegin{rie-notation}{0}{Reading the notation}{Riemann\enspace / \enspace 1 of 2}
+\ApStart
+\noindent The first column opens the AI-transcribed original. The symbol opens the English page. The forms below are those of the cited printings. Modern equivalents appear only as explanations.\par
+\SectionLine{Surfaces and functions}
+\SignLine{R-0021}{Works 5}{O,\ Q}{Points representing the values \(z=x+yi\) and \(w=u+vi\) in the two planes.}
+\SignLine{R-0024}{Works 8}{m}{The number of sheets in a cycle. The order of the winding is \(m-1\).}
+\SignLine{R-0084}{Works 68}{P}{The exponents and branch values in the array specify the function.}
+\SignLine{R-0120}{Works 104}{T'}{A surface made simply connected by cuts. Values at corresponding points of the cut edges may differ.}
+\SectionLine{The prime-counting paper}
+\SignLine{R-0161}{Works 145}{\WRprod,\ \Wsum}{Product over the primes and sum over the positive integers in the opening formula. Neither sign carries printed limits.}
+\SignLine{R-0161}{Works 145}{\varPi(s-1)}{Factorial function. In modern gamma notation this value is \(\Gamma(s)\).}
+\SignLine{R-0162}{Works 146}{\int_\infty^\infty}{The endpoints refer to the path around the origin described in the text.}
+\SignLine{R-0163}{Works 147}{\xi(t),\ tt}{The variable satisfies \(s=\tfrac12+ti\). The repeated letter in the cosine integral means \(t^2\).}
+\SignLine{R-0164}{Works 148}{F(x)}{The prime count is averaged across a jump. The next page uses a lower-case letter for a different function.}
+\SignLine{R-0165}{Works 149}{f(x)}{The weighted sum starts with \(F(x)+\tfrac12 F(x^{1/2})\). The inversion on \ApGo{rie-en-R-0168}{p.~152} distinguishes the two letters.}
+\SignLine{R-0167}{Works 151}{\Wsum\nolimits^{\alpha}}{A high index denotes the variable of summation. The accompanying integral has lower limit \(x\).}
+\ApFinish{rie-notation}
+\ApBegin{rie-signs}{1}{Signs and conventions}{Riemann\enspace / \enspace 2 of 2}
+\ApStart
+\SectionLine{Later papers and Dedekind's explanations}
+\SignLine{R-0373}{Works 357}{\varPi(n)}{The argument and recurrence identify the factorial function. Its shape is close to the product sign.}
+\SignLine{R-0458}{Works 442}{a\Wconj a'}{The vertical line through the two bars expresses complex conjugacy.}
+\SignLine{R-0473}{Works 457}{(x),\ E(x)}{The first sign denotes a residue of least absolute value, with a special convention at half-integers. The second denotes the greatest integer at most \(x\).}
+\SignLine{R-0482}{Works 466}{1^z}{Dedekind writes \(1^z\) for \(e^{2\pi iz}\) in his explanation of the fragments.}
+\SignLine{R-0482}{Works 466}{\omega,\ \eta(\omega)}{Here \(\omega=K'i/K\) is the complex ratio of periods and \(\eta\) is given by an infinite product.}
+\SignLine{R-0542}{Works 526}{m_1,\ m_2}{Masses attached to the material points. The indices on the coordinates and forces identify the same points.}
+\SectionLine{Supplements and Paris selection}
+\SignLine{N-0588}{Suppl. 6}{\varepsilon,\ \varepsilon'}{The two rows of a theta characteristic. A prime distinguishes the second row.}
+\SignLine{N-0677}{Suppl. 95}{\alpha:\beta:\gamma:\delta}{Proportions in the transformation of four parameters. The second set of parameters carries primes.}
+\SignLine{N-0696}{Suppl. 114}{\text{W.-S., S.-S.}}{Winter and summer semesters in the lecture list. The repeated signs carry entries down the columns.}
+\SignLine{F-0022}{Paris XVII}{x+iy}{The complex variable in Klein's account of Riemann's work.}
+\SignLine{F-0166}{Paris 125}{\psi,\ \chi}{The numerator and denominator of the expression for \(s'\) in the extract from Laugel's translation.}
+\ApFinish{rie-signs}
+
+\ApBegin{rie-terms}{0}{Glossary}{Riemann\enspace / \enspace 1 / 16}
+{\small Select a source expression or its English rendering to open the corresponding passage. The numbers in brackets lead to English references for the terms and their uses. Printed page numbers belong to the cited edition. Works, Suppl. and Paris distinguish the three editions.\par}\medskip
+\ApLabel
+\ApItem{1}{rie-orig-R-0019}{Grössenoperationen}{rie-en-R-0019}{operations on quantities}{Works 3}{1}{}
+\ApItem{2}{rie-orig-R-0020}{Differentialquotient}{rie-en-R-0020}{differential quotient}{Works 4}{2}{The derivative is introduced here as a quotient of differentials.}
+\ApItem{3}{rie-orig-R-0021}{Abbildung}{rie-en-R-0021}{mapping}{Works 5}{3}{}
+\ApItem{4}{rie-orig-R-0023}{Flächentheile}{rie-en-R-0023}{parts of the surface}{Works 7}{4}{}
+\ApItem{5}{rie-orig-R-0024}{Windungspunkt}{rie-en-R-0024}{winding point}{Works 8}{5}{An m-sheet winding has order m$-$1.}
+\ApItem{6}{rie-orig-R-0025}{einfach zusammenhängend}{rie-en-R-0025}{simply connected}{Works 9}{6}{}
+\ApItem{7}{rie-orig-R-0025}{Flächentheile}{rie-en-R-0025}{parts of a surface}{Works 9}{4}{}
+\ApItem{8}{rie-orig-R-0025}{Querschnitt}{rie-en-R-0025}{cross-cut}{Works 9}{7}{}
+\ApItem{9}{rie-orig-R-0025}{Querschnitte}{rie-en-R-0025}{cross-cuts}{Works 9}{7}{}
+\ApItem{10}{rie-orig-R-0027}{Ordnung des Zusammenhangs}{rie-en-R-0027}{order of connectivity}{Works 11}{6}{}
+\ApItem{11}{rie-orig-R-0034}{Zweigpunkt}{rie-en-R-0034}{branch point}{Works 18}{8}{}
+\ApItem{12}{rie-orig-R-0044}{schlicht}{rie-en-R-0044}{sheetwise}{Works 28}{4}{The surface may have several sheets.}
+\ApItem{13}{rie-orig-R-0049}{Grenzbedingung}{rie-en-R-0049}{boundary condition}{Works 33}{9}{}
+\ApItem{14}{rie-orig-R-0055}{Grenz- und Unstetigkeitsbedingungen}{rie-en-R-0055}{boundary and discontinuity conditions}{Works 39}{3}{}
+\ApItem{15}{rie-orig-R-0063}{Dirichlet'sches Princip}{rie-en-R-0063}{Dirichlet's principle}{Works 47}{9}{}
+\ApItem{16}{rie-orig-R-0065}{disponible Ladung}{rie-en-R-0065}{available charge}{Works 49}{10}{}
+\ApItem{17}{rie-orig-R-0065}{Rückstand}{rie-en-R-0065}{residual charge}{Works 49}{10}{}
+\ApItem{18}{rie-orig-R-0065}{Spannungselectricität}{rie-en-R-0065}{electrostatic charge}{Works 49}{11}{}
+\ApItem{19}{rie-orig-R-0066}{ponderabel}{rie-en-R-0066}{ponderable}{Works 50}{12}{}
+\ApItem{20}{rie-orig-R-0067}{phoronomische Gleichung}{rie-en-R-0067}{phoronomic equation}{Works 51}{13}{In this context, the continuity equation for electric charge.}
+\ApFinish{rie-terms}
+\ApBegin{app-R-g2}{1}{Glossary   Works 52--Works 103}{Riemann\enspace / \enspace 2 / 16}
+\ApLabel
+\ApItem{21}{rie-orig-R-0068}{Stromausgleichung}{rie-en-R-0068}{steady current}{Works 52}{14}{}
+\ApItem{22}{rie-orig-R-0069}{Spannung}{rie-en-R-0069}{tension}{Works 53}{15}{Here, the scalar electric potential.}
+\ApItem{23}{rie-orig-R-0071}{Bleisuperoxyd}{rie-en-R-0071}{lead peroxide}{Works 55}{16}{Lead dioxide, PbO\textsubscript{2}.}
+\ApItem{24}{rie-orig-R-0071}{Neusilber}{rie-en-R-0071}{German silver}{Works 55}{16}{}
+\ApItem{25}{rie-orig-R-0071}{Nobili'schen Farbenringe}{rie-en-R-0071}{Nobili's coloured rings}{Works 55}{16}{}
+\ApItem{26}{rie-orig-R-0072}{Einströmungspunkt}{rie-en-R-0072}{point of inflow}{Works 56}{17}{}
+\ApItem{27}{rie-orig-R-0075}{halbconvergent}{rie-en-R-0075}{semiconvergent}{Works 59}{18}{Here, asymptotic series.}
+\ApItem{28}{rie-orig-R-0081}{Cylinderfunctionen}{rie-en-R-0081}{cylinder functions}{Works 65}{19}{}
+\ApItem{29}{rie-orig-R-0084}{einändrig oder monodrom}{rie-en-R-0084}{single-valued or monodromic}{Works 68}{8}{}
+\ApItem{30}{rie-orig-R-0084}{Verzweigungswerth}{rie-en-R-0084}{branch value}{Works 68}{20}{}
+\ApItem{31}{rie-orig-R-0086}{Grössengebiete}{rie-en-R-0086}{domains of quantities}{Works 70}{21}{}
+\ApItem{32}{rie-orig-R-0087}{Ufer}{rie-en-R-0087}{bank}{Works 71}{22}{}
+\ApItem{33}{rie-orig-R-0093}{Transcendente}{rie-en-R-0093}{transcendental function}{Works 77}{21}{}
+\ApItem{34}{rie-orig-R-0106}{Blatt}{rie-en-R-0106}{sheet}{Works 90}{5}{}
+\ApItem{35}{rie-orig-R-0106}{Verzweigungsstelle}{rie-en-R-0106}{branch place}{Works 90}{5}{}
+\ApItem{36}{rie-orig-R-0107}{vollständiges Differential}{rie-en-R-0107}{exact differential}{Works 91}{23}{Here, locally exact (closed in modern terminology).}
+\ApItem{37}{rie-orig-R-0109}{Querschnitt}{rie-en-R-0109}{cross-cut}{Works 93}{7}{}
+\ApItem{38}{rie-orig-R-0112}{Grenz- und Unstetigkeitsbedingungen}{rie-en-R-0112}{boundary conditions and conditions of discontinuity}{Works 96}{24}{The title spells out the two sets of conditions. Compare p. 39.}
+\ApItem{39}{rie-orig-R-0114}{unstetig von der ersten Art / unstetig von der zweiten Art}{rie-en-R-0114}{discontinuous of the first kind / discontinuous of the second kind}{Works 98}{24}{The distinction here concerns finiteness of the Dirichlet integral.}
+\ApItem{40}{rie-orig-R-0119}{unendlich klein von der ersten Ordnung}{rie-en-R-0119}{infinitely small of the first order}{Works 103}{2}{}
+\ApFinish{app-R-g2}
+\ApBegin{app-R-g3}{1}{Glossary   Works 105--Works 146}{Riemann\enspace / \enspace 3 / 16}
+\ApLabel
+\ApItem{41}{rie-orig-R-0121}{Integrale erster Gattung}{rie-en-R-0121}{integrals of the first kind}{Works 105}{25}{}
+\ApItem{42}{rie-orig-R-0121}{Periodicitätsmoduln}{rie-en-R-0121}{moduli of periodicity}{Works 105}{26}{Periods in modern terminology.}
+\ApItem{43}{rie-orig-R-0122}{Integrale dritter Gattung}{rie-en-R-0122}{integrals of the third kind}{Works 106}{25}{}
+\ApItem{44}{rie-orig-R-0122}{Integrale zweiter Gattung}{rie-en-R-0122}{integrals of the second kind}{Works 106}{25}{}
+\ApItem{45}{rie-orig-R-0126}{Verzweigungspunkt}{rie-en-R-0126}{branch point}{Works 110}{8}{}
+\ApItem{46}{rie-orig-R-0126}{Windungspunkt}{rie-en-R-0126}{winding point}{Works 110}{5}{}
+\ApItem{47}{rie-orig-R-0135}{Klasse}{rie-en-R-0135}{class}{Works 119}{25}{}
+\ApItem{48}{rie-orig-R-0136}{Moduln}{rie-en-R-0136}{moduli}{Works 120}{25}{}
+\ApItem{49}{rie-orig-R-0141}{congruent}{rie-en-R-0141}{congruent}{Works 125}{27}{Congruence with respect to the period lattice.}
+\ApItem{50}{rie-orig-R-0143}{Stellenzeiger}{rie-en-R-0143}{indices}{Works 127}{27}{}
+\ApItem{51}{rie-orig-R-0161}{complexen Veränderlichen}{rie-en-R-0161}{complex variable}{Works 145}{28}{}
+\ApItem{52}{rie-orig-R-0161}{Function}{rie-en-R-0161}{function}{Works 145}{28}{}
+\ApItem{53}{rie-orig-R-0161}{Häufigkeit}{rie-en-R-0161}{frequency}{Works 145}{29}{}
+\ApItem{54}{rie-orig-R-0161}{Häufigkeit der Primzahlen}{rie-en-R-0161}{frequency of prime numbers}{Works 145}{29}{}
+\ApItem{55}{rie-orig-R-0161}{Primzahlen}{rie-en-R-0161}{Prime Numbers}{Works 145}{28}{}
+\ApItem{56}{rie-orig-R-0161}{Product}{rie-en-R-0161}{product}{Works 145}{28}{}
+\ApItem{57}{rie-orig-R-0161}{reelle Theil}{rie-en-R-0161}{real part}{Works 145}{28}{}
+\ApItem{58}{rie-orig-R-0162}{einwerthig}{rie-en-R-0162}{single-valued}{Works 146}{28}{}
+\ApItem{59}{rie-orig-R-0162}{Grössengebiet}{rie-en-R-0162}{domain of quantities}{Works 146}{28}{}
+\ApItem{60}{rie-orig-R-0162}{Unstetigkeitswerth}{rie-en-R-0162}{value of discontinuity}{Works 146}{28}{Value of the variable at which the integrand is discontinuous.}
+\ApFinish{app-R-g3}
+\ApBegin{app-R-g4}{1}{Glossary   Works 146--Works 174}{Riemann\enspace / \enspace 4 / 16}
+\ApLabel
+\ApItem{61}{rie-orig-R-0162}{vieldeutigen Function}{rie-en-R-0162}{many-valued function}{Works 146}{28}{}
+\ApItem{62}{rie-orig-R-0163}{Potenzen von tt}{rie-en-R-0163}{powers of tt}{Works 147}{28}{The notation tt denotes t\textsuperscript{2}.}
+\ApItem{63}{rie-orig-R-0164}{Dichtigkeit}{rie-en-R-0164}{density}{Works 148}{28}{}
+\ApItem{64}{rie-orig-R-0164}{Dichtigkeit der Wurzeln}{rie-en-R-0164}{density of the roots}{Works 148}{28}{}
+\ApItem{65}{rie-orig-R-0164}{Wurzeln}{rie-en-R-0164}{roots}{Works 148}{28}{}
+\ApItem{66}{rie-orig-R-0165}{sprungweise Aenderung}{rie-en-R-0165}{jump}{Works 149}{28}{}
+\ApItem{67}{rie-orig-R-0167}{Arcus}{rie-en-R-0167}{argument}{Works 151}{28}{}
+\ApItem{68}{rie-orig-R-0168}{nicht periodischen Glieder}{rie-en-R-0168}{nonperiodic terms}{Works 152}{28}{}
+\ApItem{69}{rie-orig-R-0172}{Combinationstönen}{rie-en-R-0172}{combination tones}{Works 156}{30}{}
+\ApItem{70}{rie-orig-R-0172}{ebener Luftwellen von endlicher Schwingungsweite}{rie-en-R-0172}{Plane Air Waves of Finite Amplitude}{Works 156}{30}{}
+\ApItem{71}{rie-orig-R-0173}{specifische Wärme}{rie-en-R-0173}{specific heat}{Works 157}{31}{}
+\ApItem{72}{rie-orig-R-0174}{mechanische Aequivalent der Wärme}{rie-en-R-0174}{mechanical equivalent of heat}{Works 158}{31}{}
+\ApItem{73}{rie-orig-R-0176}{vollständiges Differential}{rie-en-R-0176}{exact differential}{Works 160}{32}{}
+\ApItem{74}{rie-orig-R-0179}{Gleichgewichtsstörung}{rie-en-R-0179}{disturbance of equilibrium}{Works 163}{30}{}
+\ApItem{75}{rie-orig-R-0180}{Verdichtungsstösse}{rie-en-R-0180}{compression shocks}{Works 164}{30}{}
+\ApItem{76}{rie-orig-R-0180}{Verdichtungswellen}{rie-en-R-0180}{compression waves}{Works 164}{30}{}
+\ApItem{77}{rie-orig-R-0180}{Verdünnungswellen}{rie-en-R-0180}{rarefaction waves}{Works 164}{30}{}
+\ApItem{78}{rie-orig-R-0181}{Unstetigkeitsstelle}{rie-en-R-0181}{place of discontinuity}{Works 165}{33}{Here the discontinuity moves with the shock.}
+\ApItem{79}{rie-orig-R-0188}{Grenzbedingungen}{rie-en-R-0188}{boundary conditions}{Works 172}{30}{}
+\ApItem{80}{rie-orig-R-0190}{Quadratur}{rie-en-R-0190}{quadrature}{Works 174}{30}{}
+\ApFinish{app-R-g4}
+\ApBegin{app-R-g5}{1}{Glossary   Works 178--Works 239}{Riemann\enspace / \enspace 5 / 16}
+\ApLabel
+\ApItem{81}{rie-orig-R-0194}{Klang}{rie-en-R-0194}{timbre}{Works 178}{34}{}
+\ApItem{82}{rie-orig-R-0198}{gleichartigen flüssigen Ellipsoides}{rie-en-R-0198}{homogeneous fluid ellipsoid}{Works 182}{35}{}
+\ApItem{83}{rie-orig-R-0198}{Hauptaxen}{rie-en-R-0198}{principal axes}{Works 182}{36}{}
+\ApItem{84}{rie-orig-R-0203}{augenblicklichen Rotationen}{rie-en-R-0203}{instantaneous rotations}{Works 187}{36}{}
+\ApItem{85}{rie-orig-R-0205}{Erhaltung der Flächen}{rie-en-R-0205}{conservation of areas}{Works 189}{37}{Historical expression for conservation of angular momentum.}
+\ApItem{86}{rie-orig-R-0205}{Erhaltung der Rotation}{rie-en-R-0205}{conservation of rotation}{Works 189}{38}{}
+\ApItem{87}{rie-orig-R-0206}{lebendigen Kraft}{rie-en-R-0206}{vis viva}{Works 190}{37}{}
+\ApItem{88}{rie-orig-R-0207}{unveränderlichen Ebene}{rie-en-R-0207}{invariable plane}{Works 191}{37}{}
+\ApItem{89}{rie-orig-R-0209}{Reciprocitätssatz}{rie-en-R-0209}{reciprocity theorem}{Works 193}{35}{Dedekind's theorem concerning adjoint ellipsoidal motions.}
+\ApItem{90}{rie-orig-R-0217}{Hauptschnitte}{rie-en-R-0217}{principal section}{Works 201}{39}{}
+\ApItem{91}{rie-orig-R-0218}{mechanischen Kraft}{rie-en-R-0218}{mechanical energy}{Works 202}{39}{}
+\ApItem{92}{rie-orig-R-0220}{Sattelwerth}{rie-en-R-0220}{saddle value}{Works 204}{40}{Value at a saddle point.}
+\ApItem{93}{rie-orig-R-0221}{Schwingungen}{rie-en-R-0221}{oscillations}{Works 205}{36}{}
+\ApItem{94}{rie-orig-R-0228}{Verschwinden}{rie-en-R-0228}{Vanishing}{Works 212}{41}{}
+\ApItem{95}{rie-orig-R-0229}{Modulsystemen}{rie-en-R-0229}{systems of moduli}{Works 213}{41}{Systems of periods with respect to which the theta congruence is taken.}
+\ApItem{96}{rie-orig-R-0235}{Querschnitten}{rie-en-R-0235}{cross-cuts}{Works 219}{42}{}
+\ApItem{97}{rie-orig-R-0240}{Derivirten}{rie-en-R-0240}{derivatives}{Works 224}{43}{}
+\ApItem{98}{rie-orig-R-0243}{Darstellbarkeit}{rie-en-R-0243}{Representability}{Works 227}{44}{}
+\ApItem{99}{rie-orig-R-0255}{bestimmten Integrals}{rie-en-R-0255}{Definite Integral}{Works 239}{45}{}
+\ApFinish{app-R-g5}
+\ApBegin{app-R-g6}{1}{Glossary   Works 240--Works 291}{Riemann\enspace / \enspace 6 / 16}
+\ApLabel
+\ApItem{100}{rie-orig-R-0256}{Schwankung}{rie-en-R-0256}{oscillation}{Works 240}{46}{}
+\ApItem{101}{rie-orig-R-0264}{Differentialquotient}{rie-en-R-0264}{derivative}{Works 248}{47}{}
+\ApItem{102}{rie-orig-R-0276}{Maxima und Minima}{rie-en-R-0276}{maxima and minima}{Works 260}{47}{}
+\ApItem{103}{rie-orig-R-0288}{mehrfach ausgedehnte Grösse}{rie-en-R-0288}{multiply extended magnitude}{Works 272}{48}{}
+\ApItem{104}{rie-orig-R-0289}{Bestimmungsweisen}{rie-en-R-0289}{modes of determination}{Works 273}{48}{}
+\ApItem{105}{rie-orig-R-0290}{Quanta}{rie-en-R-0290}{quanta}{Works 274}{48}{}
+\ApItem{106}{rie-orig-R-0293}{Linienelements}{rie-en-R-0293}{line element}{Works 277}{48}{}
+\ApItem{107}{rie-orig-R-0294}{eben}{rie-en-R-0294}{flat}{Works 278}{48}{}
+\ApItem{108}{rie-orig-R-0295}{Krümmungsmass}{rie-en-R-0295}{measure of curvature}{Works 279}{48}{}
+\ApItem{109}{rie-orig-R-0296}{Linienelements}{rie-en-R-0296}{of the line element}{Works 280}{48}{}
+\ApItem{110}{rie-orig-R-0296}{Mannigfaltigkeiten}{rie-en-R-0296}{manifolds}{Works 280}{48}{}
+\ApItem{111}{rie-orig-R-0297}{vollständiger Differentialien}{rie-en-R-0297}{exact differentials}{Works 281}{32}{}
+\ApItem{112}{rie-orig-R-0300}{Unbegrenztheit und Unendlichkeit}{rie-en-R-0300}{unboundedness and infinity}{Works 284}{48}{}
+\ApItem{113}{rie-orig-R-0302}{bindenden Kräften}{rie-en-R-0302}{binding forces}{Works 286}{48}{}
+\ApItem{114}{rie-orig-R-0304}{Differentialquotienten}{rie-en-R-0304}{derivatives}{Works 288}{47}{}
+\ApItem{115}{rie-orig-R-0304}{elektrisches Massentheilchen}{rie-en-R-0304}{electric mass particle}{Works 288}{49}{Historical particle model of electricity.}
+\ApItem{116}{rie-orig-R-0304}{strahlenden Wärme}{rie-en-R-0304}{radiant heat}{Works 288}{50}{}
+\ApItem{117}{rie-orig-R-0305}{specifischen Stromintensitäten}{rie-en-R-0305}{specific current intensities}{Works 289}{51}{Current intensities per unit cross-sectional area, corresponding to current densities in modern usage.}
+\ApItem{118}{rie-orig-R-0306}{particulares Integral}{rie-en-R-0306}{particular integral}{Works 290}{52}{}
+\ApItem{119}{rie-orig-R-0307}{Fortpflanzungszeit}{rie-en-R-0307}{time of propagation}{Works 291}{53}{}
+\ApFinish{app-R-g6}
+\ApBegin{app-R-g7}{1}{Glossary   Works 294--Works 323}{Riemann\enspace / \enspace 7 / 16}
+\ApLabel
+\ApItem{120}{rie-orig-R-0310}{Grössengebiet}{rie-en-R-0310}{domain of quantities}{Works 294}{54}{}
+\ApItem{121}{rie-orig-R-0310}{Modulsystem}{rie-en-R-0310}{system of moduli}{Works 294}{54}{A period vector.}
+\ApItem{122}{rie-orig-R-0310}{Periodicitätsmodul}{rie-en-R-0310}{modulus of periodicity}{Works 294}{54}{Here an individual component of a period vector.}
+\ApItem{123}{rie-orig-R-0312}{Inhalt des periodisch sich wiederholenden Gebiets}{rie-en-R-0312}{measure of the periodically repeated domain}{Works 296}{54}{Volume of a fundamental region for the period lattice.}
+\ApItem{124}{rie-orig-R-0314}{cilindro omogeneo retto ellisoidale}{rie-en-R-0314}{homogeneous right elliptical cylinder}{Works 298}{55}{}
+\ApItem{125}{rie-orig-R-0315}{Posto}{rie-en-R-0315}{Putting}{Works 299}{56}{}
+\ApItem{126}{rie-orig-R-0315}{valore di diramazione}{rie-en-R-0315}{branch value}{Works 299}{57}{}
+\ApItem{127}{rie-orig-R-0315}{via dell' integrazione}{rie-en-R-0315}{path of integration}{Works 299}{58}{}
+\ApItem{128}{rie-orig-R-0317}{Fläche vom kleinsten Inhalt}{rie-en-R-0317}{Surface of Least Area}{Works 301}{59}{}
+\ApItem{129}{rie-orig-R-0318}{Functionaldeterminante}{rie-en-R-0318}{functional determinant}{Works 302}{60}{Jacobian determinant.}
+\ApItem{130}{rie-orig-R-0318}{Querschnitte}{rie-en-R-0318}{cross-cuts}{Works 302}{61}{}
+\ApItem{131}{rie-orig-R-0320}{Poldistanz}{rie-en-R-0320}{polar distance}{Works 304}{62}{}
+\ApItem{132}{rie-orig-R-0322}{vollständiges Differential}{rie-en-R-0322}{exact differential}{Works 306}{52}{}
+\ApItem{133}{rie-orig-R-0324}{in den kleinsten Theilen ähnlich}{rie-en-R-0324}{similar to one another in their smallest parts}{Works 308}{63}{An expression for infinitesimal similarity (conformality).}
+\ApItem{134}{rie-orig-R-0324}{Linearelement}{rie-en-R-0324}{line element}{Works 308}{64}{}
+\ApItem{135}{rie-orig-R-0327}{Krümmungsmass}{rie-en-R-0327}{measure of curvature}{Works 311}{64}{Gaussian curvature.}
+\ApItem{136}{rie-orig-R-0328}{Arcus}{rie-en-R-0328}{argument}{Works 312}{58}{}
+\ApItem{137}{rie-orig-R-0332}{ganze Function}{rie-en-R-0332}{polynomial}{Works 316}{65}{}
+\ApItem{138}{rie-orig-R-0333}{ganze Function}{rie-en-R-0333}{polynomial}{Works 317}{65}{}
+\ApItem{139}{rie-orig-R-0339}{einändrig}{rie-en-R-0339}{single-valued}{Works 323}{58}{}
+\ApFinish{app-R-g7}
+\ApBegin{app-R-g8}{1}{Glossary   Works 330--Works 354}{Riemann\enspace / \enspace 8 / 16}
+\ApLabel
+\ApItem{140}{rie-orig-R-0346}{Hebung}{rie-en-R-0346}{cancellation}{Works 330}{66}{}
+\ApItem{141}{rie-orig-R-0349}{elliptischen Integrale erster Gattung}{rie-en-R-0349}{elliptic integrals of the first kind}{Works 333}{67}{}
+\ApItem{142}{rie-orig-R-0351}{conforme Abbildung}{rie-en-R-0351}{conformal mapping}{Works 335}{63}{}
+\ApItem{143}{rie-orig-R-0354}{feineren Sinnesorgane}{rie-en-R-0354}{More Delicate Sense Organs}{Works 338}{68}{}
+\ApItem{144}{rie-orig-R-0354}{psychophysische}{rie-en-R-0354}{psychophysical}{Works 338}{68}{The adjective refers back to Grundlage (foundation).}
+\ApItem{145}{rie-orig-R-0357}{Bogengängen}{rie-en-R-0357}{semicircular canals}{Works 341}{69}{}
+\ApItem{146}{rie-orig-R-0358}{Klang}{rie-en-R-0358}{timbre}{Works 342}{70}{}
+\ApItem{147}{rie-orig-R-0358}{Klangcurve}{rie-en-R-0358}{timbre curve}{Works 342}{71}{Riemann's term for a curve defined using the logarithm of the rate of pressure change or of its square.}
+\ApItem{148}{rie-orig-R-0358}{Labyrinthwasser}{rie-en-R-0358}{labyrinth fluid}{Works 342}{69}{The rendering 'fluid of the labyrinth' is also used on this page.}
+\ApItem{149}{rie-orig-R-0358}{Paukenhöhle}{rie-en-R-0358}{tympanic cavity}{Works 342}{69}{}
+\ApItem{150}{rie-orig-R-0360}{Steigbügelplatte}{rie-en-R-0360}{footplate of the stapes}{Works 344}{69}{}
+\ApItem{151}{rie-orig-R-0361}{Schneckenfenster}{rie-en-R-0361}{cochlear window}{Works 345}{69}{Round window.}
+\ApItem{152}{rie-orig-R-0361}{Vorhofsfenster}{rie-en-R-0361}{vestibular window}{Works 345}{69}{Oval window.}
+\ApItem{153}{rie-orig-R-0362}{Ambos-Paukengelenk}{rie-en-R-0362}{incudotympanic articulation}{Works 346}{72}{}
+\ApItem{154}{rie-orig-R-0362}{Pyramidenknochen}{rie-en-R-0362}{petrous pyramid}{Works 346}{69}{Petrous portion of the temporal bone.}
+\ApItem{155}{rie-orig-R-0363}{Ambos-Hammergelenk}{rie-en-R-0363}{incudomalleolar joint}{Works 347}{69}{}
+\ApItem{156}{rie-orig-R-0366}{hinteren Paukenfelltasche}{rie-en-R-0366}{posterior pouch of the tympanic membrane}{Works 350}{73}{}
+\ApItem{157}{rie-orig-R-0366}{Linsenbeines}{rie-en-R-0366}{lenticular bone}{Works 350}{74}{The lenticular process of the incus in modern anatomical terminology.}
+\ApItem{158}{rie-orig-R-0369}{Differentialquotienten}{rie-en-R-0369}{differential coefficients}{Works 353}{52}{The historical name for derivatives in the discussion of orders of differentiation.}
+\ApItem{159}{rie-orig-R-0370}{Ableitung}{rie-en-R-0370}{derivation / derivative}{Works 354}{75}{The operation itself and its result, respectively.}
+\ApFinish{app-R-g8}
+\ApBegin{app-R-g9}{1}{Glossary   Works 362--Works 406}{Riemann\enspace / \enspace 9 / 16}
+\ApLabel
+\ApItem{160}{rie-orig-R-0378}{System von Werthen}{rie-en-R-0378}{system of values}{Works 362}{75}{}
+\ApItem{161}{rie-orig-R-0380}{correspondirende Werthe}{rie-en-R-0380}{corresponding values}{Works 364}{75}{}
+\ApItem{162}{rie-orig-R-0383}{electrischen Bindungsapparaten}{rie-en-R-0383}{electrical condensers}{Works 367}{51}{}
+\ApItem{163}{rie-orig-R-0384}{Spannungselectricität}{rie-en-R-0384}{electricity of tension}{Works 368}{76}{Here an excess or deficiency of electricity varies in time. Compare electrostatic charge on p. 49.}
+\ApItem{164}{rie-orig-R-0384}{Stromintensität}{rie-en-R-0384}{current intensity}{Works 368}{51}{In the stated equations the term is used for a vector whose components correspond to current densities.}
+\ApItem{165}{rie-orig-R-0386}{antelectrische Kraft}{rie-en-R-0386}{antielectric force}{Works 370}{76}{A coefficient introduced by Riemann in his theory of electricity.}
+\ApItem{166}{rie-orig-R-0387}{Rückstandsbildung}{rie-en-R-0387}{formation of residual charge}{Works 371}{77}{}
+\ApItem{167}{rie-orig-R-0389}{disponible Ladung}{rie-en-R-0389}{available charge}{Works 373}{76}{}
+\ApItem{168}{rie-orig-R-0389}{verborgene Rückstand}{rie-en-R-0389}{latent residual charge}{Works 373}{77}{}
+\ApItem{169}{rie-orig-R-0393}{Beharrungszustandes}{rie-en-R-0393}{steady state}{Works 377}{51}{}
+\ApItem{170}{rie-orig-R-0395}{Verzweigungswerthe}{rie-en-R-0395}{branch values}{Works 379}{57}{}
+\ApItem{171}{rie-orig-R-0396}{Coefficientensystems}{rie-en-R-0396}{system of coefficients}{Works 380}{78}{Matrix of a linear substitution.}
+\ApItem{172}{rie-orig-R-0397}{einändrig}{rie-en-R-0397}{single-valued}{Works 381}{58}{}
+\ApItem{173}{rie-orig-R-0400}{ganze Functionen}{rie-en-R-0400}{polynomials}{Works 384}{65}{The coefficients are polynomials in x.}
+\ApItem{174}{rie-orig-R-0408}{conductibilitates resultantes}{rie-en-R-0408}{resultant conductivities}{Works 392}{79}{Coefficients of the conductivity tensor.}
+\ApItem{175}{rie-orig-R-0409}{formae adjunctae}{rie-en-R-0409}{adjoint forms}{Works 393}{78}{}
+\ApItem{176}{rie-orig-R-0411}{expressiones characteristicas}{rie-en-R-0411}{characteristic expressions}{Works 395}{79}{}
+\ApItem{177}{rie-orig-R-0419}{mensura curvaturae}{rie-en-R-0419}{measure of curvature}{Works 403}{64}{}
+\ApItem{178}{rie-orig-R-0421}{kürzesten Linien}{rie-en-R-0421}{shortest lines}{Works 405}{80}{Geodesics in this context.}
+\ApItem{179}{rie-orig-R-0422}{Centralcoordinaten}{rie-en-R-0422}{central coordinates}{Works 406}{80}{Corresponding to normal coordinates after normalization of the quadratic form at the centre.}
+\ApFinish{app-R-g9}
+\ApBegin{app-R-g10}{1}{Glossary   Works 424--Works 442}{Riemann\enspace / \enspace 10 / 16}
+\ApLabel
+\ApItem{180}{rie-orig-R-0440}{ridotta}{rie-en-R-0440}{convergent}{Works 424}{81}{}
+\ApItem{181}{rie-orig-R-0441}{indice del valore complesso}{rie-en-R-0441}{point representing the complex value}{Works 425}{61}{}
+\ApItem{182}{rie-orig-R-0441}{rami}{rie-en-R-0441}{branches}{Works 425}{58}{}
+\ApItem{183}{rie-orig-R-0444}{Integrationsweg}{rie-en-R-0444}{path of integration}{Works 428}{58}{}
+\ApItem{184}{rie-orig-R-0447}{Potentialfunction}{rie-en-R-0447}{potential function}{Works 431}{82}{}
+\ApItem{185}{rie-orig-R-0448}{Grenzflächen der Convergenz}{rie-en-R-0448}{limiting surfaces of convergence}{Works 432}{83}{The boundaries of the convergence regions of the indicated expansions.}
+\ApItem{186}{rie-orig-R-0448}{Kugelfunctionen}{rie-en-R-0448}{spherical harmonics}{Works 432}{83}{}
+\ApItem{187}{rie-orig-R-0449}{complexen Grösse}{rie-en-R-0449}{complex quantity}{Works 433}{84}{}
+\ApItem{188}{rie-orig-R-0451}{particularen Integralen}{rie-en-R-0451}{particular integrals}{Works 435}{85}{Particular solutions of the differential equation.}
+\ApItem{189}{rie-orig-R-0452}{ganze elliptische Integrale}{rie-en-R-0452}{complete elliptic integrals}{Works 436}{86}{}
+\ApItem{190}{rie-orig-R-0452}{viertes Element}{rie-en-R-0452}{fourth element}{Works 436}{87}{The argument z of the Gauss hypergeometric series, in historical terminology.}
+\ApItem{191}{rie-orig-R-0453}{elliptische Coordinate}{rie-en-R-0453}{elliptic coordinates}{Works 437}{88}{Three-dimensional ellipsoidal coordinates in modern terminology.}
+\ApItem{192}{rie-orig-R-0453}{Leitungsfähigkeit}{rie-en-R-0453}{conductivity}{Works 437}{89}{Thermal conductivity in the heat equation.}
+\ApItem{193}{rie-orig-R-0453}{Wärmebewegung}{rie-en-R-0453}{motion of heat}{Works 437}{90}{}
+\ApItem{194}{rie-orig-R-0456}{einfach ausgebreiteten}{rie-en-R-0456}{single-sheeted}{Works 440}{91}{}
+\ApItem{195}{rie-orig-R-0456}{Erzeugenden}{rie-en-R-0456}{generators}{Works 440}{92}{The straight rulings of the cylindrical surface.}
+\ApItem{196}{rie-orig-R-0457}{Periodicitätsmoduln}{rie-en-R-0457}{moduli of periodicity}{Works 441}{91}{Periods of an integral.}
+\ApItem{197}{rie-orig-R-0458}{conjugirt imaginäre Grössen}{rie-en-R-0458}{complex conjugate quantities}{Works 442}{84}{}
+\ApItem{198}{rie-orig-R-0458}{conjugirt imaginären Werth}{rie-en-R-0458}{complex conjugate value}{Works 442}{84}{}
+\ApItem{199}{rie-orig-R-0458}{harmonischen Pol}{rie-en-R-0458}{harmonic pole}{Works 442}{93}{The point obtained by inversion in the indicated circle.}
+\ApFinish{app-R-g10}
+\ApBegin{app-R-g11}{1}{Glossary   Works 445--Works 488}{Riemann\enspace / \enspace 11 / 16}
+\ApLabel
+\ApItem{200}{rie-orig-R-0461}{Fläche vom kleinsten Inhalt}{rie-en-R-0461}{surface of least area}{Works 445}{94}{}
+\ApItem{201}{rie-orig-R-0462}{Querschnitt}{rie-en-R-0462}{cross-cut}{Works 446}{91}{}
+\ApItem{202}{rie-orig-R-0462}{Umkehrpunkt der Normale}{rie-en-R-0462}{point at which the normal reverses its direction of motion}{Works 446}{95}{In the spherical image of the normal along a side of the polygon.}
+\ApItem{203}{rie-orig-R-0471}{Modulfunctionen}{rie-en-R-0471}{Modular Functions}{Works 455}{96}{}
+\ApItem{204}{rie-orig-R-0473}{numerus surdus}{rie-en-R-0473}{irrational number}{Works 457}{97}{Latin terminology.}
+\ApItem{205}{rie-orig-R-0482}{complexe Periodenverhältniss}{rie-en-R-0482}{complex ratio of periods}{Works 466}{98}{}
+\ApItem{206}{rie-orig-R-0482}{Erläuterungen}{rie-en-R-0482}{explanations}{Works 466}{98}{Richard Dedekind's commentary on Riemann's fragments XXVIII.}
+\ApItem{207}{rie-orig-R-0485}{relativen Primzahlen}{rie-en-R-0485}{relatively prime numbers}{Works 469}{97}{}
+\ApItem{208}{rie-orig-R-0486}{complementären Transformation}{rie-en-R-0486}{complementary transformation}{Works 470}{96}{The period-ratio transformation $\omega$ $\mapsto$ $-$1/$\omega$.}
+\ApItem{209}{rie-orig-R-0488}{vollständiges Restsystem}{rie-en-R-0488}{complete residue system}{Works 472}{98}{}
+\ApItem{210}{rie-orig-R-0492}{Gefährte (socius)}{rie-en-R-0492}{companion (socius)}{Works 476}{99}{A fraction with the same denominator and numerator the inverse of the given numerator modulo that denominator.}
+\ApItem{211}{rie-orig-R-0495}{begrenzend}{rie-en-R-0495}{bounding}{Works 479}{100}{Constituting a boundary in the ambient space.}
+\ApItem{212}{rie-orig-R-0495}{Einstreck}{rie-en-R-0495}{one-dimensional extent}{Works 479}{100}{Riemann's historical vocabulary for dimensional pieces in analysis situs.}
+\ApItem{213}{rie-orig-R-0495}{n-Streck}{rie-en-R-0495}{n-dimensional extent}{Works 479}{100}{Riemann's historical vocabulary for dimensional pieces in analysis situs.}
+\ApItem{214}{rie-orig-R-0495}{Zweistrecks}{rie-en-R-0495}{two-dimensional extent}{Works 479}{100}{Riemann's historical vocabulary for dimensional pieces in analysis situs.}
+\ApItem{215}{rie-orig-R-0496}{Zusammenhang}{rie-en-R-0496}{connectivity}{Works 480}{100}{Degree of connectivity in the specified dimension in this fragment.}
+\ApItem{216}{rie-orig-R-0497}{Vielstreck}{rie-en-R-0497}{multidimensional extent}{Works 481}{100}{Riemann's historical vocabulary for dimensional pieces in analysis situs.}
+\ApItem{217}{rie-orig-R-0499}{p-fach unendlichen Theta-Reihe}{rie-en-R-0499}{p-fold Infinite Theta Series}{Works 483}{101}{The multiple theta series now commonly called the Riemann theta function.}
+\ApItem{218}{rie-orig-R-0501}{Functionaldeterminante}{rie-en-R-0501}{functional determinant}{Works 485}{102}{Jacobian determinant.}
+\ApItem{219}{rie-orig-R-0504}{Abel'sche Functionen}{rie-en-R-0504}{Abelian functions}{Works 488}{103}{Here Riemann uses the term for locally defined radical functions formed as square roots.}
+\ApFinish{app-R-g11}
+\ApBegin{app-R-g12}{1}{Glossary   Works 488--Works 519}{Riemann\enspace / \enspace 12 / 16}
+\ApLabel
+\ApItem{220}{rie-orig-R-0504}{Charakteristik}{rie-en-R-0504}{characteristic}{Works 488}{101}{}
+\ApItem{221}{rie-orig-R-0507}{ganze Function}{rie-en-R-0507}{polynomial}{Works 491}{65}{}
+\ApItem{222}{rie-orig-R-0510}{Gruppencharakteristik}{rie-en-R-0510}{group characteristic}{Works 494}{103}{The componentwise sum modulo two of the characteristics of the pair.}
+\ApItem{223}{rie-orig-R-0520}{Moduln der Classe}{rie-en-R-0520}{moduli of the class}{Works 504}{103}{}
+\ApItem{224}{rie-orig-R-0524}{Eidolologie}{rie-en-R-0524}{eidolology}{Works 508}{104}{Herbart's study of the possibility and limits of knowledge, also called eidology.}
+\ApItem{225}{rie-orig-R-0524}{Erkenntnisstheorie}{rie-en-R-0524}{epistemology}{Works 508}{105}{}
+\ApItem{226}{rie-orig-R-0524}{Naturphilosophie}{rie-en-R-0524}{natural philosophy}{Works 508}{106}{}
+\ApItem{227}{rie-orig-R-0524}{Synechologie}{rie-en-R-0524}{synechology}{Works 508}{107}{Herbart's metaphysical study concerned with continuity, space and time.}
+\ApItem{228}{rie-orig-R-0525}{Geistesmasse}{rie-en-R-0525}{mental mass}{Works 509}{108}{Riemann's historical philosophical terminology.}
+\ApItem{229}{rie-orig-R-0525}{materiellen Trägers}{rie-en-R-0525}{material bearer}{Works 509}{109}{}
+\ApItem{230}{rie-orig-R-0525}{Vorstellungen}{rie-en-R-0525}{ideas}{Works 509}{110}{}
+\ApItem{231}{rie-orig-R-0527}{Erdseele}{rie-en-R-0527}{soul of the earth}{Works 511}{111}{The historical philosophical conception discussed by Riemann in connection with Fechner.}
+\ApItem{232}{rie-orig-R-0527}{Zweckmässigkeit}{rie-en-R-0527}{purposiveness}{Works 511}{112}{}
+\ApItem{233}{rie-orig-R-0529}{elastischen Flüssigkeiten}{rie-en-R-0529}{elastic fluids}{Works 513}{113}{Historical term for gases, distinguished from liquid fluids.}
+\ApItem{234}{rie-orig-R-0531}{Beseeltheit eines Dinges}{rie-en-R-0531}{that a thing possesses a soul}{Works 515}{111}{}
+\ApItem{235}{rie-orig-R-0532}{Zweck- und Wirkungsbezügen}{rie-en-R-0532}{relations of end and effect}{Works 516}{109}{}
+\ApItem{236}{rie-orig-R-0534}{Weltregierung}{rie-en-R-0534}{government of the world}{Works 518}{114}{In these notes associated with a God acting in time.}
+\ApItem{237}{rie-orig-R-0534}{Willkür}{rie-en-R-0534}{free choice}{Works 518}{115}{}
+\ApItem{238}{rie-orig-R-0535}{Grenzmethode}{rie-en-R-0535}{method of limits}{Works 519}{116}{}
+\ApFinish{app-R-g12}
+\ApBegin{app-R-g13}{1}{Glossary   Works 520--Works 548}{Riemann\enspace / \enspace 13 / 16}
+\ApLabel
+\ApItem{239}{rie-orig-R-0536}{Correlativbegriffen}{rie-en-R-0536}{correlative concepts}{Works 520}{116}{}
+\ApItem{240}{rie-orig-R-0537}{Erklärungsweisen}{rie-en-R-0537}{modes of explanation}{Works 521}{109}{}
+\ApItem{241}{rie-orig-R-0539}{quantitative Verhältnisse}{rie-en-R-0539}{quantitative relations}{Works 523}{109}{}
+\ApItem{242}{rie-orig-R-0540}{Agens}{rie-en-R-0540}{agent}{Works 524}{117}{}
+\ApItem{243}{rie-orig-R-0540}{Realgrund}{rie-en-R-0540}{real ground}{Works 524}{118}{}
+\ApItem{244}{rie-orig-R-0541}{Trägheitsgesetz}{rie-en-R-0541}{law of inertia}{Works 525}{109}{}
+\ApItem{245}{rie-orig-R-0542}{Molecularmechanik}{rie-en-R-0542}{Molecular Mechanics}{Works 526}{109}{}
+\ApItem{246}{rie-orig-R-0544}{Gesammtaction}{rie-en-R-0544}{total action}{Works 528}{109}{}
+\ApItem{247}{rie-orig-R-0545}{ponderablen Atome}{rie-en-R-0545}{ponderable atoms}{Works 529}{109}{Atoms of the ordinary mass-bearing matter in Riemann's historical distinction.}
+\ApItem{248}{rie-orig-R-0545}{raumerfüllende Stoff}{rie-en-R-0545}{space-filling substance}{Works 529}{109}{Riemann's hypothetical medium in this natural-philosophical fragment.}
+\ApItem{249}{rie-orig-R-0546}{Hauptdilatationen}{rie-en-R-0546}{principal dilatations}{Works 530}{119}{The quantities G\textsubscript{1} $-$ 1, G\textsubscript{2} $-$ 1, G\textsubscript{3} $-$ 1 defined in the fragment.}
+\ApItem{250}{rie-orig-R-0547}{Kraftmoment}{rie-en-R-0547}{moment of force}{Works 531}{109}{Here used in the expression for a change of shape of a particle of substance.}
+\ApItem{251}{rie-orig-R-0548}{strahlende Wärme}{rie-en-R-0548}{radiant heat}{Works 532}{109}{}
+\ApItem{252}{rie-orig-R-0549}{beschleunigende Kraft}{rie-en-R-0549}{accelerating force}{Works 533}{109}{The field quantity that produces the same acceleration at a point in space for each mass placed there.}
+\ApItem{253}{rie-orig-R-0550}{Potentialfunction}{rie-en-R-0550}{potential function}{Works 534}{82}{}
+\ApItem{254}{rie-orig-R-0552}{Wellensystem}{rie-en-R-0552}{system of waves}{Works 536}{109}{}
+\ApItem{255}{rie-orig-R-0554}{vollständigen Differential}{rie-en-R-0554}{exact differential}{Works 538}{82}{}
+\ApItem{256}{rie-orig-R-0562}{Habilitation}{rie-en-R-0562}{habilitation}{Works 546}{120}{Postdoctoral university qualification for independent teaching.}
+\ApItem{257}{rie-orig-R-0562}{Privatdocent}{rie-en-R-0562}{Privatdozent}{Works 546}{121}{Historical academic status of a lecturer authorized to teach independently.}
+\ApItem{258}{rie-orig-R-0564}{electrischen Rückstand}{rie-en-R-0564}{residual charge}{Works 548}{122}{}
+\ApFinish{app-R-g13}
+\ApBegin{app-R-g14}{1}{Glossary   Works 548--Suppl. 43}{Riemann\enspace / \enspace 14 / 16}
+\ApLabel
+\ApItem{259}{rie-orig-R-0564}{Probevorlesung}{rie-en-R-0564}{trial lecture}{Works 548}{120}{}
+\ApItem{260}{rie-orig-R-0567}{ausserordentlichen Professor}{rie-en-R-0567}{extraordinary professor}{Works 551}{121}{Historical German academic rank.}
+\ApItem{261}{rie-orig-R-0568}{Abel'schen Functionen}{rie-en-R-0568}{Abelian functions}{Works 552}{103}{}
+\ApItem{262}{rie-orig-R-0570}{ordentlichen Professor}{rie-en-R-0570}{ordinary professor}{Works 554}{121}{Historical academic rank of a full professor.}
+\ApItem{263}{rie-orig-R-0571}{Preisaufgabe}{rie-en-R-0571}{prize problem}{Works 555}{123}{}
+\ApItem{264}{rie-orig-R-0572}{Verschwinden der Theta-Functionen}{rie-en-R-0572}{vanishing of the theta functions}{Works 556}{103}{}
+\ApItem{265}{rie-orig-N-0583}{Periodizitätsmoduln}{rie-en-N-0583}{moduli of periodicity}{Suppl. 1}{124}{}
+\ApItem{266}{rie-orig-N-0583}{Zerlegung}{rie-en-N-0583}{decomposition}{Suppl. 1}{125}{}
+\ApItem{267}{rie-orig-N-0589}{Charakteristik}{rie-en-N-0589}{characteristic}{Suppl. 7}{126}{}
+\ApItem{268}{rie-orig-N-0592}{Querschnitte}{rie-en-N-0592}{cross-cuts}{Suppl. 10}{127}{}
+\ApItem{269}{rie-orig-N-0594}{ganze Funktionen}{rie-en-N-0594}{polynomials}{Suppl. 12}{65}{The degrees are given explicitly.}
+\ApItem{270}{rie-orig-N-0594}{zusammenhängenden}{rie-en-N-0594}{connected}{Suppl. 12}{127}{}
+\ApItem{271}{rie-orig-N-0597}{Dimension}{rie-en-N-0597}{degree}{Suppl. 15}{128}{Degree of a polynomial in this context.}
+\ApItem{272}{rie-orig-N-0602}{Gruppencharakteristik}{rie-en-N-0602}{group characteristic}{Suppl. 20}{129}{Characteristic encoding a system of factors under continuation across the cuts.}
+\ApItem{273}{rie-orig-N-0602}{zur selben Gruppe gehörig}{rie-en-N-0602}{members of the same group}{Suppl. 20}{129}{}
+\ApItem{274}{rie-orig-N-0609}{Klassenmoduln}{rie-en-N-0609}{class moduli}{Suppl. 27}{130}{}
+\ApItem{275}{rie-orig-N-0614}{Thetamoduln}{rie-en-N-0614}{theta moduli}{Suppl. 32}{126}{The parameters of theta functions associated with their periods.}
+\ApItem{276}{rie-orig-N-0615}{Normalintegralen}{rie-en-N-0615}{normal integrals}{Suppl. 33}{131}{}
+\ApItem{277}{rie-orig-N-0617}{Integrale erster Gattung}{rie-en-N-0617}{integrals of the first kind}{Suppl. 35}{131}{}
+\ApItem{278}{rie-orig-N-0625}{identisch verschwinden}{rie-en-N-0625}{vanish identically}{Suppl. 43}{132}{}
+\ApFinish{app-R-g14}
+\ApBegin{app-R-g15}{1}{Glossary   Suppl. 60--Suppl. 99}{Riemann\enspace / \enspace 15 / 16}
+\ApLabel
+\ApItem{279}{rie-orig-N-0642}{azygetisch}{rie-en-N-0642}{azygetic}{Suppl. 60}{129}{}
+\ApItem{280}{rie-orig-N-0646}{Funktionaldeterminante}{rie-en-N-0646}{functional determinant}{Suppl. 64}{133}{A Jacobian determinant.}
+\ApItem{281}{rie-orig-N-0649}{Verzweigungspunkt}{rie-en-N-0649}{branch point}{Suppl. 67}{134}{}
+\ApItem{282}{rie-orig-N-0650}{logarithmischer Integrale}{rie-en-N-0650}{logarithmic integrals}{Suppl. 68}{134}{In this passage the integrals of the differential equation with logarithmic terms.}
+\ApItem{283}{rie-orig-N-0651}{bestimmte Integrale}{rie-en-N-0651}{Definite Integrals}{Suppl. 69}{135}{}
+\ApItem{284}{rie-orig-N-0651}{Umlauf}{rie-en-N-0651}{circuit}{Suppl. 69}{136}{A closed path traversed around a point.}
+\ApItem{285}{rie-orig-N-0652}{lineare Verbindung}{rie-en-N-0652}{linear combination}{Suppl. 70}{134}{}
+\ApItem{286}{rie-orig-N-0656}{Doppelumlaufintegrale}{rie-en-N-0656}{double-circuit integrals}{Suppl. 74}{136}{Double-loop contour integrals of the Pochhammer type.}
+\ApItem{287}{rie-orig-N-0659}{partikuläre Lösungen}{rie-en-N-0659}{particular solutions}{Suppl. 77}{134}{}
+\ApItem{288}{rie-orig-N-0662}{ganzen elliptischen Integrale}{rie-en-N-0662}{complete elliptic integrals}{Suppl. 80}{137}{}
+\ApItem{289}{rie-orig-N-0662}{vollständiges Differential}{rie-en-N-0662}{exact differential}{Suppl. 80}{138}{}
+\ApItem{290}{rie-orig-N-0664}{Exponentendifferenzen}{rie-en-N-0664}{differences of exponents}{Suppl. 82}{139}{}
+\ApItem{291}{rie-orig-N-0664}{symmetrisch-kongruente sphärische Dreiecke}{rie-en-N-0664}{symmetrically congruent spherical triangles}{Suppl. 82}{134}{Triangles corresponding by reflection across a common side.}
+\ApItem{292}{rie-orig-N-0665}{ganze rationale Funktion}{rie-en-N-0665}{polynomial}{Suppl. 83}{65}{}
+\ApItem{293}{rie-orig-N-0676}{Kreisbogendreiecken}{rie-en-N-0676}{circular-arc triangles}{Suppl. 94}{134}{}
+\ApItem{294}{rie-orig-N-0677}{Klassenmoduln}{rie-en-N-0677}{class moduli}{Suppl. 95}{130}{}
+\ApItem{295}{rie-orig-N-0677}{Mathematische Noten}{rie-en-N-0677}{Mathematical Notes}{Suppl. 95}{140}{}
+\ApItem{296}{rie-orig-N-0679}{Doppeltangenten}{rie-en-N-0679}{bitangents}{Suppl. 97}{141}{}
+\ApItem{297}{rie-orig-N-0681}{Schnittkurve}{rie-en-N-0681}{curve of intersection}{Suppl. 99}{142}{}
+\ApItem{298}{rie-orig-N-0681}{totalen einfachen Differentials}{rie-en-N-0681}{total simple differential}{Suppl. 99}{143}{}
+\ApFinish{app-R-g15}
+\ApBegin{app-R-g16}{1}{Glossary   Suppl. 100--Paris 128}{Riemann\enspace / \enspace 16 / 16}
+\ApLabel
+\ApItem{299}{rie-orig-N-0682}{Verzweigungsschnitte}{rie-en-N-0682}{branch cuts}{Suppl. 100}{144}{}
+\ApItem{300}{rie-orig-N-0685}{transcendent normierten}{rie-en-N-0685}{transcendentally normalized}{Suppl. 103}{131}{Here the normalization is specified by periods of the integrals of the first kind.}
+\ApItem{301}{rie-orig-N-0687}{Thetafunktionen}{rie-en-N-0687}{Theta Functions}{Suppl. 105}{126}{}
+\ApItem{302}{rie-orig-N-0688}{Periodizitätsmodul}{rie-en-N-0688}{periodicity modulus}{Suppl. 106}{124}{}
+\ApItem{303}{rie-orig-N-0692}{Integrallogarithmus}{rie-en-N-0692}{logarithmic integral}{Suppl. 110}{145}{The special function li.}
+\ApItem{304}{rie-orig-N-0692}{semikonvergente Reihen}{rie-en-N-0692}{semiconvergent series}{Suppl. 110}{146}{Also called asymptotic series in this usage.}
+\ApItem{305}{rie-orig-N-0696}{Verzeichnis}{rie-en-N-0696}{List}{Suppl. 114}{147}{}
+\ApItem{306}{rie-orig-F-0014}{une fonction uniforme}{rie-en-F-0014}{a single-valued function}{Paris IX}{148}{}
+\ApItem{307}{rie-orig-F-0025}{courants permanents}{rie-en-F-0025}{steady currents}{Paris XX}{149}{}
+\ApItem{308}{rie-orig-F-0025}{ordre de connexion}{rie-en-F-0025}{order of connectivity}{Paris XX}{127}{In this address the order counts the cross-cuts that leave the surface in one piece.}
+\ApItem{309}{rie-orig-F-0025}{sections transverses}{rie-en-F-0025}{cross-cuts}{Paris XX}{127}{}
+\ApItem{310}{rie-orig-F-0025}{surfaces minima}{rie-en-F-0025}{minimal surfaces}{Paris XX}{150}{}
+\ApItem{311}{rie-orig-F-0031}{fonctions automorphes}{rie-en-F-0031}{automorphic functions}{Paris XXVI}{151}{}
+\ApItem{312}{rie-orig-F-0034}{problème de contour}{rie-en-F-0034}{boundary-value problem}{Paris XXIX}{152}{}
+\ApItem{313}{rie-orig-F-0036}{variété triplement étendue}{rie-en-F-0036}{triply extended manifold}{Paris XXXI}{153}{A three-dimensional manifold.}
+\ApItem{314}{rie-orig-F-0166}{fonction entière}{rie-en-F-0166}{polynomial}{Paris 125}{65}{Here the finite degree is specified. Compare the German text on p. 115.}
+\ApItem{315}{rie-orig-F-0166}{fonction uniforme}{rie-en-F-0166}{single-valued function}{Paris 125}{43}{}
+\ApItem{316}{rie-orig-F-0166}{points de ramification}{rie-en-F-0166}{branch points}{Paris 125}{154}{}
+\ApItem{317}{rie-orig-F-0168}{fonctions algébriques de z ramifiées}{rie-en-F-0168}{algebraic functions of z branched}{Paris 127}{154}{}
+\ApItem{318}{rie-orig-F-0169}{intégrales de deuxième et de troisième espèces}{rie-en-F-0169}{integrals of the second and third kinds}{Paris 128}{155}{}
+\ApFinish{app-R-g16}
+\ApBegin{app-R-bib}{0}{English references}{Riemann\enspace / \enspace 1 / 12}
+{\small References give parallels in English mathematical, historical and specialist literature. Some document a concept under a different name. The number returns to the first relevant glossary entry. Select \textit{Source} to open the work or its catalogue record.\par}\bigskip
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{1}{James Harkness and Frank Morley, A Treatise on the Theory of Functions (Macmillan, 1893), pp. 8–14 (fundamental operations and functions).}{https://books.google.com/books/about/A_Treatise_on_the_Theory_of_Functions.html?id=kJltAAAAMAAJ}{1}
+\ApBib{2}{Richard Dedekind and Heinrich Weber, Theory of Algebraic Functions of One Variable, translated by John Stillwell (AMS and LMS, 2012), §§15 and 23 (orders and differential quotients).}{https://books.google.com/books/about/Theory_of_Algebraic_Functions_of_One_Var.html?id=Qxte2mhlEOYC}{2}
+\ApBib{3}{Bernhard Riemann, Collected Papers, translated by Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper I, Foundations for a General Theory of Functions of a Complex Variable.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{3}
+\ApBib{4}{Reinhold Remmert, From Riemann Surfaces to Complex Spaces, Séminaires et Congrès 3 (1998), pp. 203–241, §1.1 (Riemann's covering principle).}{https://smf.emath.fr/publications/riemann-surfaces-complex-spaces}{4}
+\ApBib{5}{H. F. Baker, Abelian Functions: Abel's Theorem and the Allied Theory of Theta Functions (Cambridge University Press, 1897), chapter I, §2 (places and sheets of a Riemann surface).}{https://assets.cambridge.org/97805214/98777/excerpt/9780521498777_excerpt.pdf}{5}
+\ApBib{6}{François Lê, “Are the genre and the Geschlecht one and the same number?” An inquiry into Alfred Clebsch's Geschlecht, Historia Mathematica 53 (2020), pp. 71–107 (Riemann's notion of connectivity).}{https://math.univ-lyon1.fr/~fle/Accueil_files/Article_genus_postprint.pdf}{6}
+\ApBib{7}{A. R. Forsyth, Theory of Functions of a Complex Variable (Cambridge University Press, 1893), pp. 312 ff. (simple and multiple connection and cross-cuts).}{https://archive.org/details/theoryoffunction00fors}{8}
+\ApBib{8}{A. R. Forsyth, Theory of Functions of a Complex Variable (Cambridge University Press, 1893), chapter I (single-valued, monodromic and branch points).}{https://archive.org/details/theoryoffunction00fors}{11}
+\ApBib{9}{L. D. Kudryavtsev, Dirichlet principle, Encyclopedia of Mathematics (English online edition).}{https://encyclopediaofmath.org/wiki/Dirichlet_principle}{13}
+\ApBib{10}{Friedrich Kohlrausch, An Introduction to Physical Measurements, translated by T. H. Waller and H. R. Procter, 2nd English ed. (J. \& A. Churchill, 1883), p. 252 (Quantity of Electricity in a Leyden Jar).}{https://openlibrary.org/works/OL43425488W/An_introduction_to_physical_measurements_with_appendices_on_absolute_electrical_measurement_etc}{16}
+\ApBib{11}{James Clerk Maxwell, A Treatise on Electricity and Magnetism, vol. 1 (Clarendon Press, 1873), part I (Electrostatics).}{https://doi.org/10.3931/e-rara-8841}{18}
+\ApBib{12}{Bernhard Riemann, Collected Papers, translated by Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper II (distribution of electrical charge in ponderable bodies).}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{19}
+\ApBib{13}{W. H. Besant, Phoronomy, Nature 45 (1892), pp. 462–463 (historical terminology for kinematics).}{https://doi.org/10.1038/045462b0}{20}
+\ApFinish{app-R-bib}
+\ApBegin{app-R-b2}{1}{English references   14--26}{Riemann\enspace / \enspace 2 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{14}{James Clerk Maxwell, A Treatise on Electricity and Magnetism, vol. 1 (Clarendon Press, 1873), part II, chapters VI–IX (distribution of currents and conduction).}{https://doi.org/10.3931/e-rara-8841}{21}
+\ApBib{15}{T. O'Conor Sloane, The Standard Electrical Dictionary (New York, 1892), entry Tension.}{https://www.gutenberg.org/ebooks/26535}{22}
+\ApBib{16}{T. O'Conor Sloane, The Standard Electrical Dictionary (New York, 1892), entries Nobili's Rings, German Silver and Battery, Peroxide of Lead.}{https://www.gutenberg.org/ebooks/26535}{23}
+\ApBib{17}{Leopoldo Nobili, Memoirs on Colours in General, and Particularly on a New Chromatic Scale Deduced from Metallochromy for Scientific and Practical Purposes, Scientific Memoirs, ed. Richard Taylor, vol. 1 (English translation, 1837), opening experimental description.}{https://en.wikisource.org/wiki/Scientific_Memoirs/1/Memoirs_on_Colours_in_general\%2C_and_particularly_on_a_new_Chromatic_Scale_deduced_from_Metallochromy_for_Scientific_and_Practical_Purposes}{26}
+\ApBib{18}{E. T. Copson, Asymptotic Expansions (Cambridge University Press, 1965), §1.1, p. 3 (semiconvergent series).}{https://assets.cambridge.org/97805216/04826/excerpt/9780521604826_excerpt.pdf}{27}
+\ApBib{19}{F. W. J. Olver and L. C. Maximon, Bessel Functions, NIST Digital Library of Mathematical Functions (2010–), chapter 10, §10.2(ii), Cylinder Functions.}{https://dlmf.nist.gov/10.2}{28}
+\ApBib{20}{Ernesto Girondo and Gabino González-Diez, Introduction to Compact Riemann Surfaces and Dessins d'Enfants (Cambridge University Press, 2012), §1.1 (basic definitions, including branch values).}{https://books.google.com/books/about/Introduction_to_Compact_Riemann_Surfaces.html?id=2SoLO_jknL4C}{30}
+\ApBib{21}{Bernhard Riemann, Collected Papers, translated by Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper IV (the theory of functions represented by the hypergeometric series).}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{31}
+\ApBib{22}{Peter V. Dovbush and Steven G. Krantz, A Second Course in Complex Analysis (Chapman \& Hall/CRC, 2026), chapter 4, p. 120 (banks of a branch cut).}{https://www.routledge.com/A-Second-Course-in-Complex-Analysis/Dovbush-Krantz/p/book/9781041197140}{32}
+\ApBib{23}{Encyclopedia of Mathematics (English online edition), entry Differential on a Riemann surface (closed and exact differentials).}{https://encyclopediaofmath.org/wiki/Differential_on_a_Riemann_surface}{36}
+\ApBib{24}{Bernhard Riemann, Collected Papers, translated by Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper VI, part 3 (discontinuity and boundary conditions).}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{38}
+\ApBib{25}{James Harkness and Frank Morley, A Treatise on the Theory of Functions (Macmillan, 1893), pp. 427–446 (Abelian integrals and class-moduli).}{https://books.google.com/books/about/A_Treatise_on_the_Theory_of_Functions.html?id=kJltAAAAMAAJ}{41}
+\ApBib{26}{A. R. Forsyth, Theory of Functions of a Complex Variable (Cambridge University Press, 1893), §§224–238 (moduli of periodicity and special kinds of Abelian integrals).}{https://archive.org/details/theoryoffunction00fors}{42}
+\ApFinish{app-R-b2}
+\ApBegin{app-R-b3}{1}{English references   27--39}{Riemann\enspace / \enspace 3 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{27}{B. Deconinck, Multidimensional Theta Functions, NIST Digital Library of Mathematical Functions (2010–), chapter 21, §§21.2–21.3 (definitions and periodicity).}{https://dlmf.nist.gov/21}{49}
+\ApBib{28}{Bernhard Riemann, On the Number of Prime Numbers less than a Given Quantity, translated by David R. Wilkins, preliminary version, December 1998.}{https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf}{51}
+\ApBib{29}{Bernhard Riemann, Collected Papers, translated by R. Baker, C. Christenson and H. Orde, Kendrick Press, 2004, paper VII, p. 135, distribution of prime numbers.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{53}
+\ApBib{30}{Bernhard Riemann, On the Propagation of Plane Air Waves of Finite Amplitude, translated by U. Parpart and S. Bardwell, International Journal of Fusion Energy 2, no. 3 (1980), pp. 1–24.}{https://www.wlym.com/archive/oakland/docs/1980IJFE.pdf\#page=4}{69}
+\ApBib{31}{James Clerk Maxwell, Theory of Heat, 1871, Thermodynamics, pp. 168 ff.}{https://upload.wikimedia.org/wikipedia/commons/b/b8/J._Clerk_Maxwell._Theory_of_Heat_\%281871\%29.pdf\#page=181}{71}
+\ApBib{32}{Encyclopedia of Mathematics, Differential form, section on exact forms and exterior differentiation.}{https://encyclopediaofmath.org/wiki/Differential_form}{73}
+\ApBib{33}{D. I. Ketcheson, R. J. LeVeque and M. J. del Razo, Riemann Problems and Jupyter Solutions, SIAM, 2020, chapter on the Euler equations of gas dynamics.}{https://www.clawpack.org/riemann_book/html/Euler.html}{78}
+\ApBib{34}{Stephen McAdams, The Perceptual Representation of Timbre, in Timbre: Acoustics, Perception, and Cognition, 2019, chapter 2.}{https://doi.org/10.1007/978-3-030-14832-4_2}{81}
+\ApBib{35}{S. Chandrasekhar, Ellipsoidal Figures of Equilibrium, Yale University Press, 1969, Dirichlet's problem, Dedekind's theorem and the Riemann ellipsoids.}{https://search.worldcat.org/title/Ellipsoidal-figures-of-equilibrium/oclc/57269}{82}
+\ApBib{36}{E. J. Routh, An Elementary Treatise on the Dynamics of a System of Rigid Bodies, Macmillan, 1869, principal axes, rotations and small oscillations.}{https://books.google.com/books?id=Qzk7AQAAMAAJ}{83}
+\ApBib{37}{Ludwik Silberstein, Vectorial Mechanics, Macmillan, 1913, pp. 65 and 79, conservation of areas, vis viva and the invariable plane.}{https://upload.wikimedia.org/wikipedia/commons/e/ed/Vectorial_mechanics_\%28IA_vectorialmechani00silbrich\%29.pdf}{85}
+\ApBib{38}{Hermann von Helmholtz, On Integrals of the Hydrodynamical Equations, which Express Vortex-Motion, translated by P. G. Tait, Philosophical Magazine, series 4, 33 (1867), pp. 485–512.}{https://doi.org/10.1080/14786446708639824}{86}
+\ApBib{39}{Bernhard Riemann, Collected Papers, translated by R. Baker, C. Christenson and H. Orde, Kendrick Press, 2004, paper X, motion of a homogeneous fluid ellipsoid.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{90}
+\ApFinish{app-R-b3}
+\ApBegin{app-R-b4}{1}{English references   40--52}{Riemann\enspace / \enspace 4 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{40}{D. D. Sokolov et al., Saddle point, Encyclopedia of Mathematics.}{https://encyclopediaofmath.org/wiki/Saddle_point}{92}
+\ApBib{41}{H. F. Baker, Abelian Functions: Abel's Theorem and the Allied Theory of Theta Functions, Cambridge University Press, 1897 (1995 reprint), chapter X, especially §§175–188.}{https://assets.cambridge.org/97805214/98777/toc/9780521498777_toc.pdf}{94}
+\ApBib{42}{E. G. Goluzina et al., Limit elements, Encyclopedia of Mathematics, the discussion of sections or cross cuts.}{https://encyclopediaofmath.org/wiki/Limit_elements}{96}
+\ApBib{43}{Encyclopedia of Mathematics, Analytic function, complex differentiation and analyticity.}{https://encyclopediaofmath.org/wiki/Analytic_function}{97}
+\ApBib{44}{Bernhard Riemann, On the Representation of a Function by a Trigonometric Series, in Collected Papers, translated by R. Baker, C. Christenson and H. Orde, Kendrick Press, 2004, pp. 219–256.}{https://www.exhibit.xavier.edu/oresme_2014Feb/2/}{98}
+\ApBib{45}{Encyclopedia of Mathematics, Riemann integral, definition of the definite integral.}{https://encyclopediaofmath.org/wiki/Riemann_integral}{99}
+\ApBib{46}{A. A. Konyushkov et al., Oscillation of a function, Encyclopedia of Mathematics.}{https://encyclopediaofmath.org/wiki/Oscillation_of_a_function}{100}
+\ApBib{47}{Encyclopedia of Mathematics, Differential calculus, derivatives and extrema.}{https://encyclopediaofmath.org/wiki/Differential_calculus}{101}
+\ApBib{48}{Bernhard Riemann, On the Hypotheses which lie at the Bases of Geometry, translated by William Kingdon Clifford, Nature 8 (1873), pp. 14–17, 36–37, transcribed by D. R. Wilkins, December 1998.}{https://www.kurims.kyoto-u.ac.jp/EMIS/classics/Riemann/WKCGeom.pdf}{103}
+\ApBib{49}{Bernhard Riemann, Collected Papers, trans. Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper XIV.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{115}
+\ApBib{50}{John Tyndall, Heat as a Mode of Motion, 3rd ed. (1868), lectures on radiant heat.}{https://darwin-online.org.uk/converted/pdf/1868_Tyndall_Heat_mode_motion_A6175.pdf}{116}
+\ApBib{51}{James Clerk Maxwell, A Treatise on Electricity and Magnetism, vol. I (1873), electrostatics and electrokinematics, including Art. 329 on dielectric absorption.}{https://www.cambridge.org/core/books/treatise-on-electricity-and-magnetism/130A7181ECAB0C990FBC2B88341A4141/listing}{117}
+\ApBib{52}{George Boole, A Treatise on Differential Equations (Macmillan, 1859), differential coefficients, exact differential equations and particular integrals.}{https://books.google.com/books/about/A_Treatise_on_Differential_Equations.html?id=cjYNAAAAYAAJ}{118}
+\ApFinish{app-R-b4}
+\ApBegin{app-R-b5}{1}{English references   53--65}{Riemann\enspace / \enspace 5 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{53}{James Clerk Maxwell, A Treatise on Electricity and Magnetism, vol. II (1873), ch. XX, electromagnetic theory of light.}{https://doi.org/10.1017/CBO9780511709340}{119}
+\ApBib{54}{Bernhard Riemann, Collected Papers, trans. Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper XV, periodic functions of several variables.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{120}
+\ApBib{55}{Bernhard Riemann, Collected Papers, trans. Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper XVI, letter to Betti.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{124}
+\ApBib{56}{GLOBAL Italian–English Dictionary (K Dictionaries, 2018), entry 'porre'.}{https://dictionary.cambridge.org/it/dizionario/italiano-inglese/porre}{125}
+\ApBib{57}{Ernesto Girondo and Gabino González-Diez, Introduction to Compact Riemann Surfaces and Dessins d’Enfants (Cambridge University Press, 2012), ch. 1, branch values.}{https://doi.org/10.1017/CBO9781139048910}{126}
+\ApBib{58}{F. W. J. Olver et al. (eds.), NIST Digital Library of Mathematical Functions, §1.10, Functions of a Complex Variable, and §1.9, Complex Numbers.}{https://dlmf.nist.gov/1.10}{127}
+\ApBib{59}{Bernhard Riemann, Collected Papers, trans. Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper XVII, minimal surfaces.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{128}
+\ApBib{60}{Arthur Cayley, The Collected Mathematical Papers, vol. XII (Cambridge University Press, 1897), paper 825, A Memoir on the Abelian and Theta Functions, p. 121.}{https://archive.org/details/collectedmathema12cayluoft}{129}
+\ApBib{61}{Andrew Russell Forsyth, Theory of Functions of a Complex Variable (Cambridge University Press, 1893), geometrical representation of complex quantities and connection of surfaces, p. 312.}{https://archive.org/details/theoryoffunction00fors}{130}
+\ApBib{62}{Daniel A. Murray, Spherical Trigonometry for Colleges and Secondary Schools (Longmans, Green, 1902), ch. I, polar distance.}{https://archive.org/details/sphericaltrigono00murrrich}{131}
+\ApBib{63}{E. P. Dolzhenko, Conformal mapping, Encyclopedia of Mathematics (Springer/EMS, online edition).}{https://encyclopediaofmath.org/wiki/Conformal_mapping}{133}
+\ApBib{64}{Carl Friedrich Gauss, General Investigations of Curved Surfaces of 1827 and 1825, trans. James Caddall Morehead and Adam Miller Hiltebeitel (Princeton, 1902), 1827 §§5–6, 12.}{https://www.gutenberg.org/ebooks/36856}{134}
+\ApBib{65}{NIST Digital Library of Mathematical Functions, §1.11, Zeros of Polynomials.}{https://dlmf.nist.gov/1.11}{137}
+\ApFinish{app-R-b5}
+\ApBegin{app-R-b6}{1}{English references   66--78}{Riemann\enspace / \enspace 6 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{66}{Collins English Dictionary, online edition, entry 'cancel', mathematical sense.}{https://www.collinsdictionary.com/dictionary/english/cancel}{140}
+\ApBib{67}{E. T. Whittaker and G. N. Watson, A Course of Modern Analysis, 4th ed. (Cambridge University Press, 1927), ch. XXII, elliptic integrals of the first kind, pp. 515ff.}{https://assets.cambridge.org/97805215/88072/index/9780521588072_index.pdf}{141}
+\ApBib{68}{Gustav Theodor Fechner, Elements of Psychophysics (1860), §§VII and XVI, trans. Herbert Sidney Langfeld (1912), measurement and psycho-physical processes of sensation.}{https://psychclassics.yorku.ca/Fechner/}{143}
+\ApBib{69}{Henry Gray, Anatomy of the Human Body, 20th ed., ed. Warren H. Lewis (Lea \& Febiger, 1918), Temporal Bone and The Organ of Hearing (Middle Ear and Internal Ear).}{https://www.biodiversitylibrary.org/bibliography/20311}{145}
+\ApBib{70}{Andrew Bell, Bryn Davies and Habib Ammari, Bernhard Riemann, the Ear, and an Atom of Consciousness, Foundations of Science 27 (2022), 855–873, discussion of Klang.}{https://doi.org/10.1007/s10699-021-09813-1}{146}
+\ApBib{71}{Bernhard Riemann, The Mechanism of the Ear, trans. David Cherry, Robert Gallagher and John Sigerson, Fusion 6(3) (1984), 31–38, §2.}{https://www.wlym.com/archive/fusion/fusion/19840910-fusion.pdf}{147}
+\ApBib{72}{Hermann von Helmholtz, The Mechanism of the Ossicles and the Membrana Tympani, trans. James Hinton (New Sydenham Society, 1874), §6, p. 134 (incudo-tympanic articulation).}{https://upload.wikimedia.org/wikipedia/commons/3/38/The_surgical_diseases_of_the_ear_\%28IA_cu31924012165506\%29.pdf}{153}
+\ApBib{73}{Anton von Tröltsch, Treatise on the Diseases of the Ear, Including the Anatomy of the Organ, trans. D. B. St. John Roosa, 2nd American ed. (1869), p. 32, The Posterior and Anterior Pouch.}{https://archive.org/details/treatiseondisea00trlt}{156}
+\ApBib{74}{Wade Chien, Clarinda Northrop, Stephen Levine, Ben Z. Pilch, William T. Peake, John J. Rosowski and Saumil N. Merchant, Anatomy of the Distal Incus in Humans (2009), discussion of the lenticular process and historical anatomy.}{https://pmc.ncbi.nlm.nih.gov/articles/PMC2774412/}{157}
+\ApBib{75}{Bernhard Riemann, Collected Papers, trans. Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper XIX, fractional differentiation.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{159}
+\ApBib{76}{Bernhard Riemann, Collected Papers, trans. Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper XX, theory of residual charge.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{163}
+\ApBib{77}{John Hopkinson, The Residual Charge of the Leyden Jar, Philosophical Transactions of the Royal Society of London 166 (1876), pp. 489–494.}{https://assets.cambridge.org/97811074/55993/excerpt/9781107455993_excerpt.pdf}{166}
+\ApBib{78}{Maxime Bôcher, with E. P. R. Duval, Introduction to Higher Algebra (Macmillan, 1907), matrices and §54, The Adjoint Quadratic Form and Other Invariants.}{https://books.google.com/books/about/Introduction_to_Higher_Algebra.html?hl=en&id=j0gNAAAAYAAJ&output=html_text}{171}
+\ApFinish{app-R-b6}
+\ApBegin{app-R-b7}{1}{English references   79--90}{Riemann\enspace / \enspace 7 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{79}{Bernhard Riemann, Collected Papers, trans. Roger Baker, Charles Christenson and Henry Orde (Kendrick Press, 2004), paper XXII, conduction of heat.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{174}
+\ApBib{80}{Luther Pfahler Eisenhart, Riemannian Geometry (Princeton University Press, 1926), p. 53, Riemannian normal and geodesic coördinates.}{https://books.google.com/books/about/Riemannian_Geometry.html?hl=en&id=kUttAAAAMAAJ&output=html_text}{178}
+\ApBib{81}{F. W. J. Olver et al. (eds.), NIST Digital Library of Mathematical Functions, §1.12(ii), Convergents.}{https://dlmf.nist.gov/1.12.ii}{180}
+\ApBib{82}{James Clerk Maxwell, A Treatise on Electricity and Magnetism, vol. 1, 1873, Preliminary, arts. 16–17 (potentials and exact differentials).}{https://www.cambridge.org/core/books/treatise-on-electricity-and-magnetism/130A7181ECAB0C990FBC2B88341A4141/listing}{184}
+\ApBib{83}{Oliver D. Kellogg, Foundations of Potential Theory, 1929, development in series of spherical harmonics (p. 141) and convergence on the surface of the sphere (p. 256).}{https://doi.org/10.1007/978-3-642-90850-7}{185}
+\ApBib{84}{E. T. Whittaker and G. N. Watson, A Course of Modern Analysis, 3rd ed., 1920, ch. I (complex numbers).}{https://mathshistory.st-andrews.ac.uk/Extras/Watson_books/}{187}
+\ApBib{85}{Andrew R. Forsyth, A Treatise on Differential Equations, 6th ed., 1928, discussion of particular integrals and linear differential equations.}{https://books.google.com/books/about/A_Treatise_on_Differential_Equations.html?id=hQgZ94-coocC}{188}
+\ApBib{86}{F. W. J. Olver et al., eds., NIST Digital Library of Mathematical Functions, online edition (accessed 20 December 2026), ch. 19, section 19.2, Legendre elliptic integrals.}{https://dlmf.nist.gov/19.2}{189}
+\ApBib{87}{F. W. J. Olver et al., eds., NIST Digital Library of Mathematical Functions, online edition (accessed 20 December 2026), ch. 15, section 15.2(i), Gauss series.}{https://dlmf.nist.gov/15.2}{190}
+\ApBib{88}{F. W. J. Olver et al., eds., NIST Digital Library of Mathematical Functions, online edition (accessed 20 December 2026), ch. 29, section 29.18(ii), ellipsoidal coordinates.}{https://dlmf.nist.gov/29.18}{191}
+\ApBib{89}{H. S. Carslaw, Introduction to the Mathematical Theory of the Conduction of Heat in Solids, 2nd ed., 1921, thermal conductivity and the heat equation.}{https://openlibrary.org/books/OL6337319M/Introduction_to_the_mathematical_theory_of_the_conduction_of_heat_in_solids}{192}
+\ApBib{90}{Joseph Fourier, The Analytical Theory of Heat, trans. Alexander Freeman, 1878, ch. II, Equation of the Movement of Heat.}{https://field.biodiversitylibrary.org/item/58161}{193}
+\ApFinish{app-R-b7}
+\ApBegin{app-R-b8}{1}{English references   91--103}{Riemann\enspace / \enspace 8 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{91}{Heinrich Durège, Elements of the Theory of Functions of a Complex Variable, With Especial Reference to the Methods of Riemann, trans. George E. Fisher and Isaac J. Schwatt from the 4th German ed., 1896, connected surfaces, moduli of periodicity and cross-cuts.}{https://books.google.com/books/about/Elements_of_the_Theory_of_Functions_of_a.html?id=xVmqAAAAIAAJ}{194}
+\ApBib{92}{Manfredo P. do Carmo, Differential Geometry of Curves and Surfaces, 1976, section on ruled surfaces and cylinders (rulings).}{https://courses.compute.dtu.dk/01237/DoCarmo_Ruled_Surfaces.pdf}{195}
+\ApBib{93}{Lars V. Ahlfors, Complex Analysis, 3rd ed., 1979, ch. 3, section 3.3, symmetry and reflection in circles.}{https://gregoryberry.net/wp-content/uploads/2024/01/Ahlfors-Complex-Analysis.pdf\#page=97}{199}
+\ApBib{94}{William H. Meeks III and Joaquín Pérez, A Survey on Classical Minimal Surface Theory, 2012, basic theory, Gauss map and Weierstrass representation.}{https://doi.org/10.1090/ulect/060}{200}
+\ApBib{95}{Bernhard Riemann, Collected Papers, trans. Roger Baker, Charles Christenson and Henry Orde, 2004, paper XXVII, fragment on minimal surfaces.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{202}
+\ApBib{96}{F. W. J. Olver et al., eds., NIST Digital Library of Mathematical Functions, online edition (accessed 20 December 2026), ch. 23, sections 23.15 and 23.18, modular functions and modular transformations.}{https://dlmf.nist.gov/23.18}{203}
+\ApBib{97}{G. H. Hardy and E. M. Wright, An Introduction to the Theory of Numbers, 6th ed., 2008, elementary number theory, congruences and irrational numbers.}{https://academic.oup.com/book/54489}{204}
+\ApBib{98}{Hans Rademacher and Emil Grosswald, Dedekind Sums, 1972, chs. 2, 4 and 6 (reciprocity, modular transformations and the history of Dedekind's commentary).}{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/rademacher2.pdf}{205}
+\ApBib{99}{Carl Friedrich Gauss, Disquisitiones Arithmeticae, trans. Arthur A. Clarke, 1965, art. 77.}{https://www.jstor.org/stable/j.ctt1cc2mnd}{210}
+\ApBib{100}{Charles A. Weibel, History of Homological Algebra, in I. M. James, ed., History of Topology, 1999, section Riemann and Betti (discussion of Streck, boundaries and connectivity).}{https://metaphor.ethz.ch/x/2025/hs/401-3132-00L/ex/historyweibel.pdf}{211}
+\ApBib{101}{F. W. J. Olver et al., eds., NIST Digital Library of Mathematical Functions, online edition (accessed 20 December 2026), ch. 21, section 21.2, Riemann theta functions and characteristics.}{https://dlmf.nist.gov/21.2}{217}
+\ApBib{102}{A. V. Tsiganov, On tensor invariants for integrable cases of Euler, Lagrange and Kovalevskaya rigid body motion, Izvestiya: Mathematics 89 (2025), 372–398, discussion of functional determinants (p. 376).}{https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=9618&wshow=paper}{218}
+\ApBib{103}{H. F. Baker, Abel's Theorem and the Allied Theory, Including the Theory of the Theta Functions, 1897, section 7 (moduli), ch. X (theta functions), ch. XIII (radical functions and characteristics), and section 103 (integral functions of finite dimension).}{https://archive.org/details/abeltheoralltheor00bakerich}{219}
+\ApFinish{app-R-b8}
+\ApBegin{app-R-b9}{1}{English references   104--116}{Riemann\enspace / \enspace 9 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{104}{Harold B. Dunkel, Herbart, Johann Friedrich (1776–1841), Encyclopedia of Philosophy, 1967, bibliography updated 2005, section Eidolology.}{https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/herbart-johann-friedrich-1776-1841}{224}
+\ApBib{105}{Erhard Scholz, Herbart's Influence on Bernhard Riemann, Historia Mathematica 9 (1982), 413–440, epistemology and science.}{https://doi.org/10.1016/0315-0860(82)90106-9}{225}
+\ApBib{106}{Umberto Bottazzini and Rossana Tazzioli, Naturphilosophie and Its Role in Riemann's Mathematics, Revue d'histoire des mathématiques 1 (1995), 3–38, especially section 2.}{https://www.numdam.org/item/RHM_1995__1_1_3_0/}{226}
+\ApBib{107}{Frederick C. Beiser, Johann Friedrich Herbart: Grandfather of Analytic Philosophy, 2022, ch. 12, General Metaphysics.}{https://doi.org/10.1093/oso/9780192849854.003.0013}{227}
+\ApBib{108}{José Ferreirós, Riemann's Habilitationsvortrag at the Crossroads of Mathematics, Physics, and Philosophy, in J. Ferreirós and J. Gray, eds., The Architecture of Modern Mathematics, 2006, discussion of the psychological fragments (pp. 77–79).}{https://philpeople.org/profiles/jose-ferreiros/publications?app=philpapers}{228}
+\ApBib{109}{Bernhard Riemann, Philosophical Fragments, trans. David Cherry, 21st Century Science \& Technology 8(4), winter 1995–96, 50–62, parts I–III.}{https://risingtidefoundation.net/wp-content/uploads/2019/10/riemann-philosophical_fragments.pdf}{229}
+\ApBib{110}{Bernhard Riemann, On Psychology and Metaphysics: Being the Philosophical Fragments of Bernhard Riemann, trans. C. J. Keyser, The Monist 10 (1900), 198–215.}{https://doi.org/10.5840/monist19001029}{230}
+\ApBib{111}{Frederick C. Beiser, Gustav Theodor Fechner, Stanford Encyclopedia of Philosophy, 2020, sections 4–5 (plant souls and the soul of the universe).}{https://plato.stanford.edu/entries/fechner/}{231}
+\ApBib{112}{Immanuel Kant, Critique of the Power of Judgment, trans. Paul Guyer and Eric Matthews, 2000, Analytic of the Teleological Power of Judgment.}{https://www.cambridge.org/core/books/abs/critique-of-the-power-of-judgment/first-division-analytic-of-the-teleological-power-of-judgment/5CBF3F53F8E99AF8F6EEF72E22BFE903}{232}
+\ApBib{113}{Antoine Lavoisier, Elements of Chemistry, trans. Robert Kerr, 1790, part I, ch. IV (elastic fluids).}{https://www.gutenberg.org/files/30775/30775-h/30775-h.htm}{233}
+\ApBib{114}{Charles Hodge, Systematic Theology, vol. I, 1871, chapter on Providence, government of God.}{https://ccel.org/ccel/hodge/theology1/theology1.iv.xi.ii.html}{236}
+\ApBib{115}{Immanuel Kant, The Metaphysics of Morals, trans. Mary Gregor, ed. Lara Denis, 2nd ed., 2017, Introduction (choice and will).}{https://assets.cambridge.org/97811070/86395/excerpt/9781107086395_excerpt.pdf}{237}
+\ApBib{116}{Detlef Laugwitz, Bernhard Riemann 1826–1866: Turning Points in the Conception of Mathematics, trans. Abe Shenitzer, 1999, sections 4.4.3 and 4.6 (p. 333), method of limits and correlative concepts.}{https://doi.org/10.1007/978-0-8176-4777-3}{238}
+\ApFinish{app-R-b9}
+\ApBegin{app-R-b10}{1}{English references   117--129}{Riemann\enspace / \enspace 10 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{117}{Andrew Bell et al., Bernhard Riemann, the Ear, and an Atom of Consciousness, Foundations of Science 27 (2022), 855–873, section 8 (agency and mind-masses).}{https://doi.org/10.1007/s10699-021-09813-1}{242}
+\ApBib{118}{Immanuel Kant, Theoretical Philosophy, 1755–1770, trans. David Walford and Ralf Meerbote, 1992, Attempt to Introduce the Concept of Negative Magnitudes into Philosophy, General Remark (real and logical grounds, Ak. 2:202).}{https://users.manchester.edu/facstaff/ssnaragon/kant/Helps/WritingsData.htm}{243}
+\ApBib{119}{Edward L. Nichols and William S. Franklin, The Elements of Physics, vol. I, Mechanics and Heat, 1896, art. 117 (principal stretches or dilatations).}{https://upload.wikimedia.org/wikipedia/commons/b/bd/The_elements_of_physics._A_college_text-book_\%28IA_elementsofphysic01nichrich\%29.pdf\#page=99}{249}
+\ApBib{120}{John Derbyshire, Prime Obsession: Bernhard Riemann and the Greatest Unsolved Problem in Mathematics, 2003, ch. 8 (habilitation and trial lecture).}{https://www.nationalacademies.org/read/10532/chapter/10}{256}
+\ApBib{121}{Einar Hille, Mathematics and Mathematicians from Abel to Zermelo, Mathematics Magazine 26 (1953), 127–146, section 2 (German academic system), as excerpted in MacTutor.}{https://mathshistory.st-andrews.ac.uk/Extras/Whos_who_1852/}{257}
+\ApBib{122}{Michael Faraday, Experimental Researches in Electricity, vol. I, 1839, art. 1249 (residual charge of the Leyden jar).}{https://museufaraday.tecnico.ulisboa.pt/Books/Experimental\%20Researches\%20in\%20Electricity\%2C\%20Volume\%201\%2C\%20by\%20Michael\%20Faraday.html}{258}
+\ApBib{123}{Richard Dedekind, Life of Bernhard Riemann, in Bernhard Riemann, Collected Papers, trans. Roger Baker, Charles Christenson and Henry Orde, 2004, biographical appendix.}{https://old.maa.org/press/maa-reviews/bernhard-riemann-collected-papers}{263}
+\ApBib{124}{Felix Klein, On Riemann’s Theory of Algebraic Functions and Their Integrals, translated by Frances Hardcastle, 1893, treatment of moduli of periodicity.}{https://books.google.com/books?id=QJY5AQAAMAAJ}{265}
+\ApBib{125}{H. F. Baker, Abel’s Theorem and the Allied Theory, Including the Theory of the Theta Functions, 1897, ch. XVI, §§291–293 (products of theta functions and addition theorems).}{https://archive.org/details/abeltheoralltheor00bakerich}{266}
+\ApBib{126}{NIST Digital Library of Mathematical Functions, online edition, §21.2 (Riemann theta functions, period matrices and characteristics), accessed 20 December 2026.}{https://dlmf.nist.gov/21.2}{267}
+\ApBib{127}{François Lê, Are the genre and the Geschlecht one and the same number? An inquiry into Alfred Clebsch’s Geschlecht, postprint, April 2020, discussion of Riemann’s connectivity and cross-cuts.}{https://math.univ-lyon1.fr/~fle/Accueil_files/Article_genus_postprint.pdf}{268}
+\ApBib{128}{Edgar Dehn, Algebraic Equations: An Introduction to the Theories of Lagrange and Galois, Columbia University Press, 1930, ch. I, Integral Function.}{https://doi.org/10.7312/dehn90220-003}{271}
+\ApBib{129}{H. F. Baker, Abel’s Theorem and the Allied Theory, Including the Theory of the Theta Functions, 1897, ch. XVII, §§294–305 (groups of characteristics and azygetic systems).}{https://archive.org/details/abeltheoralltheor00bakerich}{272}
+\ApFinish{app-R-b10}
+\ApBegin{app-R-b11}{1}{English references   130--142}{Riemann\enspace / \enspace 11 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{130}{Norbert A’Campo, Lizhen Ji and Athanase Papadopoulos, On the Early History of Moduli and Teichmüller Spaces, 2016, discussion of Riemann’s moduli of the class, pp. 11–12.}{https://arxiv.org/abs/1602.07208}{274}
+\ApBib{131}{H. F. Baker, Abel’s Theorem and the Allied Theory, Including the Theory of the Theta Functions, 1897, ch. II, §§15–22 (normal integrals of the first kind and dependence on the choice of period loops).}{https://archive.org/details/abeltheoralltheor00bakerich}{276}
+\ApBib{132}{H. F. Baker, Abel’s Theorem and the Allied Theory, Including the Theory of the Theta Functions, 1897, ch. X, §§181 and 188 (identical vanishing of the theta function).}{https://archive.org/details/abeltheoralltheor00bakerich}{278}
+\ApBib{133}{Arthur Cayley, A Memoir on the Abelian and Theta Functions, in The Collected Mathematical Papers, vol. XII, Cambridge University Press, 1897, p. 121 (functional determinant).}{https://www.cambridge.org/core/books/abs/collected-mathematical-papers/825-a-memoir-on-the-abelian-and-theta-functions/09C87EF8AB29170BECD7BF10D9120ABD}{280}
+\ApBib{134}{Jeremy J. Gray, Linear Differential Equations and Group Theory from Riemann to Poincaré, 2nd ed., Birkhäuser, 2000, ch. I (Riemann’s P-function), ch. II (logarithmic terms), and ch. III (Schwarz’s triangles and reflection).}{https://link.springer.com/book/10.1007/978-0-8176-4773-5}{281}
+\ApBib{135}{NIST Digital Library of Mathematical Functions, online edition, §15.6 (integral representations of hypergeometric functions), accessed 20 December 2026.}{https://dlmf.nist.gov/15.6}{283}
+\ApBib{136}{Arthur Erdélyi, Hypergeometric Functions of Two Variables, Acta Mathematica 83 (1950), 131–164, p. 136 (double circuits of Pochhammer–Jordan type).}{https://doi.org/10.1007/BF02392635}{284}
+\ApBib{137}{NIST Digital Library of Mathematical Functions, online edition, §19.2 (Legendre’s integrals, complete and incomplete), accessed 20 December 2026.}{https://dlmf.nist.gov/19.2}{288}
+\ApBib{138}{William E. Boyce and Richard C. DiPrima, Elementary Differential Equations and Boundary Value Problems, 10th ed., 2012, §2.6 (exact equations and integrating factors).}{https://cs.mcgill.ca/~akroit/math/diffeq/Boyce\%20and\%20DiPrima\%20Elementary\%20Differential\%20Equations\%20and\%20Boundary\%20Value\%20Problems.pdf}{289}
+\ApBib{139}{NIST Digital Library of Mathematical Functions, online edition, §15.10(i) (fundamental solutions and differences of exponents), accessed 20 December 2026.}{https://dlmf.nist.gov/15.10}{290}
+\ApBib{140}{Merriam-Webster Dictionary, entry note, noun, online edition, accessed 20 December 2026.}{https://www.merriam-webster.com/dictionary/note}{295}
+\ApBib{141}{H. F. Baker, Abel’s Theorem and the Allied Theory, Including the Theory of the Theta Functions, 1897, ch. XIII, §§246–249 (bitangents of a plane quartic curve).}{https://archive.org/details/abeltheoralltheor00bakerich}{296}
+\ApBib{142}{George Salmon, A Treatise on the Analytic Geometry of Three Dimensions, 1882, p. 308 (curve of intersection of two surfaces).}{https://books.google.com/books?id=BTkNAAAAYAAJ}{297}
+\ApFinish{app-R-b11}
+\ApBegin{app-R-b12}{1}{English references   143--155}{Riemann\enspace / \enspace 12 / 12}
+\ApStart\fontsize{10.25}{12.6}\selectfont
+\ApBib{143}{Oscar Zariski, Algebraic Surfaces, first ed. 1935, reprint 1995, chapter on simple and double integrals on an algebraic surface.}{https://link.springer.com/book/10.1007/978-3-642-61991-5}{298}
+\ApBib{144}{NIST Digital Library of Mathematical Functions, online edition, §15.2 (branches and branch cuts of hypergeometric functions), accessed 20 December 2026.}{https://dlmf.nist.gov/15.2}{299}
+\ApBib{145}{NIST Digital Library of Mathematical Functions, online edition, §6.2(i) (logarithmic integral), accessed 20 December 2026.}{https://dlmf.nist.gov/6.2}{303}
+\ApBib{146}{I. S. Gradshteyn and I. M. Ryzhik, Table of Integrals, Series, and Products, 7th ed., 2007, §0.330 (asymptotic or semiconvergent series).}{https://mathtable.com/gr/index.html}{304}
+\ApBib{147}{Merriam-Webster Dictionary, entry list, noun, online edition, accessed 20 December 2026.}{https://www.merriam-webster.com/dictionary/list}{305}
+\ApBib{148}{Lars V. Ahlfors, Complex Analysis, 3rd ed., 1979, p. 70 (single-valued branches of analytic functions).}{https://www.matem.unam.mx/~hector/\%5BLars_Ahlfors\%5D_Complex_Analysis_\%28Third_Edition\%29.pdf\#page=86}{306}
+\ApBib{149}{Horace Lamb, Hydrodynamics, 6th ed., Cambridge University Press, 1932, treatment of steady liquid motion in two dimensions.}{https://ci.nii.ac.jp/ncid/BA60160268}{307}
+\ApBib{150}{Encyclopedia of Mathematics, online edition, entry Minimal Surface, accessed 20 December 2026.}{https://encyclopediaofmath.org/wiki/Minimal_surface}{310}
+\ApBib{151}{Encyclopedia of Mathematics, online edition, entry Automorphic Function, accessed 20 December 2026.}{https://encyclopediaofmath.org/wiki/Automorphic_function}{311}
+\ApBib{152}{Richard Courant and David Hilbert, Methods of Mathematical Physics, vol. II: Partial Differential Equations, Interscience, 1962, discussion of boundary value problems and Green’s functions.}{https://books.google.com/books?id=1RAJAQAAIAAJ}{312}
+\ApBib{153}{Bernhard Riemann, On the Hypotheses Which Lie at the Bases of Geometry, translated by William Kingdon Clifford, 1873, discussion of triply extended magnitudes and manifoldness.}{https://mathshistory.st-andrews.ac.uk/Extras/Riemann_geometry/}{313}
+\ApBib{154}{H. F. Baker, Abelian Functions: Abel's Theorem and the Allied Theory of Theta Functions, Cambridge University Press, 1897 (1995 reprint), chapter I, algebraic functions and Riemann surfaces.}{https://assets.cambridge.org/97805214/98777/excerpt/9780521498777_excerpt.pdf}{316}
+\ApBib{155}{H. F. Baker, Abelian Functions: Abel's Theorem and the Allied Theory of Theta Functions, Cambridge University Press, 1897 (1995 reprint), chapters I–VIII, the theory of Abelian integrals.}{https://assets.cambridge.org/97805214/98777/toc/9780521498777_toc.pdf}{318}
+\ApFinish{app-R-b12}
+\endgroup
