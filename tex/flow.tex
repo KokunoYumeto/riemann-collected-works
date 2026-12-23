@@ -69,3 +69,8 @@
 \newcommand{\RJump}[2]{\hyperlink{\ThisPrefix#1}{#2}}
 \newcommand{\RNum}[2]{\Go{\ThisPrefix#1}{#2}}
 \newcommand{\RDest}[1]{\leavevmode\raisebox{12pt}[0pt][0pt]{\hypertarget{\ThisPrefix#1}{}}}
+
+% Misprints of the print. The circle in the text leads to the list, the list leads back to both texts.
+\newcommand{\Ring}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}
+\newcommand{\Sic}[1]{\mbox{\raisebox{14pt}[0pt][0pt]{\hypertarget{\ThisPrefix sic-#1}{}}\hyperlink{sic-#1}{\Ring}}}
+\newcommand{\OldSquare}{\mbox{\hyperlink{rie-squares}{\Ring}}}
