@@ -74,3 +74,7 @@
 \newcommand{\Ring}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}
 \newcommand{\Sic}[1]{\mbox{\raisebox{14pt}[0pt][0pt]{\hypertarget{\ThisPrefix sic-#1}{}}\hyperlink{sic-#1}{\Ring}}}
 \newcommand{\OldSquare}{\mbox{\hyperlink{rie-squares}{\Ring}}}
+
+% the dots of a contents line (\RDots) or the space (\RSpace) before its page number; when the line is full, both go to the next line with the number
+\newcommand{\RDots}{\unskip\penalty50\hbox{}\nobreak\dotfill}
+\newcommand{\RSpace}{\unskip\penalty50\hbox{}\nobreak\hfill}

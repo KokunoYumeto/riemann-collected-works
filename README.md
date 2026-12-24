@@ -4,26 +4,32 @@ Riemann's *Gesammelte mathematische Werke und wissenschaftlicher Nachlass* in th
 *Nachträge* of 1902 (edited by Max Noether and Wilhelm Wirtinger). From the French edition (*Œuvres mathématiques de Riemann*, Paris 1898, translated by Léonce Laugel) it has the opening
 pages with Charles Hermite's preface and Felix Klein's address, and pp. 125–128 for comparison. AI models transcribed the texts from the scans and translated them into English.
 
-**Reader, version 2, 23 December 2026:** [PDF](pdf/Riemann_Collected_Works_Original_and_English.pdf) (1,023 pages) · [LaTeX source](tex/). The same edition is
-[2612.05001 on Hexagon](https://hexagonmath.org/2612.05001).
+**Reader, version 3, 24 December 2026:** [PDF](pdf/Riemann_Collected_Works_Original_and_English.pdf) (1,026 pages) · [LaTeX source](tex/). On Hexagon the edition is
+[2612.05001](https://hexagonmath.org/2612.05001); version 3 follows there when version 2 is public.
 
 The original stands first and the English after it. The contents lead to both languages, and a page number of the print in the margin opens the same place in the other language.
 An appendix gives a guide to the notation, a glossary with references, the misprints of the print and the sources.
 
-## What is new in version 2
+## What is new in version 3
 
-- **The English is unstiffened and revoiced.** The first English version, of 20 December, was accurate, but often stiff, and it did not always sound like the people who are speaking. The
-  running text, about three quarters of the words, was translated again from the original, so that the voices of Riemann, Dedekind, Weber, Klein and the others come through. The two
-  versions say the same thing. Where their wording differs, the difference is one of voice; it does not mean that the first version was wrong.
-  [Passages of both versions beside the original](pdf/Riemann_First_and_Revoiced_English.pdf) (16 pages) show what this means.
-- **144 misprints of the print are marked** with a small circle. The original keeps them, the English has the reading that is meant, and a list at the end of the book gives the reasons.
-- Eleven errors of the transcription are corrected: Works pp. 185, 219, 238, 381, 395, 411, 456 and 493, supplements pp. 7 and 55, and the motto on the Paris title page.
-- Every paper has one English title, wherever it is named.
+- **The whole English text is new now.** In version 2 only the passages in which somebody speaks had been translated again. The short paragraphs between the formulas and many footnotes still had the first
+  English, which was accurate, but stiff, and beside the new text it stood out. These 1,041 paragraphs, and 62 pieces beside the running text (notes to headings, Riemann's outlines of three papers, texts
+  beside figures, a table, the four pages from the French edition), are now translated again from the original as well. Only most headings and the words inside formulas are still those of the first version.
+- **169 misprints of the print are marked,** 25 more than before. The translator had noticed forty places that were new to us; each was looked at in the scans and worked out.
+- **Clifford's Riemann beside ours.** Two pages of the appendix put passages from William Kingdon Clifford's translation of the lecture on the hypotheses of geometry (*Nature*, 1873) next to
+  the new English, and show what the translator was asked.
+- The page numbers at the ends of long lines in the contents stand at the right margin.
+
+**Since version 2:** the voices of Riemann, Dedekind, Weber, Klein and the others come through in the English. [Passages of the first and the new English beside the original](pdf/Riemann_First_and_Revoiced_English.pdf)
+(16 pages) show what this means. The two say the same thing; where their wording differs, the difference is one of voice. Eleven errors of the transcription were corrected (Works pp. 185, 219, 238, 381, 395, 411,
+456 and 493, supplements pp. 7 and 55, and the motto on the Paris title page), and every paper has one English title, wherever it is named.
 
 ## Completeness and checks
 
 - The edition of 1892 and the supplements of 1902 are complete, in the original and in English.
-- All of the revoiced English was read beside the original, sentence by sentence. 42 changes of meaning had been planted for this reading; 40 of them were found.
+- All of the new English was read beside the original, sentence by sentence. 73 changes of meaning had been planted for this reading; 70 of them were found. A program also counted the small words that carry a
+  condition (only, at most, exactly, not, every) in both languages, because readers overlook one that is missing; nothing was lost.
+- The list of misprints was tested: fifteen invented entries were mixed in, and a model that worked the places out threw out all fifteen.
 - Sixteen pages of the German were read beside the scan sign by sign, twelve drawn at random and the four with the most primes. No word, sign, digit, index or prime was wrong there.
 - The misprints of the German volumes were looked up in two or three copies of the print.
 - The transcription as a whole has not been compared with the print a second time, and nobody has certified the mathematical arguments. Corrections are welcome through the
@@ -32,10 +38,10 @@ An appendix gives a guide to the notation, a glossary with references, the mispr
 ## How it was made
 
 - Transcription: Claude Opus 5.5 (Anthropic) at effort xhigh, December 2026, about 10 cents a page.
-- English: GPT-6.2 Sol (OpenAI) at reasoning effort max for the running text ($5.03), at reasoning effort ultra for the short passages between formulas, the headings and the tables;
-  restored passages by GPT-6.3 Astra (OpenAI) at reasoning effort max.
-- Reading of the English beside the original, and the search for misprints: Claude Opus 5.6 (Anthropic) at effort high. Pages about the authors, decisions on every finding, titles and
-  revision of the reader: Claude Opus 5.6 at effort max.
+- English: GPT-6.2 Sol (OpenAI) at reasoning effort max for the running text ($7.19); Claude Opus 5.6 (Anthropic) at effort max for the 62 pieces beside it. The first version, by GPT-6.2 Sol at reasoning
+  effort ultra and GPT-6.3 Astra (OpenAI) at reasoning effort max, still stands in most headings and in the words inside formulas.
+- Reading of the English beside the original: Claude Opus 5.6 at effort high (version 2) and at effort medium (what is new in version 3). Search for misprints: Claude Opus 5.6 at effort high.
+  Pages about the authors, decisions on every finding, titles and revision of the reader: Claude Opus 5.6 at effort max.
 - Glossary: GPT-6.2 Sol at reasoning effort ultra. Comparison of selected passages with the scans, and typesetting: GPT-6.3 Astra at reasoning effort max.
 - Checks of the links, the layout and selected passages of version 1: Gemini 4 Neon (Google) at extra-high effort.
 - Coordination: Floris Alderliefste.

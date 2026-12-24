@@ -428,7 +428,7 @@
 \ApItem{314}{rie-orig-F-0166}{fonction entière}{rie-en-F-0166}{polynomial}{Paris 125}{65}{Here the finite degree is specified. Compare the German text on p. 115.}
 \ApItem{315}{rie-orig-F-0166}{fonction uniforme}{rie-en-F-0166}{single-valued function}{Paris 125}{43}{}
 \ApItem{316}{rie-orig-F-0166}{points de ramification}{rie-en-F-0166}{branch points}{Paris 125}{154}{}
-\ApItem{317}{rie-orig-F-0168}{fonctions algébriques de z ramifiées}{rie-en-F-0168}{algebraic functions of z branched}{Paris 127}{154}{}
+\ApItem{317}{rie-orig-F-0168}{fonctions algébriques de z ramifiées}{rie-en-F-0168}{algebraic functions of z that branch}{Paris 127}{154}{}
 \ApItem{318}{rie-orig-F-0169}{intégrales de deuxième et de troisième espèces}{rie-en-F-0169}{integrals of the second and third kinds}{Paris 128}{155}{}
 \ApFinish{app-R-g16}
 \ApBegin{app-R-bib}{0}{English references}{Riemann\enspace / \enspace 1 / 12}
@@ -627,170 +627,218 @@
 \newcommand{\MisItem}[5]{\MisRow{\raisebox{12pt}[0pt][0pt]{\hypertarget{sic-#1}{}}#1}{#2}{\ApGo{rie-orig-sic-#1}{#3}}{\ApGo{rie-en-sic-#1}{#4}}{#5}\vspace{5.5pt}}
 \newcommand{\MisLabel}{\ApStart\fontsize{10.5}{12.7}\selectfont
 {\sffamily\bfseries\footnotesize\color{AppInk}\MisRow{}{Page}{Print}{Meant}{Reason}}\vspace{4pt}\ApRule\medskip}
-\ApBegin{rie-misprints}{0}{Misprints of the print}{Riemann\enspace / \enspace 1 / 7}
-{\small A small circle\,\Ring\ in the texts leads to this list. The original keeps the reading of the print, and the English gives the reading that is meant. Select an expression to go back to the original (print) or to the English (meant). Old spellings are not listed, and differences of punctuation only are put right in the English without a mark. Works, Suppl. and Paris distinguish the three editions.\par}\medskip
+\ApBegin{rie-misprints}{0}{Misprints of the print}{Riemann\enspace / \enspace 1 / 9}
+{\small A small circle\,\Ring\ in the texts leads to this list. The original keeps the reading of the print, and the English gives the reading that is meant. Select an expression to go back to the original (print) or to the English (meant). Every entry was looked up in the scan. The right reading comes from a calculation, from the sentence itself or from the same formula elsewhere in the book, and the last column says why. Old spellings are not listed, and differences of punctuation only are put right in the English without a mark. Works, Suppl. and Paris distinguish the three editions.\par}\medskip
 \MisLabel
 \MisItem{1}{Works\enspace 8}{\(a_1\)}{\(a_1'\)}{The sheets on the right carry a prime, as a few lines below.}
 \MisItem{2}{Works\enspace 26}{\(O\)}{\(O'\)}{The circle goes around the branch point \(O'\), where \(z=z'\).}
 \MisItem{3}{Works\enspace 35}{zunächt}{zunächst}{}
 \MisItem{4}{Works\enspace 48}{\(\int\limits_r^R \frac{a}{\varrho}\, d\varrho > a\,(\log R - \log r)\)}{\(\int\limits_r^R \frac{a}{\varrho}\, d\varrho = a\,(\log R - \log r)\)}{\(a\) is constant, so the integral has exactly this value.}
 \MisItem{5}{Works\enspace 52}{metallischcn}{metallischen}{}
-\MisItem{6}{Works\enspace 61}{\(\int\left(r\,\frac{\partial u}{\partial z}\,dr-r\,\frac{\partial u}{\partial z}\,dz\right)\)}{\(\int\left(r\,\frac{\partial u}{\partial z}\,dr-r\,\frac{\partial u}{\partial r}\,dz\right)\)}{Only so is the form a complete differential.}
-\MisItem{7}{Works\enspace 65}{\(\left(\frac{x}{2}\right)^{-2m}\)}{\(\left(\frac{x}{2}\right)^{2m}\)}{With \(x=2iq\) this has to give the series for \(F(q)\) on p.~64, which has \(q^{2m}\).}
-\MisItem{8}{Works\enspace 66}{Uebereinstimmuug}{Uebereinstimmung}{}
-\MisItem{9}{Works\enspace 68}{Coordination}{Coordinaten}{}
-\MisItem{10}{Works\enspace 73}{\(\alpha^{\beta'}\)}{\(\alpha_{\beta'}\)}{The index stands below, as in the equation three lines further on.}
-\MisItem{11}{Works\enspace 81}{\((1-xs)^{-a-\beta'-\gamma}\)}{\((1-xs)^{-\alpha-\beta'-\gamma}\)}{So repeated in the note on p.~86.}
-\MisItem{12}{Works\enspace 87}{\(a_{\gamma}\)}{\(\alpha_{\gamma}\)}{One of the coefficients \(\alpha\) in (3) on p.~73.}
-\MisItem{13}{Works\enspace 95}{\(n\)fach zusammenhängend}{\((n+1)\)fach zusammenhängend}{By p.~94, \(n\) cross-cuts make an \((n+1)\)-ply connected surface simply connected.}
-\MisItem{14}{Works\enspace 104}{\(\int\Bigl(\Bigl(\frac{\partial\alpha}{\partial x}-\frac{\partial\beta}{\partial y}\Bigr)^{2}\Bigr)+\Bigl(\frac{\partial\alpha}{\partial y}+\frac{\partial\beta}{\partial x}\Bigr)^{2}\Bigr)\,dT\)}{\(\int\Bigl(\Bigl(\frac{\partial\alpha}{\partial x}-\frac{\partial\beta}{\partial y}\Bigr)^{2}+\Bigl(\frac{\partial\alpha}{\partial y}+\frac{\partial\beta}{\partial x}\Bigr)^{2}\Bigr)\,dT\)}{Three brackets open and four close.}
-\MisItem{15}{Works\enspace 113}{könneu}{können}{}
-\MisItem{16}{Works\enspace 115}{\(z = \gamma\) und \(s = \delta\)}{\(z = \delta\) und \(s = \gamma\)}{In \(\psi(\gamma,\delta)\) the first letter is the value of \(s\); so below, \(s=\gamma_\varrho\), \(z=\delta_\varrho\).}
-\MisItem{17}{Works\enspace 117}{Fuuctionen}{Functionen}{}
+\MisItem{6}{Works\enspace 60}{\(-\sum\frac{(1\pdot 3\Wdots{3}\overline{2m-1})^2}{m!}\cdots\)}{\(+\sum\frac{(1\pdot 3\Wdots{3}\overline{2m-1})^2}{m!}\cdots\)}{With the minus sign \(\frac{\partial u}{\partial r}\) would not vanish for \(r=c\).}
+\MisItem{7}{Works\enspace 60}{\(-\frac{e^{\frac{\pi}{2\beta}(r-2c)}}{\sqrt{r}}\sum\cdots\)}{\(+\frac{e^{\frac{\pi}{2\beta}(r-2c)}}{\sqrt{r}}\sum\cdots\)}{The same sign as in the formula for \(u\) above.}
+\MisItem{8}{Works\enspace 61}{\(\int\left(r\,\frac{\partial u}{\partial z}\,dr-r\,\frac{\partial u}{\partial z}\,dz\right)\)}{\(\int\left(r\,\frac{\partial u}{\partial z}\,dr-r\,\frac{\partial u}{\partial r}\,dz\right)\)}{Only so is the form a complete differential.}
+\MisItem{9}{Works\enspace 65}{\(\left(\frac{x}{2}\right)^{-2m}\)}{\(\left(\frac{x}{2}\right)^{2m}\)}{With \(x=2iq\) this has to give the series for \(F(q)\) on p.~64, which has \(q^{2m}\).}
+\MisItem{10}{Works\enspace 66}{Uebereinstimmuug}{Uebereinstimmung}{}
+\MisItem{11}{Works\enspace 68}{Coordination}{Coordinaten}{}
+\MisItem{12}{Works\enspace 73}{\(\alpha^{\beta'}\)}{\(\alpha_{\beta'}\)}{The index stands below, as in the equation three lines further on.}
+\MisItem{13}{Works\enspace 81}{\((1-xs)^{-a-\beta'-\gamma}\)}{\((1-xs)^{-\alpha-\beta'-\gamma}\)}{So repeated in the note on p.~86.}
+\MisItem{14}{Works\enspace 87}{\(a_{\gamma}\)}{\(\alpha_{\gamma}\)}{One of the coefficients \(\alpha\) in (3) on p.~73.}
+\MisItem{15}{Works\enspace 95}{\(n\)fach zusammenhängend}{\((n+1)\)fach zusammenhängend}{By p.~94, \(n\) cross-cuts make an \((n+1)\)-ply connected surface simply connected.}
+\MisItem{16}{Works\enspace 104}{\(\int\Bigl(\Bigl(\frac{\partial\alpha}{\partial x}-\frac{\partial\beta}{\partial y}\Bigr)^{2}\Bigr)+\Bigl(\frac{\partial\alpha}{\partial y}+\frac{\partial\beta}{\partial x}\Bigr)^{2}\Bigr)\,dT\)}{\(\int\Bigl(\Bigl(\frac{\partial\alpha}{\partial x}-\frac{\partial\beta}{\partial y}\Bigr)^{2}+\Bigl(\frac{\partial\alpha}{\partial y}+\frac{\partial\beta}{\partial x}\Bigr)^{2}\Bigr)\,dT\)}{Three brackets open and four close.}
+\MisItem{17}{Works\enspace 113}{könneu}{können}{}
 \ApFinish{rie-misprints}
-\ApBegin{rie-mis-2}{1}{Misprints   Works 117--Works 250}{Riemann\enspace / \enspace 2 / 7}
+\ApBegin{rie-mis-2}{1}{Misprints   Works 115--Works 209}{Riemann\enspace / \enspace 2 / 9}
 \MisLabel
-\MisItem{18}{Works\enspace 117}{\(\alpha_1 w_1 + \alpha_2 w_2 + \alpha_p w_p + \text{const.}\)}{\(\alpha_1 w_1 + \alpha_2 w_2 + \cdots + \alpha_p w_p + \text{const.}\)}{The sum has \(p\) terms.}
-\MisItem{19}{Works\enspace 119}{\(F(\overset{n_1}{s_1},\ \overset{m_1}{z_1})=0\)}{\(F_1(\overset{n_1}{s_1},\ \overset{m_1}{z_1})=0\)}{The equation between \(s_1\) and \(z_1\) is \(F_1=0\).}
-\MisItem{20}{Works\enspace 128}{\(v^{2v_p}\)}{\(e^{2v_p}\)}{The series goes by the quantities \(e^{2v_\mu}\).}
-\MisItem{21}{Works\enspace 154}{\(2\,\zeta(s)=\pi i\,\varPi(-s)\int\)}{\(2\,\zeta(s)=\frac{i}{\pi}\,\varPi(-s)\int\)}{From the formula on p.~146 and \(\sin\pi s\,\varPi(s-1)\varPi(-s)=\pi\).}
-\MisItem{22}{Works\enspace 155}{\(\sum\limits_{1,\,\infty}^{x}\)}{\(\sum\limits_{1,\,\infty}^{n}\)}{Above the sign stands the letter that is summed over.}
-\MisItem{23}{Works\enspace 175}{\(\int\limits_{x_{r'}}^{x}\)}{\(\int\limits_{x_{r'}}^{x_{s'}}\)}{The integral goes from \((c,r^{\prime})\) to \((c,s^{\prime})\), as in the equation below.}
-\MisItem{24}{Works\enspace 176}{Ettinghausen}{Ettingshausen}{The physicist Andreas von Ettingshausen.}
-\MisItem{25}{Works\enspace 180}{\(\left(-\left(\frac{\sigma\mu^{-2}}{2}\right)\right)^{n}\)}{\(\left(-\left(\frac{\sigma\mu}{2}\right)^{2}\right)^{n}\)}{Only so does the series satisfy the differential equation.}
-\MisItem{26}{Works\enspace 180}{\(\varPi\left(n+\frac{1}{k}-1\right)\)}{\(\varPi\left(n+\frac{1}{k-1}-1\right)\)}{The coefficients follow from one another by the factor \(n+\frac{1}{k-1}-1\).}
-\MisItem{27}{Works\enspace 186}{\(\frac{\partial\eta'}{dt}\)}{\(\frac{\partial\eta'}{\partial t}\)}{A partial derivative, as in the rows above and below.}
-\MisItem{28}{Works\enspace 189}{Intergrale}{Integrale}{}
-\MisItem{29}{Works\enspace 209}{\(\delta y_{,}^2\)}{\(\delta g_{,}^2\)}{Named \(\delta g_{,}\) in the line before.}
-\MisItem{30}{Works\enspace 209}{\(E=0\)}{\(E>0\)}{In case (I) \(c<a<b\), so that the determinant has the sign opposite to that of \(E\).}
-\MisItem{31}{Works\enspace 210}{\((b^2+4bc+c^2)]\)}{\((b^2+4bc+c^2)\)}{No bracket was opened.}
-\MisItem{32}{Works\enspace 210}{\(1-\frac{\omega}{\omega}\)}{\(1-\frac{\omega_{,}}{\omega}\)}{The term would be 0; the row below has the same pair with \(\omega\) and \(\omega_{,}\) exchanged.}
-\MisItem{33}{Works\enspace 223}{\(\vartheta'_\nu\left(\overset{p}{\underset{1}{\varrho}}(r_\varrho)\right)\)}{\(\vartheta'_\nu\left(\overset{p}{\underset{1}{\varrho}}(t_\varrho)\right)\)}{With \(r\) the denominator would vanish for \(m>1\); compare §.~4, (4).}
-\MisItem{34}{Works\enspace 246}{\(\frac{\sin 3\,a}{3\,\alpha}\)}{\(\frac{\sin 3\,\alpha}{3\,\alpha}\)}{}
-\MisItem{35}{Works\enspace 247}{\(\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right)\)}{\(\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right)^2\)}{The two parts have to add up to the general term on p.~246.}
-\MisItem{36}{Works\enspace 250}{\(\sin(\mu\pm n)\,(x-\alpha)\)}{\(\sin(\mu\pm n)\,(x-a)\)}{The cosine beside it has \(a\).}
+\MisItem{18}{Works\enspace 115}{\(z = \gamma\) und \(s = \delta\)}{\(z = \delta\) und \(s = \gamma\)}{In \(\psi(\gamma,\delta)\) the first letter is the value of \(s\); so below, \(s=\gamma_\varrho\), \(z=\delta_\varrho\).}
+\MisItem{19}{Works\enspace 117}{Fuuctionen}{Functionen}{}
+\MisItem{20}{Works\enspace 117}{\(\alpha_1 w_1 + \alpha_2 w_2 + \alpha_p w_p + \text{const.}\)}{\(\alpha_1 w_1 + \alpha_2 w_2 + \cdots + \alpha_p w_p + \text{const.}\)}{The sum has \(p\) terms.}
+\MisItem{21}{Works\enspace 119}{\(F(\overset{n_1}{s_1},\ \overset{m_1}{z_1})=0\)}{\(F_1(\overset{n_1}{s_1},\ \overset{m_1}{z_1})=0\)}{The equation between \(s_1\) and \(z_1\) is \(F_1=0\).}
+\MisItem{22}{Works\enspace 123}{\(\frac{dw}{dz}\)}{\(\frac{dw}{d\zeta}\)}{\(\zeta\) is now the independent variable; the sum below contains \(\frac{dw^{(1)}}{d\zeta}\).}
+\MisItem{23}{Works\enspace 128}{\(v^{2v_p}\)}{\(e^{2v_p}\)}{The series goes by the quantities \(e^{2v_\mu}\).}
+\MisItem{24}{Works\enspace 134}{\(\eta_{p-1}\)}{\(\eta_{p+1}\)}{The \(p-1\) points are those of the sum from \(p\) to \(2p-2\) in the next line.}
+\MisItem{25}{Works\enspace 154}{\(2\,\zeta(s)=\pi i\,\varPi(-s)\int\)}{\(2\,\zeta(s)=\frac{i}{\pi}\,\varPi(-s)\int\)}{From the formula on p.~146 and \(\sin\pi s\,\varPi(s-1)\varPi(-s)=\pi\).}
+\MisItem{26}{Works\enspace 155}{\(\sum\limits_{1,\,\infty}^{x}\)}{\(\sum\limits_{1,\,\infty}^{n}\)}{Above the sign stands the letter that is summed over.}
+\MisItem{27}{Works\enspace 175}{\(\int\limits_{x_{r'}}^{x}\)}{\(\int\limits_{x_{r'}}^{x_{s'}}\)}{The integral goes from \((c,r^{\prime})\) to \((c,s^{\prime})\), as in the equation below.}
+\MisItem{28}{Works\enspace 176}{Ettinghausen}{Ettingshausen}{The physicist Andreas von Ettingshausen.}
+\MisItem{29}{Works\enspace 180}{\(\left(-\left(\frac{\sigma\mu^{-2}}{2}\right)\right)^{n}\)}{\(\left(-\left(\frac{\sigma\mu}{2}\right)^{2}\right)^{n}\)}{Only so does the series satisfy the differential equation.}
+\MisItem{30}{Works\enspace 180}{\(\varPi\left(n+\frac{1}{k}-1\right)\)}{\(\varPi\left(n+\frac{1}{k-1}-1\right)\)}{The coefficients follow from one another by the factor \(n+\frac{1}{k-1}-1\).}
+\MisItem{31}{Works\enspace 186}{\(\frac{\partial\eta'}{dt}\)}{\(\frac{\partial\eta'}{\partial t}\)}{A partial derivative, as in the rows above and below.}
+\MisItem{32}{Works\enspace 189}{Intergrale}{Integrale}{}
+\MisItem{33}{Works\enspace 204}{\(\frac{c}{a}\) diesen Werth überschreitet}{\(\tau'^2\) diesen Werth überschreitet}{The coefficient is negative for \(\frac{c}{a}<0{,}303327\), that is, when \(\tau^{\prime2}\) exceeds the value named last (Probable.)}
+\MisItem{34}{Works\enspace 209}{\(\delta y_{,}^2\)}{\(\delta g_{,}^2\)}{Named \(\delta g_{,}\) in the line before.}
 \ApFinish{rie-mis-2}
-\ApBegin{rie-mis-3}{1}{Misprints   Works 252--Works 337}{Riemann\enspace / \enspace 3 / 7}
+\ApBegin{rie-mis-3}{1}{Misprints   Works 209--Works 303}{Riemann\enspace / \enspace 3 / 9}
 \MisLabel
-\MisItem{37}{Works\enspace 252}{\(A_1+A_2+\cdots A_n\)}{\(A_1+A_2+\cdots+A_n\)}{A sum.}
-\MisItem{38}{Works\enspace 253}{\(A^0\)}{\(A_0\)}{The constant \(A_0\) of the series.}
-\MisItem{39}{Works\enspace 261}{\(\sqrt{2\,\psi''(a)}\)}{\(\sqrt{2\,\psi''(\alpha)}\)}{As in the line above.}
-\MisItem{40}{Works\enspace 266}{charakterischen}{charakteristischen}{}
-\MisItem{41}{Works\enspace 267}{\(\sin\mu\,(x-\alpha)\)}{\(\sin\mu\,(x-a)\)}{\(a\) as in every other term.}
-\MisItem{42}{Works\enspace 269}{unendlieh}{unendlich}{}
-\MisItem{43}{Works\enspace 269}{\(F(t)-c't\)}{\(F(t)-C't\)}{The constant \(C'\) of note (5).}
-\MisItem{44}{Works\enspace 271}{Genochi}{Genocchi}{The mathematician Angelo Genocchi.}
-\MisItem{45}{Works\enspace 271}{Genochi}{Genocchi}{As above.}
-\MisItem{46}{Works\enspace 276}{ein erräumlichen Figur}{einer räumlichen Figur}{}
-\MisItem{47}{Works\enspace 291}{\(F\left(t-\frac{r}{\alpha}, \tau\right)\)}{\(F\left(\tau-\frac{r}{\alpha}, \tau\right)\)}{The integrand as a function of \(\tau\); so quoted lower on the page.}
-\MisItem{48}{Works\enspace 296}{\(m_2\)}{\(m_3\)}{The next display needs the common divisor of \(\theta_1\) and \(m_3\).}
-\MisItem{49}{Works\enspace 303}{Eiusetzung}{Einsetzung}{}
-\MisItem{50}{Works\enspace 306}{das}{dass}{}
-\MisItem{51}{Works\enspace 310}{\(\frac{dx_1}{\partial\log\eta_1}\)}{\(\frac{\partial x_1}{\partial\log\eta_1}\)}{A partial derivative.}
-\MisItem{52}{Works\enspace 319}{\(\frac{1}{k_1}\)}{\(\frac{1}{k_1'}\)}{The function that is differentiated stands in the denominator.}
-\MisItem{53}{Works\enspace 322}{\((t'-c)^{-\beta}\)}{\((t'-b)^{-\beta}\)}{By (9) the second term is \(\frac{1}{\eta^{\prime}}\).}
-\MisItem{54}{Works\enspace 327}{\(c^{\pm\frac{3\pi i}{4}}\)}{\(e^{\pm\frac{3\pi i}{4}}\)}{As in the first expression.}
-\MisItem{55}{Works\enspace 328}{stimmt ... für \(\left(\frac{du}{d\log\eta}\right)^2\) Zur}{stimmt ... für \(\left(\frac{du}{d\log\eta}\right)^2\) überein. Zur}{The verb lacks its second part and the sentence its full stop (Probable.)}
-\MisItem{56}{Works\enspace 332}{\((-q)^{1}\)}{\((-q)^{\frac{1}{2}}\)}{The two left sides multiplied give \(-q\).}
-\MisItem{57}{Works\enspace 335}{Fragments XXV}{Fragments XXVI}{It was XXV in the first edition and is XXVI in this one.}
-\MisItem{58}{Works\enspace 337}{\(\alpha_0\)}{\(a_0\)}{The coefficients of \(f\) are \(a_s\).}
-\MisItem{59}{Works\enspace 337}{\(l_0+\frac{7}{16}\,\alpha_0\)}{\(l_0+\frac{1}{16}\,a_0\)}{By comparison of the terms with \(a_0c_1\) in (7).}
-\MisItem{60}{Works\enspace 337}{\(\alpha_1\)}{\(a_1\)}{The coefficients of \(f\) are \(a_s\).}
-\MisItem{61}{Works\enspace 337}{\(\alpha_1\)}{\(a_1\)}{The coefficients of \(f\) are \(a_s\).}
+\MisItem{35}{Works\enspace 209}{\(E=0\)}{\(E>0\)}{In case (I) \(c<a<b\), so that the determinant has the sign opposite to that of \(E\).}
+\MisItem{36}{Works\enspace 210}{\((b^2+4bc+c^2)]\)}{\((b^2+4bc+c^2)\)}{No bracket was opened.}
+\MisItem{37}{Works\enspace 210}{\(1-\frac{\omega}{\omega}\)}{\(1-\frac{\omega_{,}}{\omega}\)}{The term would be 0; the row below has the same pair with \(\omega\) and \(\omega_{,}\) exchanged.}
+\MisItem{38}{Works\enspace 223}{\(\vartheta'_\nu\left(\overset{p}{\underset{1}{\varrho}}(r_\varrho)\right)\)}{\(\vartheta'_\nu\left(\overset{p}{\underset{1}{\varrho}}(t_\varrho)\right)\)}{With \(r\) the denominator would vanish for \(m>1\); compare §~4, (4).}
+\MisItem{39}{Works\enspace 246}{\(\frac{\sin 3\,a}{3\,\alpha}\)}{\(\frac{\sin 3\,\alpha}{3\,\alpha}\)}{The argument is \(3\alpha\), as in the denominator.}
+\MisItem{40}{Works\enspace 247}{\(\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right)\)}{\(\left(\frac{\sin(n-1)\alpha}{(n-1)\alpha}\right)^2\)}{The two parts have to add up to the general term on p.~246.}
+\MisItem{41}{Works\enspace 250}{\(\sin(\mu\pm n)\,(x-\alpha)\)}{\(\sin(\mu\pm n)\,(x-a)\)}{The cosine beside it has \(a\).}
+\MisItem{42}{Works\enspace 252}{\(A_1+A_2+\cdots A_n\)}{\(A_1+A_2+\cdots+A_n\)}{A sum.}
+\MisItem{43}{Works\enspace 253}{\(A^0\)}{\(A_0\)}{The constant \(A_0\) of the series.}
+\MisItem{44}{Works\enspace 261}{\(\sqrt{2\,\psi''(a)}\)}{\(\sqrt{2\,\psi''(\alpha)}\)}{As in the line above.}
+\MisItem{45}{Works\enspace 266}{charakterischen}{charakteristischen}{}
+\MisItem{46}{Works\enspace 267}{\(\sin\mu\,(x-\alpha)\)}{\(\sin\mu\,(x-a)\)}{\(a\) as in every other term.}
+\MisItem{47}{Works\enspace 269}{unendlieh}{unendlich}{}
+\MisItem{48}{Works\enspace 269}{\(F(t)-c't\)}{\(F(t)-C't\)}{The constant \(C'\) of note (5).}
+\MisItem{49}{Works\enspace 270}{\((-1)^n\,\mu^2\)}{\((-1)^{n+1}\,\mu^2\)}{\(\sin\mu(x-t)=(-1)^n\cos\mu(a-t)\) for \(x=a+\pi\), \(\mu=n+\frac12\), and the factor before it is \(-\mu^2\).}
+\MisItem{50}{Works\enspace 270}{\(\lambda_2'(\pi)=\lambda_1'(-\pi)\)}{\(\lambda_2'(\pi)=-\lambda_1'(-\pi)\)}{From \(\lambda_2(t)=-\lambda(t-2\pi)\), as in the equation before it.}
+\MisItem{51}{Works\enspace 271}{Genochi}{Genocchi}{The mathematician Angelo Genocchi.}
+\MisItem{52}{Works\enspace 271}{Genochi}{Genocchi}{As above.}
+\MisItem{53}{Works\enspace 276}{ein erräumlichen Figur}{einer räumlichen Figur}{}
+\MisItem{54}{Works\enspace 291}{\(F\left(t-\frac{r}{\alpha}, \tau\right)\)}{\(F\left(\tau-\frac{r}{\alpha}, \tau\right)\)}{The integrand as a function of \(\tau\); so quoted lower on the page.}
+\MisItem{55}{Works\enspace 296}{\(m_2\)}{\(m_3\)}{The next display needs the common divisor of \(\theta_1\) and \(m_3\).}
+\MisItem{56}{Works\enspace 303}{Eiusetzung}{Einsetzung}{}
 \ApFinish{rie-mis-3}
-\ApBegin{rie-mis-4}{1}{Misprints   Works 337--Works 411}{Riemann\enspace / \enspace 4 / 7}
+\ApBegin{rie-mis-4}{1}{Misprints   Works 306--Works 365}{Riemann\enspace / \enspace 4 / 9}
 \MisLabel
-\MisItem{62}{Works\enspace 337}{\(\alpha_2\)}{\(a_2\)}{The coefficients of \(f\) are \(a_s\).}
-\MisItem{63}{Works\enspace 349}{wenigsteus}{wenigstens}{}
-\MisItem{64}{Works\enspace 360}{leichstesten}{leichtesten}{}
-\MisItem{65}{Works\enspace 361}{\(\varPi(\nu-n)\)}{\(\varPi(-\nu-n)\)}{Only so is the derivative right.}
-\MisItem{66}{Works\enspace 362}{Entwicklnng}{Entwicklung}{}
-\MisItem{67}{Works\enspace 364}{\(\frac{h^\nu}{\varPi(n)}\)}{\(\frac{h^\nu}{\varPi(\nu)}\)}{The term \(n=0\) between the two sums.}
-\MisItem{68}{Works\enspace 365}{\(\varPi(\mu-\varrho)\)}{\(\varPi(\mu-\nu)\)}{The value of \(\int_0^1(1-y)^{-\nu-1}y^{\mu}\,dy\) contains \(\varPi(\mu-\nu)\).}
-\MisItem{69}{Works\enspace 366}{\(\int_0^1\frac{y^{\mu-\nu}-y}{1-y}\,dt\)}{\(\int_0^1\frac{y^{\mu-\nu}-1}{1-y}\,dy\)}{From the line above by \(t=x(1-y)\).}
-\MisItem{70}{Works\enspace 366}{wennn}{wenn}{}
-\MisItem{71}{Works\enspace 368}{\(\frac{\partial^2 u}{d z^2}\)}{\(\frac{\partial^2 u}{\partial z^2}\)}{A partial derivative.}
-\MisItem{72}{Works\enspace 373}{\(u_{-\alpha}\)}{\(u_{-a}\)}{The coatings are the planes \(x=a\) and \(x=-a\).}
-\MisItem{73}{Works\enspace 378}{\(=\left(\frac{\partial u}{\partial x}+\frac{\partial\varrho}{\partial x}\right)\)}{\(=-\left(\frac{\partial u}{\partial x}+\frac{\partial\varrho}{\partial x}\right)\)}{With the values given above the bracket is \(e^a+e^{-a}\).}
-\MisItem{74}{Works\enspace 383}{\((x-g)^{-\varrho}\)}{\((x-g)^{-\bar\varrho}\)}{The exponents were named \(\bar\mu,\bar\nu,\dots,\bar\varrho\).}
-\MisItem{75}{Works\enspace 387}{\(+\cdots\omega^n X_0y^{(n)}\)}{\(+\cdots+\omega^n X_0y^{(n)}\)}{A summand.}
-\MisItem{76}{Works\enspace 389}{\(y_2,\ y_2\cdots y_2^{(n)}\)}{\(y_2,\ y_2'\cdots y_2^{(n)}\)}{The column of the first derivatives.}
-\MisItem{77}{Works\enspace 393}{differerentialis}{differentialis}{}
-\MisItem{78}{Works\enspace 394}{\(b\,d\alpha^2+2c'\,d\alpha\,d\beta+a\,d\beta^2\)}{\(b\,d\alpha^2-2c'\,d\alpha\,d\beta+a\,d\beta^2\)}{Only so do the terms in \(\frac{\partial^2u}{\partial\alpha^{\prime2}}\) and \(\frac{\partial^2u}{\partial\beta^{\prime2}}\) vanish.}
-\MisItem{79}{Works\enspace 401}{\(\Sigma\alpha_{\iota,\iota'}\,dx\,dx_{\iota'}\)}{\(\Sigma\alpha_{\iota,\iota'}\,dx_\iota\,dx_{\iota'}\)}{The first index is missing.}
-\MisItem{80}{Works\enspace 402}{\(\frac{\partial b_{\iota,\iota}}{\partial s_{\iota''}}\)}{\(\frac{\partial b_{\iota,\iota'}}{\partial s_{\iota''}}\)}{Formula (3), differentiated.}
-\MisItem{81}{Works\enspace 402}{\(\delta'\sum b_{\iota,\iota'}\,ds_\iota\,ds_{\iota'}\)}{\(\delta'\sum b_{\iota,\iota'}\,ds_\iota\,\delta s_{\iota'}\)}{An expression linear in \(d\) and in \(\delta\); so in (III) on p.~410.}
-\MisItem{82}{Works\enspace 403}{\(\delta s^\iota\)}{\(\delta s_\iota\)}{The index stands below.}
-\MisItem{83}{Works\enspace 409}{in der der durch}{in der durch}{}
-\MisItem{84}{Works\enspace 411}{\(2\sum_\iota a_{\iota,\iota'}\,ddx_\iota\)}{\(2\sum_\iota a_{\iota,\nu}\,ddx_\iota\)}{The free index on the right is \(\nu\).}
-\MisItem{85}{Works\enspace 411}{\(2\sum_\iota a_{\iota,\iota'}\,d\delta x_\iota\)}{\(2\sum_\iota a_{\iota,\nu}\,d\delta x_\iota\)}{The free index on the right is \(\nu\).}
+\MisItem{57}{Works\enspace 306}{das}{dass}{}
+\MisItem{58}{Works\enspace 310}{\(\frac{dx_1}{\partial\log\eta_1}\)}{\(\frac{\partial x_1}{\partial\log\eta_1}\)}{A partial derivative.}
+\MisItem{59}{Works\enspace 319}{\(\frac{1}{k_1}\)}{\(\frac{1}{k_1'}\)}{The function that is differentiated stands in the denominator.}
+\MisItem{60}{Works\enspace 322}{\((t'-c)^{-\beta}\)}{\((t'-b)^{-\beta}\)}{By (9) the second term is \(\frac{1}{\eta^{\prime}}\).}
+\MisItem{61}{Works\enspace 323}{\(\frac{dv}{d\eta}=\varphi(t)\)}{\(\frac{dv}{dt}=\varphi(t)\)}{By (c), since \(k_1\frac{dk_2}{dt}-k_2\frac{dk_1}{dt}=\frac{dv}{d\eta}\,\frac{d\eta}{dt}\).}
+\MisItem{62}{Works\enspace 327}{\(c^{\pm\frac{3\pi i}{4}}\)}{\(e^{\pm\frac{3\pi i}{4}}\)}{As in the first expression.}
+\MisItem{63}{Works\enspace 328}{stimmt ... für \(\left(\frac{du}{d\log\eta}\right)^2\) Zur}{stimmt ... für \(\left(\frac{du}{d\log\eta}\right)^2\) überein. Zur}{The verb lacks its second part and the sentence its full stop (Probable.)}
+\MisItem{64}{Works\enspace 332}{\((-q)^{1}\)}{\((-q)^{\frac{1}{2}}\)}{The two left sides multiplied give \(-q\).}
+\MisItem{65}{Works\enspace 335}{Fragments XXV}{Fragments XXVI}{It was XXV in the first edition and is XXVI in this one.}
+\MisItem{66}{Works\enspace 337}{\(\alpha_0\)}{\(a_0\)}{The coefficients of \(f\) are \(a_s\).}
+\MisItem{67}{Works\enspace 337}{\(l_0+\frac{7}{16}\,\alpha_0\)}{\(l_0+\frac{1}{16}\,a_0\)}{By comparison of the terms with \(a_0c_1\) in (7).}
+\MisItem{68}{Works\enspace 337}{\(\alpha_1\)}{\(a_1\)}{The coefficients of \(f\) are \(a_s\).}
+\MisItem{69}{Works\enspace 337}{\(\alpha_1\)}{\(a_1\)}{The coefficients of \(f\) are \(a_s\).}
+\MisItem{70}{Works\enspace 337}{\(\alpha_2\)}{\(a_2\)}{The coefficients of \(f\) are \(a_s\).}
+\MisItem{71}{Works\enspace 349}{wenigsteus}{wenigstens}{}
+\MisItem{72}{Works\enspace 353}{1. VI.}{t. VI.}{The letter for tome, not a figure (Probable.)}
+\MisItem{73}{Works\enspace 360}{leichstesten}{leichtesten}{}
+\MisItem{74}{Works\enspace 361}{\(\varPi(\nu-n)\)}{\(\varPi(-\nu-n)\)}{Only so is the derivative right.}
+\MisItem{75}{Works\enspace 362}{Entwicklnng}{Entwicklung}{}
+\MisItem{76}{Works\enspace 362}{von \(k\) bis \(x\)}{von \(x\) bis \(k\)}{\(p_\mu\) vanishes for \(k=x\); so the left side of the next equation (Probable.)}
+\MisItem{77}{Works\enspace 364}{\(\frac{h^\nu}{\varPi(n)}\)}{\(\frac{h^\nu}{\varPi(\nu)}\)}{The term \(n=0\) between the two sums.}
+\MisItem{78}{Works\enspace 365}{\(\varPi(\mu-\varrho)\)}{\(\varPi(\mu-\nu)\)}{The value of \(\int_0^1(1-y)^{-\nu-1}y^{\mu}\,dy\) contains \(\varPi(\mu-\nu)\).}
 \ApFinish{rie-mis-4}
-\ApBegin{rie-mis-5}{1}{Misprints   Works 411--Works 524}{Riemann\enspace / \enspace 5 / 7}
+\ApBegin{rie-mis-5}{1}{Misprints   Works 366--Works 414}{Riemann\enspace / \enspace 5 / 9}
 \MisLabel
-\MisItem{86}{Works\enspace 411}{\(2\sum_\iota a_{\iota,\iota'}\,\delta\delta x_\iota\)}{\(2\sum_\iota a_{\iota,\nu}\,\delta\delta x_\iota\)}{The free index on the right is \(\nu\).}
-\MisItem{87}{Works\enspace 412}{\(\delta x_\iota{}'\)}{\(\delta x_{\iota'}\)}{The prime belongs to the index.}
-\MisItem{88}{Works\enspace 412}{\(c'_i\)}{\(c'_\iota\)}{As in (11).}
-\MisItem{89}{Works\enspace 414}{\(ds=E\,dp^2+2F\,dp\,dq+G\,dq^2\)}{\(ds^2=E\,dp^2+2F\,dp\,dq+G\,dq^2\)}{The square of the line element.}
-\MisItem{90}{Works\enspace 414}{deren Anfangsrichtung}{deren Anfangsrichtungen}{The verb is in the plural (Probable.)}
-\MisItem{91}{Works\enspace 425}{divieni}{diviene}{}
-\MisItem{92}{Works\enspace 433}{\(1+\varrho\varepsilon^{\psi i}\)}{\(1+\varrho e^{\psi i}\)}{The addition of \(a\) leaves the denominator as it is.}
-\MisItem{93}{Works\enspace 436}{\(-\left(\frac{\varrho+\frac{1}{\varrho}}{2}\right)^2\)}{\(-\left(\frac{\varrho-\frac{1}{\varrho}}{2}\right)^2\)}{The quantity is \(-tt\) with \(t=\frac12\bigl(\varrho-\frac{1}{\varrho}\bigr)\).}
-\MisItem{94}{Works\enspace 437}{elliptische Coordinate}{elliptische Coordinaten}{}
-\MisItem{95}{Works\enspace 438}{\(\frac{\partial\mu}{\partial\nu}\)}{\(\frac{\partial u}{\partial\nu}\)}{\(\mu\) and \(\nu\) are independent of one another.}
-\MisItem{96}{Works\enspace 441}{\(F\)}{\(T\)}{The surface is called \(T\).}
-\MisItem{97}{Works\enspace 443}{\(\frac{d^2y'_1}{d\zeta'_1{}^2}\)}{\(\frac{d^2y'_1}{d\zeta'^2}\)}{There is only one variable \(\zeta^{\prime}\).}
-\MisItem{98}{Works\enspace 446}{unendlichen fernen}{unendlich fernen}{}
-\MisItem{99}{Works\enspace 458}{\(-\frac{2}{9}\operatorname{tg}\frac{3x^{2}}{2}\)}{\(-\frac{2}{9}\log\operatorname{tg}\frac{3x^{2}}{2}\)}{By (49); every term of the closing sum has log~tg.}
-\MisItem{100}{Works\enspace 463}{\(=\sum_{0,n-1}[\log(1+\alpha^{m(2r+1)})-\log(1+\alpha^{-m(2r+1)})]\)}{\(=2\sum_{0,n-1}[\log(1+\alpha^{m(2r+1)})-\log(1+\alpha^{-m(2r+1)})]\)}{For \(n=m=1\) the series gives \(\pi i\), the line as printed half of it; the next line is right.}
-\MisItem{101}{Works\enspace 463}{\(E\left(\frac{m(2s+1}{4n}\right)\)}{\(E\left(\frac{m(2s+1)}{4n}\right)\)}{A bracket is not closed.}
-\MisItem{102}{Works\enspace 477}{\(\frac{(m,n)}{u}\)}{\(\frac{(m,n)}{n}\)}{By (32).}
-\MisItem{103}{Works\enspace 482}{in Aufsatz}{ein Aufsatz}{}
-\MisItem{104}{Works\enspace 485}{\(\sum_{1}^{p}{}^{\iota}\sum_{1}^{p}{}^{\iota} a_{\iota,\iota'}x_\iota x_{\iota'}\)}{\(\sum_{1}^{p}{}^{\iota}\sum_{1}^{p}{}^{\iota'} a_{\iota,\iota'}x_\iota x_{\iota'}\)}{The summand contains \(\iota\) and \(\iota^{\prime}\).}
-\MisItem{105}{Works\enspace 485}{\(\sum_{1}^{p}{}^{\iota}\sum_{1}^{p}{}^{\iota} a_{\iota,\iota'}x_\iota x_{\iota'}\)}{\(\sum_{1}^{p}{}^{\iota}\sum_{1}^{p}{}^{\iota'} a_{\iota,\iota'}x_\iota x_{\iota'}\)}{The summand contains \(\iota\) and \(\iota^{\prime}\).}
-\MisItem{106}{Works\enspace 504}{\(\frac{y}{\beta(1-\gamma\alpha)}\)}{\(\frac{\eta}{\beta(1-\gamma\alpha)}\)}{Only \(\xi,\eta,\zeta\) occur, as in the radical for \((k_1)\).}
-\MisItem{107}{Works\enspace 508}{Hypothe}{Hypothese}{}
-\MisItem{108}{Works\enspace 524}{Betrebungen}{Bestrebungen}{}
+\MisItem{79}{Works\enspace 366}{\(\int_0^1\frac{y^{\mu-\nu}-y}{1-y}\,dt\)}{\(\int_0^1\frac{y^{\mu-\nu}-1}{1-y}\,dy\)}{From the line above by \(t=x(1-y)\).}
+\MisItem{80}{Works\enspace 366}{wennn}{wenn}{}
+\MisItem{81}{Works\enspace 368}{\(\frac{\partial^2 u}{d z^2}\)}{\(\frac{\partial^2 u}{\partial z^2}\)}{A partial derivative.}
+\MisItem{82}{Works\enspace 373}{\(u_{-\alpha}\)}{\(u_{-a}\)}{The coatings are the planes \(x=a\) and \(x=-a\).}
+\MisItem{83}{Works\enspace 376}{\(\pm\frac{d\mu}{d\tau}\)}{\(\pm\frac{d\mu}{d\tau}\,d\tau\)}{A quantity for the time element \(d\tau\) contains this factor; the next sentence calls it \(\pm d\mu\) (Probable.)}
+\MisItem{84}{Works\enspace 378}{\(=\left(\frac{\partial u}{\partial x}+\frac{\partial\varrho}{\partial x}\right)\)}{\(=-\left(\frac{\partial u}{\partial x}+\frac{\partial\varrho}{\partial x}\right)\)}{With the values given above the bracket is \(e^a+e^{-a}\).}
+\MisItem{85}{Works\enspace 383}{\((x-g)^{-\varrho}\)}{\((x-g)^{-\bar\varrho}\)}{The exponents were named \(\bar\mu,\bar\nu,\dots,\bar\varrho\).}
+\MisItem{86}{Works\enspace 387}{\(+\cdots\omega^n X_0y^{(n)}\)}{\(+\cdots+\omega^n X_0y^{(n)}\)}{A summand.}
+\MisItem{87}{Works\enspace 389}{\(y_2,\ y_2\cdots y_2^{(n)}\)}{\(y_2,\ y_2'\cdots y_2^{(n)}\)}{The column of the first derivatives.}
+\MisItem{88}{Works\enspace 393}{differerentialis}{differentialis}{}
+\MisItem{89}{Works\enspace 394}{\(b\,d\alpha^2+2c'\,d\alpha\,d\beta+a\,d\beta^2\)}{\(b\,d\alpha^2-2c'\,d\alpha\,d\beta+a\,d\beta^2\)}{Only so do the terms in \(\frac{\partial^2u}{\partial\alpha^{\prime2}}\) and \(\frac{\partial^2u}{\partial\beta^{\prime2}}\) vanish.}
+\MisItem{90}{Works\enspace 401}{\(\Sigma\alpha_{\iota,\iota'}\,dx\,dx_{\iota'}\)}{\(\Sigma\alpha_{\iota,\iota'}\,dx_\iota\,dx_{\iota'}\)}{The first index is missing.}
+\MisItem{91}{Works\enspace 402}{\(\frac{\partial b_{\iota,\iota}}{\partial s_{\iota''}}\)}{\(\frac{\partial b_{\iota,\iota'}}{\partial s_{\iota''}}\)}{Formula (3), differentiated.}
+\MisItem{92}{Works\enspace 402}{\(\delta'\sum b_{\iota,\iota'}\,ds_\iota\,ds_{\iota'}\)}{\(\delta'\sum b_{\iota,\iota'}\,ds_\iota\,\delta s_{\iota'}\)}{An expression linear in \(d\) and in \(\delta\); so in (III) on p.~410.}
+\MisItem{93}{Works\enspace 403}{\(\delta s^\iota\)}{\(\delta s_\iota\)}{The index stands below.}
+\MisItem{94}{Works\enspace 409}{in der der durch}{in der durch}{}
+\MisItem{95}{Works\enspace 411}{\(2\sum_\iota a_{\iota,\iota'}\,ddx_\iota\)}{\(2\sum_\iota a_{\iota,\nu}\,ddx_\iota\)}{The free index on the right is \(\nu\).}
+\MisItem{96}{Works\enspace 411}{\(2\sum_\iota a_{\iota,\iota'}\,d\delta x_\iota\)}{\(2\sum_\iota a_{\iota,\nu}\,d\delta x_\iota\)}{The free index on the right is \(\nu\).}
+\MisItem{97}{Works\enspace 411}{\(2\sum_\iota a_{\iota,\iota'}\,\delta\delta x_\iota\)}{\(2\sum_\iota a_{\iota,\nu}\,\delta\delta x_\iota\)}{The free index on the right is \(\nu\).}
+\MisItem{98}{Works\enspace 412}{\(\delta x_\iota{}'\)}{\(\delta x_{\iota'}\)}{The prime belongs to the index.}
+\MisItem{99}{Works\enspace 412}{\(c'_i\)}{\(c'_\iota\)}{As in (11).}
+\MisItem{100}{Works\enspace 414}{\(ds=E\,dp^2+2F\,dp\,dq+G\,dq^2\)}{\(ds^2=E\,dp^2+2F\,dp\,dq+G\,dq^2\)}{The square of the line element.}
+\MisItem{101}{Works\enspace 414}{deren Anfangsrichtung}{deren Anfangsrichtungen}{The verb is in the plural (Probable.)}
 \ApFinish{rie-mis-5}
-\ApBegin{rie-mis-6}{1}{Misprints   Works 525--Suppl. 81}{Riemann\enspace / \enspace 6 / 7}
+\ApBegin{rie-mis-6}{1}{Misprints   Works 425--Works 525}{Riemann\enspace / \enspace 6 / 9}
 \MisLabel
-\MisItem{109}{Works\enspace 525}{region}{région}{}
-\MisItem{110}{Works\enspace 526}{\(\left(\frac{d^2 z_\iota}{dt^2}\right)\)}{\(\left(\frac{d^2 z_\iota}{dt^2}\right)^2\)}{The squares of the display above, multiplied out.}
-\MisItem{111}{Works\enspace 527}{\(\tfrac{1}{4}\sum((d\,\frac{dx_\iota}{dt})^2+\)}{\(\tfrac{1}{4}\sum m_\iota((d\,\frac{dx_\iota}{dt})^2+\)}{The function multiplied here has the masses as factors, and so has the sum further down (Probable.)}
-\MisItem{112}{Works\enspace 535}{Differentalquotient}{Differentialquotient}{}
-\MisItem{113}{Works\enspace 538}{\(\Bigl[\sum\ldots-cc\Bigl[\ldots\Bigr]dx_1\)}{\(\Bigl[\sum\ldots-cc\Bigl[\ldots\Bigr]\Bigr]dx_1\)}{Two brackets open and one closes.}
-\MisItem{114}{Suppl.\enspace 2}{\(\varphi(2v,\cdots,2v_\nu,\cdots,2v_p)\)}{\(\varphi(2v_1,\cdots,2v_\nu,\cdots,2v_p)\)}{As on the left.}
-\MisItem{115}{Suppl.\enspace 7}{\(m_\mu-\frac{\varepsilon_\mu}{1}\)}{\(m_\mu-\frac{\varepsilon_\mu}{2}\)}{As in the other factor and in the text below.}
-\MisItem{116}{Suppl.\enspace 11}{vor}{von}{}
-\MisItem{117}{Suppl.\enspace 16}{in den den}{in den}{}
-\MisItem{118}{Suppl.\enspace 18}{Substition}{Substitution}{}
-\MisItem{119}{Suppl.\enspace 26}{\(X_1X_2^{(2)}\cdots X_{2p-2}^{(2p-3)}\)}{\(X_1X_2^{(1)}\cdots X_{2p-2}^{(2p-3)}\)}{As in the numerator and in (5).}
-\MisItem{120}{Suppl.\enspace 28}{\(-\frac14\left(\sum\right)^2a_{\mu,\mu'}\)}{\(-\frac14\left(\sum\right)^2a_{\mu,\mu'}\varepsilon_\mu^{(c)}\varepsilon_{\mu'}^{(c)}\)}{The exponent has to vanish together with \((c)\); compare p.~47.}
-\MisItem{121}{Suppl.\enspace 40}{\(\frac12\varepsilon_1^{\prime a_\nu}+\frac12\sum\varepsilon_\mu^{a_\nu}a_{\mu,1}\)}{\(\frac12\varepsilon_1^{\prime a_\nu}\pi i+\frac12\sum\varepsilon_\mu^{a_\nu}a_{\mu,1}\)}{A half period; complete on p.~46.}
-\MisItem{122}{Suppl.\enspace 46}{\((a_1)+(a_2)\cdots+(a_{2p+1})\)}{\((a_1)+(a_2)+\cdots+(a_{2p+1})\)}{A sum.}
-\MisItem{123}{Suppl.\enspace 49}{\(\prod^{p-1-2m}(z-a)\)}{\(\sqrt{\prod^{p-1-2m}(z-a)}\)}{The root of the product is meant; see (1) on p.~35 (Probable.)}
-\MisItem{124}{Suppl.\enspace 58}{\((k'),(l),(m')\)}{\((k'),(l'),(m')\)}{\((l^{\prime})=(n)+(k)+(m)\) by p.~55.}
-\MisItem{125}{Suppl.\enspace 72}{\(s^\alpha(1-s)^b(1-xs)^c\)}{\(s^a(1-s)^b(1-xs)^c\)}{The integrand is that of \(P(a,b,c,x)\).}
-\MisItem{126}{Suppl.\enspace 73}{\(\frac{\partial P(d,c,b,x)}{\partial a}\)}{\(\frac{\partial P(a,b,c,x)}{\partial a}\)}{The derivative that the next display computes.}
-\MisItem{127}{Suppl.\enspace 78}{\(x^{\alpha-\alpha_{\prime}}\)}{\(x^{\alpha-\alpha'}\)}{The quotient of two series that begin with \(x^{\alpha}\) and \(x^{\alpha^{\prime}}\).}
-\MisItem{128}{Suppl.\enspace 80}{\(d\varTheta^2+\sin\varTheta^2d\varphi\)}{\(d\varTheta^2+\sin\varTheta^2d\varphi^2\)}{So in the ratio below.}
-\MisItem{129}{Suppl.\enspace 81}{\(1/c'\)}{\(-1/c'\)}{Opposite points of the sphere have the values \(c\) and \(-1/c^{\prime}\); so on p.~309 of the Works.}
+\MisItem{102}{Works\enspace 425}{divieni}{diviene}{}
+\MisItem{103}{Works\enspace 433}{\(1+\varrho\varepsilon^{\psi i}\)}{\(1+\varrho e^{\psi i}\)}{The addition of \(a\) leaves the denominator as it is.}
+\MisItem{104}{Works\enspace 436}{\(-\left(\frac{\varrho+\frac{1}{\varrho}}{2}\right)^2\)}{\(-\left(\frac{\varrho-\frac{1}{\varrho}}{2}\right)^2\)}{The quantity is \(-tt\) with \(t=\frac12\bigl(\varrho-\frac{1}{\varrho}\bigr)\).}
+\MisItem{105}{Works\enspace 437}{elliptische Coordinate}{elliptische Coordinaten}{}
+\MisItem{106}{Works\enspace 438}{\(\frac{\partial\mu}{\partial\nu}\)}{\(\frac{\partial u}{\partial\nu}\)}{\(\mu\) and \(\nu\) are independent of one another.}
+\MisItem{107}{Works\enspace 441}{\(F\)}{\(T\)}{The surface is called \(T\).}
+\MisItem{108}{Works\enspace 443}{\(\frac{d^2y'_1}{d\zeta'_1{}^2}\)}{\(\frac{d^2y'_1}{d\zeta'^2}\)}{There is only one variable \(\zeta^{\prime}\).}
+\MisItem{109}{Works\enspace 446}{unendlichen fernen}{unendlich fernen}{}
+\MisItem{110}{Works\enspace 458}{\(-\frac{2}{9}\operatorname{tg}\frac{3x^{2}}{2}\)}{\(-\frac{2}{9}\log\operatorname{tg}\frac{3x^{2}}{2}\)}{By (49); every term of the closing sum has log~tg.}
+\MisItem{111}{Works\enspace 463}{\(=\sum_{0,n-1}[\log(1+\alpha^{m(2r+1)})-\log(1+\alpha^{-m(2r+1)})]\)}{\(=2\sum_{0,n-1}[\log(1+\alpha^{m(2r+1)})-\log(1+\alpha^{-m(2r+1)})]\)}{For \(n=m=1\) the series gives \(\pi i\), the line as printed half of it; the next line is right.}
+\MisItem{112}{Works\enspace 463}{\(E\left(\frac{m(2s+1}{4n}\right)\)}{\(E\left(\frac{m(2s+1)}{4n}\right)\)}{A bracket is not closed.}
+\MisItem{113}{Works\enspace 465}{\(\sum_{1,2n}^{t}\)}{\(\sum_{1,4n}^{t}\)}{The sum goes over all \(4n\) roots of unity, as the factor \(\frac{1}{4n}\) shows; so in case 2).}
+\MisItem{114}{Works\enspace 477}{\(\frac{(m,n)}{u}\)}{\(\frac{(m,n)}{n}\)}{By (32).}
+\MisItem{115}{Works\enspace 482}{in Aufsatz}{ein Aufsatz}{}
+\MisItem{116}{Works\enspace 485}{\(\sum_{1}^{p}{}^{\iota}\sum_{1}^{p}{}^{\iota} a_{\iota,\iota'}x_\iota x_{\iota'}\)}{\(\sum_{1}^{p}{}^{\iota}\sum_{1}^{p}{}^{\iota'} a_{\iota,\iota'}x_\iota x_{\iota'}\)}{The summand contains \(\iota\) and \(\iota^{\prime}\).}
+\MisItem{117}{Works\enspace 485}{\(\sum_{1}^{p}{}^{\iota}\sum_{1}^{p}{}^{\iota} a_{\iota,\iota'}x_\iota x_{\iota'}\)}{\(\sum_{1}^{p}{}^{\iota}\sum_{1}^{p}{}^{\iota'} a_{\iota,\iota'}x_\iota x_{\iota'}\)}{The summand contains \(\iota\) and \(\iota^{\prime}\).}
+\MisItem{118}{Works\enspace 495}{\(\varphi=f+2\lambda y\xi\)}{\(\varphi=-f+2\lambda y\xi\)}{The next formula needs \(-f=x\xi+y\eta-z\zeta\) (Probable.)}
+\MisItem{119}{Works\enspace 504}{\(\frac{y}{\beta(1-\gamma\alpha)}\)}{\(\frac{\eta}{\beta(1-\gamma\alpha)}\)}{Only \(\xi,\eta,\zeta\) occur, as in the radical for \((k_1)\).}
+\MisItem{120}{Works\enspace 508}{Hypothe}{Hypothese}{}
+\MisItem{121}{Works\enspace 524}{Betrebungen}{Bestrebungen}{}
+\MisItem{122}{Works\enspace 525}{region}{région}{}
 \ApFinish{rie-mis-6}
-\ApBegin{rie-mis-7}{1}{Misprints   Suppl. 86--Paris XXXI}{Riemann\enspace / \enspace 7 / 7}
+\ApBegin{rie-mis-7}{1}{Misprints   Works 526--Suppl. 73}{Riemann\enspace / \enspace 7 / 9}
 \MisLabel
-\MisItem{130}{Suppl.\enspace 86}{herührende}{herrührende}{}
-\MisItem{131}{Suppl.\enspace 87}{\((1-xs)^{\alpha-\beta-\gamma}\)}{\((1-xs)^{-\alpha-\beta'-\gamma}\)}{So in the formula on p.~70 and on p.~81 of the Works.}
-\MisItem{132}{Suppl.\enspace 89}{\(\frac{d}{ds}(v(\alpha-1)f'(s)+g(s))\)}{\(\frac{d}{ds}(v((\alpha-1)f'(s)+g(s)))\)}{As in the expression three lines below.}
-\MisItem{133}{Suppl.\enspace 97}{\((ab)[(cd)-(ca)-(cb)]\)}{\((ab)[(cd)-(ca)-(cb)]^2\)}{All terms are of the third degree.}
-\MisItem{134}{Suppl.\enspace 105}{Göttingen, Januar 1865}{Pisa, Januar 1865}{So on p.~108 for the same sheet; Riemann was in Italy at the time.}
-\MisItem{135}{Suppl.\enspace 106}{\(b_\nu^{(\alpha+\beta)}\)}{\(b_{\nu'}^{(\alpha+\beta)}\)}{The modulus \(c_{\nu,\nu^{\prime}}^{(\beta)}\) has two indices.}
-\MisItem{136}{Suppl.\enspace 106}{\(w_\nu^{(\alpha+\beta)}\)}{\(w_{\nu'}^{(\alpha+\beta)}\)}{The modulus \(c_{\nu^{\prime},\nu}^{(-\beta)}\) has two indices.}
-\MisItem{137}{Suppl.\enspace 106}{\(b'_\mu\)}{\(b_\mu\)}{The cuts of \(P\) are \(a_\nu\), \(b_\nu\) (Probable.)}
-\MisItem{138}{Suppl.\enspace 106}{umgeändert}{ungeändert}{The permutation carries the closed system into itself.}
-\MisItem{139}{Suppl.\enspace 106}{\(a_1^{(3)}\)}{\(a_2^{(3)}\)}{The label under it is \(b_2^{(3)}\).}
-\MisItem{140}{Suppl.\enspace 106}{1}{\(\pi i\)}{The sum of the \(w_\nu^{(\alpha)}\) is \(u_\nu\), which has the modulus \(\pi i\).}
-\MisItem{141}{Suppl.\enspace 107}{\(b_{\nu,\nu'}^{(\alpha)}\)}{\(b_{\nu,\nu'}^{(\varkappa)}\)}{\(\alpha\) is summed over.}
-\MisItem{142}{Suppl.\enspace 107}{\(\nu>1,\cdots,p-1\)}{\(\nu=1,\cdots,p-1\)}{\(\nu\) begins with 1.}
-\MisItem{143}{Paris\enspace XXVII}{pourrrait}{pourrait}{}
-\MisItem{144}{Paris\enspace XXXI}{n'est pas indifférent}{est indifférent}{Klein's German text says that the content remains a matter of indifference (“gleichgültig bleibt”).}
+\MisItem{123}{Works\enspace 526}{\(\left(\frac{d^2 z_\iota}{dt^2}\right)\)}{\(\left(\frac{d^2 z_\iota}{dt^2}\right)^2\)}{The squares of the display above, multiplied out.}
+\MisItem{124}{Works\enspace 527}{\(\tfrac{1}{4}\sum((d\,\frac{dx_\iota}{dt})^2+\)}{\(\tfrac{1}{4}\sum m_\iota((d\,\frac{dx_\iota}{dt})^2+\)}{The function multiplied here has the masses as factors, and so has the sum further down (Probable.)}
+\MisItem{125}{Works\enspace 535}{Differentalquotient}{Differentialquotient}{}
+\MisItem{126}{Works\enspace 538}{\(\Bigl[\sum\ldots-cc\Bigl[\ldots\Bigr]dx_1\)}{\(\Bigl[\sum\ldots-cc\Bigl[\ldots\Bigr]\Bigr]dx_1\)}{Two brackets open and one closes.}
+\MisItem{127}{Suppl.\enspace 2}{\(\varphi(2v,\cdots,2v_\nu,\cdots,2v_p)\)}{\(\varphi(2v_1,\cdots,2v_\nu,\cdots,2v_p)\)}{As on the left.}
+\MisItem{128}{Suppl.\enspace 7}{\(m_\mu-\frac{\varepsilon_\mu}{1}\)}{\(m_\mu-\frac{\varepsilon_\mu}{2}\)}{As in the other factor and in the text below.}
+\MisItem{129}{Suppl.\enspace 8}{\(2(\alpha_{p-1}+\beta_{p-1})\)}{\(2(\alpha_{p-1}-\beta_{p-1})\)}{The difference of the two equations above; only so does \(2^p\) follow.}
+\MisItem{130}{Suppl.\enspace 11}{vor}{von}{}
+\MisItem{131}{Suppl.\enspace 16}{in den den}{in den}{}
+\MisItem{132}{Suppl.\enspace 18}{Substition}{Substitution}{}
+\MisItem{133}{Suppl.\enspace 26}{\(X_1X_2^{(2)}\cdots X_{2p-2}^{(2p-3)}\)}{\(X_1X_2^{(1)}\cdots X_{2p-2}^{(2p-3)}\)}{As in the numerator and in (5).}
+\MisItem{134}{Suppl.\enspace 28}{\(-\frac14\left(\sum\right)^2a_{\mu,\mu'}\)}{\(-\frac14\left(\sum\right)^2a_{\mu,\mu'}\varepsilon_\mu^{(c)}\varepsilon_{\mu'}^{(c)}\)}{The exponent has to vanish together with \((c)\); compare p.~47.}
+\MisItem{135}{Suppl.\enspace 40}{\(\frac12\varepsilon_1^{\prime a_\nu}+\frac12\sum\varepsilon_\mu^{a_\nu}a_{\mu,1}\)}{\(\frac12\varepsilon_1^{\prime a_\nu}\pi i+\frac12\sum\varepsilon_\mu^{a_\nu}a_{\mu,1}\)}{A half period; complete on p.~46.}
+\MisItem{136}{Suppl.\enspace 46}{\((a_1)+(a_2)\cdots+(a_{2p+1})\)}{\((a_1)+(a_2)+\cdots+(a_{2p+1})\)}{A sum.}
+\MisItem{137}{Suppl.\enspace 49}{\(\prod^{p-1-2m}(z-a)\)}{\(\sqrt{\prod^{p-1-2m}(z-a)}\)}{The root of the product is meant; see (1) on p.~35 (Probable.)}
+\MisItem{138}{Suppl.\enspace 50}{\(\varepsilon_{\mu,\mu'}^{a_\nu}\)}{\(\varepsilon_{\mu'}^{a_\nu}\)}{A characteristic has one number for each cross-cut; so on p.~46.}
+\MisItem{139}{Suppl.\enspace 58}{\((k'),(l),(m')\)}{\((k'),(l'),(m')\)}{\((l^{\prime})=(n)+(k)+(m)\) by p.~55.}
+\MisItem{140}{Suppl.\enspace 72}{\(s^\alpha(1-s)^b(1-xs)^c\)}{\(s^a(1-s)^b(1-xs)^c\)}{The integrand is that of \(P(a,b,c,x)\).}
+\MisItem{141}{Suppl.\enspace 73}{\(\frac{\partial P(d,c,b,x)}{\partial a}\)}{\(\frac{\partial P(a,b,c,x)}{\partial a}\)}{The derivative that the next display computes.}
 \ApFinish{rie-mis-7}
+\ApBegin{rie-mis-8}{1}{Misprints   Suppl. 74--Suppl. 106}{Riemann\enspace / \enspace 8 / 9}
+\MisLabel
+\MisItem{142}{Suppl.\enspace 74}{\(\frac{(-1)^m}{\varPi(-1-b)\,\varPi(-1-c)}\)}{\(\frac{(-1)^{m-1}}{\varPi(-1-b)\,\varPi(-1-c)}\)}{The part with the finite sum is subtracted, and the derivative of \(\frac{\sin\pi(c+d)}{\pi}\) is \((-1)^m\).}
+\MisItem{143}{Suppl.\enspace 74}{\((-1)^n\,\frac{\varPi(n+a)\cdots}{\varPi(m+n)}\,x^n\)}{\((-1)^{n-1}\,\frac{\varPi(n+a)\cdots}{\varPi(m+n)}\,x^n\)}{Follows from the sign of the finite sum above.}
+\MisItem{144}{Suppl.\enspace 75}{\(P_8\)}{\(P_4\)}{After \(P_1,P_2,P_3\) comes the fourth integral.}
+\MisItem{145}{Suppl.\enspace 75}{\(F(\delta+1,-\beta,\gamma+\delta+2,x)\)}{\(F(\delta+1,-\alpha,\gamma+\delta+2,x)\)}{The second parameter becomes \(\beta+\gamma+\delta+2=-\alpha\).}
+\MisItem{146}{Suppl.\enspace 78}{\(x^{\alpha-\alpha_{\prime}}\)}{\(x^{\alpha-\alpha'}\)}{The quotient of two series that begin with \(x^{\alpha}\) and \(x^{\alpha^{\prime}}\).}
+\MisItem{147}{Suppl.\enspace 79}{\(\frac{dz}{dx}=\frac{Y_1Y_2'-Y_2Y_1'}{Y_2{}^2}\)}{\(\frac{dz}{dx}=-\frac{Y_1Y_2'-Y_2Y_1'}{Y_2{}^2}\)}{On p.~78 \(z\) is the quotient \(\frac{Y_1}{Y_2}\).}
+\MisItem{148}{Suppl.\enspace 80}{\(d\varTheta^2+\sin\varTheta^2d\varphi\)}{\(d\varTheta^2+\sin\varTheta^2d\varphi^2\)}{So in the ratio below.}
+\MisItem{149}{Suppl.\enspace 81}{\(1/c'\)}{\(-1/c'\)}{Opposite points of the sphere have the values \(c\) and \(-1/c^{\prime}\); so on p.~309 of the Works.}
+\MisItem{150}{Suppl.\enspace 86}{herührende}{herrührende}{}
+\MisItem{151}{Suppl.\enspace 87}{\((1-xs)^{\alpha-\beta-\gamma}\)}{\((1-xs)^{-\alpha-\beta'-\gamma}\)}{So in the formula on p.~70 and on p.~81 of the Works.}
+\MisItem{152}{Suppl.\enspace 89}{\(\frac{d}{ds}(v(\alpha-1)f'(s)+g(s))\)}{\(\frac{d}{ds}(v((\alpha-1)f'(s)+g(s)))\)}{As in the expression three lines below.}
+\MisItem{153}{Suppl.\enspace 91}{\(-\frac{1}{\pi}\log k^2\)}{\(-\frac{1}{\pi}K\log k^2\)}{\(K^{\prime}\) grows like \(-\frac12\log k^2\), and \(K=\frac{\pi}{2}\) for \(k^2=0\) (Probable.)}
+\MisItem{154}{Suppl.\enspace 97}{\((ab)[(cd)-(ca)-(cb)]\)}{\((ab)[(cd)-(ca)-(cb)]^2\)}{All terms are of the third degree.}
+\MisItem{155}{Suppl.\enspace 102}{\(-2(13)\) in the row (43), column \(\alpha\)}{\(+2(13)\)}{Worked out from the first table; the row (12) has the same change.}
+\MisItem{156}{Suppl.\enspace 102}{\(-2(23)\) in the row (24), column \(\alpha\)}{\(+2(23)\)}{Worked out from the first table.}
+\MisItem{157}{Suppl.\enspace 102}{\(-2(23)\) in the row (24), column \(\beta\)}{\(+2(23)\)}{Worked out from the first table.}
+\MisItem{158}{Suppl.\enspace 105}{Göttingen, Januar 1865}{Pisa, Januar 1865}{So on p.~108 for the same sheet; Riemann was in Italy at the time.}
+\MisItem{159}{Suppl.\enspace 106}{\(b_\nu^{(\alpha+\beta)}\)}{\(b_{\nu'}^{(\alpha+\beta)}\)}{The modulus \(c_{\nu,\nu^{\prime}}^{(\beta)}\) has two indices.}
+\ApFinish{rie-mis-8}
+\ApBegin{rie-mis-9}{1}{Misprints   Suppl. 106--Paris 125}{Riemann\enspace / \enspace 9 / 9}
+\MisLabel
+\MisItem{160}{Suppl.\enspace 106}{\(w_\nu^{(\alpha+\beta)}\)}{\(w_{\nu'}^{(\alpha+\beta)}\)}{The modulus \(c_{\nu^{\prime},\nu}^{(-\beta)}\) has two indices.}
+\MisItem{161}{Suppl.\enspace 106}{\(b'_\mu\)}{\(b_\mu\)}{The cuts of \(P\) are \(a_\nu\), \(b_\nu\) (Probable.)}
+\MisItem{162}{Suppl.\enspace 106}{umgeändert}{ungeändert}{The permutation carries the closed system into itself.}
+\MisItem{163}{Suppl.\enspace 106}{\(a_1^{(3)}\)}{\(a_2^{(3)}\)}{The label under it is \(b_2^{(3)}\).}
+\MisItem{164}{Suppl.\enspace 106}{1}{\(\pi i\)}{The sum of the \(w_\nu^{(\alpha)}\) is \(u_\nu\), which has the modulus \(\pi i\).}
+\MisItem{165}{Suppl.\enspace 107}{\(b_{\nu,\nu'}^{(\alpha)}\)}{\(b_{\nu,\nu'}^{(\varkappa)}\)}{\(\alpha\) is summed over.}
+\MisItem{166}{Suppl.\enspace 107}{\(\nu>1,\cdots,p-1\)}{\(\nu=1,\cdots,p-1\)}{\(\nu\) begins with 1.}
+\MisItem{167}{Paris\enspace XXVII}{pourrrait}{pourrait}{}
+\MisItem{168}{Paris\enspace XXXI}{n'est pas indifférent}{est indifférent}{Klein's German text says that the content remains a matter of indifference (“gleichgültig bleibt”).}
+\MisItem{169}{Paris\enspace 125}{\(z = \gamma\), \(s = \delta\)}{\(z = \delta\), \(s = \gamma\)}{The same exchange as on p.~115 of the Works; below, \(s=\gamma_\rho\), \(z=\delta_\rho\).}
+\ApFinish{rie-mis-9}
+\ApBegin{rie-clifford}{0}{An earlier translation beside ours}{Riemann\enspace / \enspace 1 / 2}
+\ApStart\fontsize{10.5}{12.9}\selectfont
+{\small William Kingdon Clifford translated Riemann's lecture on the hypotheses of geometry (paper XIII) for \emph{Nature} 8 (1873), nos.~183 and 184, pp.~14--17, 36, 37; the translation stands again in his \emph{Mathematical Papers} (1882), pp.~55--71, and is quoted from there. Our translator was not given it. The page numbers lead to our English.\par}\vspace{8pt}
+\noindent\ApCol{.483}{\sffamily\bfseries\footnotesize\color{AppInk}Clifford, 1873}\hfill\ApCol{.483}{\sffamily\bfseries\footnotesize\color{AppInk}This edition}\par\vspace{3pt}\ApRule\vspace{6.5pt}
+\noindent\ApCol{.483}{It is known that geometry assumes, as things given, both the notion of space and the first principles of constructions in space. She gives definitions of them which are merely nominal, while the true determinations appear in the form of axioms. The relation of these assumptions remains consequently in darkness; we neither perceive whether and how far their connection is necessary, nor, \emph{a priori}, whether it is possible.\enspace{\footnotesize\sffamily (p.~55)}}\hfill\ApCol{.483}{As we know, geometry takes both the concept of space and the first fundamental concepts for constructions in space as given. It gives only nominal definitions of them, while what really determines them appears in the form of axioms. How these assumptions are related is left in the dark; we do not see whether, and how far, their connection is necessary, nor, a priori, whether it is possible.\enspace{\footnotesize\sffamily (\ApGo{rie-en-R-0288}{Works 272})}}\par\vspace{6.5pt}\ApRule\vspace{6.5pt}
+\noindent\ApCol{.483}{These matters of fact are---like all matters of fact---not necessary, but only of empirical certainty; they are hypotheses. We may therefore investigate their probability, which within the limits of observation is of course very great, and inquire about the justice of their extension beyond the limits of observation, on the side both of the infinitely great and of the infinitely small.\enspace{\footnotesize\sffamily (p.~56)}}\hfill\ApCol{.483}{Like all facts, these facts are not necessary, but only empirically certain; they are hypotheses; so we can investigate their probability, which within the limits of observation is admittedly very high, and judge from it whether they may be extended beyond the limits of observation, toward the immeasurably large as well as toward the immeasurably small.\enspace{\footnotesize\sffamily (\ApGo{rie-en-R-0289}{Works 273})}}\par\vspace{6.5pt}\ApRule\vspace{6.5pt}
+\noindent\ApCol{.483}{On the other hand, so few and far between are the occasions for forming notions whose specialisations make up a \emph{continuous} manifoldness, that the only simple notions whose specialisations form a multiply extended manifoldness are the positions of perceived objects and colours. More frequent occasions for the creation and development of these notions occur first in the higher mathematic.\enspace{\footnotesize\sffamily (p.~57)}}\hfill\ApCol{.483}{By contrast, occasions for forming concepts whose modes of determination form a continuous manifold are so rare in ordinary life that colors and the positions of objects of sense are probably the only simple concepts whose modes of determination form a multiply extended manifold. It is only in higher mathematics that there is more frequent occasion to create and develop these concepts.\enspace{\footnotesize\sffamily (\ApGo{rie-en-R-0290}{Works 274})}}\par\vspace{6.5pt}\ApRule\vspace{6.5pt}
+\ApFinish{rie-clifford}
+\ApBegin{rie-clifford-2}{1}{An earlier translation beside ours, continued}{Riemann\enspace / \enspace 2 / 2}
+\ApStart\fontsize{10.5}{12.9}\selectfont
+\noindent\ApCol{.483}{\sffamily\bfseries\footnotesize\color{AppInk}Clifford, 1873}\hfill\ApCol{.483}{\sffamily\bfseries\footnotesize\color{AppInk}This edition}\par\vspace{3pt}\ApRule\vspace{6.5pt}
+\noindent\ApCol{.483}{In the extension of space-construction to the infinitely great, we must distinguish between \emph{unboundedness} and \emph{infinite extent}, the former belongs to the extent relations, the latter to the measure-relations. That space is an unbounded three-fold manifoldness, is an assumption which is developed by every conception of the outer world; according to which every instant the region of real perception is completed and the possible positions of a sought object are constructed, and which by these applications is for ever confirming itself. The unboundedness of space possesses in this way a greater empirical certainty than any external experience.\enspace{\footnotesize\sffamily (p.~67)}}\hfill\ApCol{.483}{In extending spatial constructions into the immeasurably large, we must distinguish unboundedness from infinity: the former belongs to relations of extension, the latter to metric relations. That space is an unbounded triply extended manifold is an assumption used in every conception of the external world. It is by this assumption that at every moment we fill out the domain of actual perceptions and construct the possible positions of an object we are looking for, and in these uses it is continually confirmed. The unboundedness of space therefore has greater empirical certainty than any external experience.\enspace{\footnotesize\sffamily (\ApGo{rie-en-R-0300}{Works 284})}}\par\vspace{6.5pt}\ApRule\vspace{6.5pt}
+\noindent\ApCol{.483}{Either therefore the reality which underlies space must form a discrete manifoldness, or we must seek the ground of its metric relations outside it, in binding forces which act upon it.\enspace{\footnotesize\sffamily (p.~69)}}\hfill\ApCol{.483}{Thus either the reality underlying space must form a discrete manifold, or the ground of the metric relations must be sought outside it, in binding forces acting on it.\enspace{\footnotesize\sffamily (\ApGo{rie-en-R-0302}{Works 286})}}\par\vspace{6.5pt}\ApRule\vspace{6.5pt}
+\noindent\ApCol{.483}{This leads us into the domain of another science, of physic, into which the object of this work does not allow us to go to-day.\enspace{\footnotesize\sffamily (p.~69)}}\hfill\ApCol{.483}{This leads us across into the domain of another science, the domain of physics, which the nature of today's occasion hardly allows us to enter.\enspace{\footnotesize\sffamily (\ApGo{rie-en-R-0302}{Works 286})}}\par\vspace{6.5pt}\ApRule\vspace{6.5pt}
+\vspace{8pt}{\sffamily\bfseries\color{AppInk}What the translator was asked}\par\vspace{4pt}
+\noindent The English is by an AI model, GPT-6.2 Sol. It had the whole text around every paragraph, a glossary and instructions of about three pages. Their main points: every sentence is translated in full, and nothing is added. The voice stays the author's: the translator is to imagine the author speaking today, so that a reader of today understands every sentence at once. The original imagery stays. The English is exactly as formal as the author meant to sound. Technical terms follow the glossary. The displayed formulas are put back by a program, which also compares the others with the original. The full instructions are in the file \mbox{how\_it\_was\_made.yaml}, which goes with this edition.\par
+\ApFinish{rie-clifford-2}
 \endgroup
