@@ -1,0 +1,319 @@
+number	original	English	page of the print	works in English, remarks
+1	Grössenoperationen	operations on quantities	Works 3	[1]
+2	Differentialquotient	differential quotient	Works 4	[2]; The derivative is introduced here as a quotient of differentials.
+3	Abbildung	mapping	Works 5	[3]
+4	Flächentheile	parts of the surface	Works 7	[4]
+5	Windungspunkt	winding point	Works 8	[5]; An m-sheet winding has order m$-$1.
+6	einfach zusammenhängend	simply connected	Works 9	[6]
+7	Flächentheile	parts of the surface	Works 9	[4]
+8	Querschnitt	cross-cut	Works 9	[7]
+9	Querschnitte	cross-cuts	Works 9	[7]
+10	Ordnung des Zusammenhangs	order of connectivity	Works 11	[6]
+11	Zweigpunkt	branch point	Works 18	[8]
+12	schlicht	sheetwise	Works 28	[4]; The surface may have several sheets.
+13	Grenzbedingung	boundary condition	Works 33	[9]
+14	Grenz- und Unstetigkeitsbedingungen	boundary and discontinuity conditions	Works 39	[3]
+15	Dirichlet’sches Princip	Dirichlet’s principle	Works 47	[9]
+16	disponible Ladung	available charge	Works 49	[10]
+17	Rückstand	residual charge	Works 49	[10]
+18	Spannungselectricität	electrostatic charge	Works 49	[11]
+19	ponderabel	ponderable	Works 50	[12]
+20	phoronomische Gleichung	phoronomic equation	Works 51	[13]; In this context, the continuity equation for electric charge.
+21	Stromausgleichung	steady current	Works 52	[14]
+22	Spannung	tension	Works 53	[15]; Here, the scalar electric potential.
+23	Bleisuperoxyd	lead peroxide	Works 55	[16]; Lead dioxide, PbO₂.
+24	Neusilber	German silver	Works 55	[16]
+25	Nobili’schen Farbenringe	Nobili’s colored rings	Works 55	[16]
+26	Einströmungspunkt	point of inflow	Works 56	[17]
+27	halbconvergent	semiconvergent	Works 59	[18]; Here, asymptotic series.
+28	Cylinderfunctionen	cylinder functions	Works 65	[19]
+29	einändrig oder monodrom	single-valued or monodromic	Works 68	[8]
+30	Verzweigungswerth	branch value	Works 68	[20]
+31	Grössengebiete	domains of quantities	Works 70	[21]
+32	Ufer	bank	Works 71	[22]
+33	Transcendente	transcendental function	Works 77	[21]
+34	Blatt	sheet	Works 90	[5]
+35	Verzweigungsstelle	branch place	Works 90	[5]
+36	vollständiges Differential	exact differential	Works 91	[23]; Here, locally exact (closed in modern terminology).
+37	Querschnitt	cross-cut	Works 93	[7]
+38	Grenz- und Unstetigkeitsbedingungen	boundary conditions and conditions of discontinuity	Works 96	[24]; The title spells out the two sets of conditions. Compare p. 39.
+39	unstetig von der ersten Art / unstetig von der zweiten Art	discontinuous of the first kind / discontinuous of the second kind	Works 98	[24]; The distinction here concerns finiteness of the Dirichlet integral.
+40	unendlich klein von der ersten Ordnung	infinitely small of the first order	Works 103	[2]
+41	Integrale erster Gattung	integrals of the first kind	Works 105	[25]
+42	Periodicitätsmoduln	moduli of periodicity	Works 105	[26]; Periods in modern terminology.
+43	Integrale dritter Gattung	integrals of the third kind	Works 106	[25]
+44	Integrale zweiter Gattung	integrals of the second kind	Works 106	[25]
+45	Verzweigungspunkt	branch point	Works 110	[8]
+46	Windungspunkt	winding point	Works 110	[5]
+47	Klasse	class	Works 119	[25]
+48	Moduln	moduli	Works 120	[25]
+49	congruent	congruent	Works 125	[27]; Congruence with respect to the period lattice.
+50	Stellenzeiger	indices	Works 127	[27]
+51	complexen Veränderlichen	complex variable	Works 145	[28]
+52	Function	function	Works 145	[28]
+53	Häufigkeit	frequency	Works 145	[29]
+54	Häufigkeit der Primzahlen	frequency of prime numbers	Works 145	[29]
+55	Primzahlen	Prime Numbers	Works 145	[28]
+56	Product	product	Works 145	[28]
+57	reelle Theil	real part	Works 145	[28]
+58	einwerthig	single-valued	Works 146	[28]
+59	Grössengebiet	domain of quantities	Works 146	[28]
+60	Unstetigkeitswerth	value of discontinuity	Works 146	[28]; Value of the variable at which the integrand is discontinuous.
+61	vieldeutigen Function	many-valued function	Works 146	[28]
+62	Potenzen von tt	powers of tt	Works 147	[28]; The notation tt denotes t².
+63	Dichtigkeit	density	Works 148	[28]
+64	Dichtigkeit der Wurzeln	density of the roots	Works 148	[28]
+65	Wurzeln	roots	Works 148	[28]
+66	sprungweise Aenderung	jump	Works 149	[28]
+67	Arcus	argument	Works 151	[28]
+68	nicht periodischen Glieder	nonperiodic terms	Works 152	[28]
+69	Combinationstönen	combination tones	Works 156	[30]
+70	ebener Luftwellen von endlicher Schwingungsweite	Plane Air Waves of Finite Amplitude	Works 156	[30]
+71	specifische Wärme	specific heat	Works 157	[31]
+72	mechanische Aequivalent der Wärme	mechanical equivalent of heat	Works 158	[31]
+73	vollständiges Differential	exact differential	Works 160	[32]
+74	Gleichgewichtsstörung	disturbance of equilibrium	Works 163	[30]
+75	Verdichtungsstösse	compression shocks	Works 164	[30]
+76	Verdichtungswellen	compression waves	Works 164	[30]
+77	Verdünnungswellen	rarefaction waves	Works 164	[30]
+78	Unstetigkeitsstelle	place of discontinuity	Works 165	[33]; Here the discontinuity moves with the shock.
+79	Grenzbedingungen	boundary conditions	Works 172	[30]
+80	Quadratur	quadrature	Works 174	[30]
+81	Klang	timbre	Works 178	[34]
+82	gleichartigen flüssigen Ellipsoides	homogeneous fluid ellipsoid	Works 182	[35]
+83	Hauptaxen	principal axes	Works 182	[36]
+84	augenblicklichen Rotationen	instantaneous rotations	Works 187	[36]
+85	Erhaltung der Flächen	conservation of areas	Works 189	[37]; Historical expression for conservation of angular momentum.
+86	Erhaltung der Rotation	conservation of rotation	Works 189	[38]
+87	lebendigen Kraft	vis viva	Works 190	[37]
+88	unveränderlichen Ebene	invariable plane	Works 191	[37]
+89	Reciprocitätssatz	reciprocity theorem	Works 193	[35]; Dedekind’s theorem concerning adjoint ellipsoidal motions.
+90	Hauptschnitte	principal section	Works 201	[39]
+91	mechanischen Kraft	mechanical energy	Works 202	[39]
+92	Sattelwerth	saddle value	Works 204	[40]; Value at a saddle point.
+93	Schwingungen	oscillations	Works 205	[36]
+94	Verschwinden	Vanishing	Works 212	[41]
+95	Modulsystemen	systems of moduli	Works 213	[41]; Systems of periods with respect to which the theta congruence is taken.
+96	Querschnitten	cross-cuts	Works 219	[42]
+97	Derivirten	derivatives	Works 224	[43]
+98	Darstellbarkeit	Representability	Works 227	[44]
+99	bestimmten Integrals	Definite Integral	Works 239	[45]
+100	Schwankung	oscillation	Works 240	[46]
+101	Differentialquotient	derivative	Works 248	[47]
+102	Maxima und Minima	maxima and minima	Works 260	[47]
+103	mehrfach ausgedehnte Grösse	multiply extended magnitude	Works 272	[48]
+104	Bestimmungsweisen	modes of determination	Works 273	[48]
+105	Quanta	quanta	Works 274	[48]
+106	Linienelements	line element	Works 277	[48]
+107	eben	flat	Works 278	[48]
+108	Krümmungsmass	measure of curvature	Works 279	[48]
+109	Linienelements	of the line element	Works 280	[48]
+110	Mannigfaltigkeiten	manifolds	Works 280	[48]
+111	vollständiger Differentialien	exact differentials	Works 281	[32]
+112	Unbegrenztheit und Unendlichkeit	unboundedness, infinity	Works 284	[48]
+113	bindenden Kräften	binding forces	Works 286	[48]
+114	Differentialquotienten	derivatives	Works 288	[47]
+115	elektrisches Massentheilchen	electric mass particle	Works 288	[49]; Historical particle model of electricity.
+116	strahlenden Wärme	radiant heat	Works 288	[50]
+117	specifischen Stromintensitäten	specific current intensities	Works 289	[51]; Current intensities per unit cross-sectional area, corresponding to current densities in modern usage.
+118	particulares Integral	particular integral	Works 290	[52]
+119	Fortpflanzungszeit	time of propagation	Works 291	[53]
+120	Grössengebiet	domain of quantities	Works 294	[54]
+121	Modulsystem	system of moduli	Works 294	[54]; A period vector.
+122	Periodicitätsmodul	modulus of periodicity	Works 294	[54]; Here an individual component of a period vector.
+123	Inhalt des periodisch sich wiederholenden Gebiets	measure of the periodically repeated domain	Works 296	[54]; Volume of a fundamental region for the period lattice.
+124	cilindro omogeneo retto ellisoidale	homogeneous right elliptical cylinder	Works 298	[55]
+125	Posto	Putting	Works 299	[56]
+126	valore di diramazione	branch value	Works 299	[57]
+127	via dell’ integrazione	path of integration	Works 299	[58]
+128	Fläche vom kleinsten Inhalt	Surface of Least Area	Works 301	[59]
+129	Functionaldeterminante	functional determinant	Works 302	[60]; Jacobian determinant.
+130	Querschnitte	cross-cuts	Works 302	[61]
+131	Poldistanz	polar distance	Works 304	[62]
+132	vollständiges Differential	exact differential	Works 306	[52]
+133	in den kleinsten Theilen ähnlich	similar to one another in their smallest parts	Works 308	[63]; An expression for infinitesimal similarity (conformality).
+134	Linearelement	line element	Works 308	[64]
+135	Krümmungsmass	measure of curvature	Works 311	[64]; Gaussian curvature.
+136	Arcus	argument	Works 312	[58]
+137	ganze Function	polynomial	Works 316	[65]
+138	ganze Function	polynomial	Works 317	[65]
+139	einändrig	single-valued	Works 323	[58]
+140	Hebung	cancellation	Works 330	[66]
+141	elliptischen Integrale erster Gattung	elliptic integrals of the first kind	Works 333	[67]
+142	conforme Abbildung	conformal mapping	Works 335	[63]
+143	feineren Sinnesorgane	More Delicate Sense Organs	Works 338	[68]
+144	psychophysische	psychophysical	Works 338	[68]; The adjective refers back to Grundlage (foundation).
+145	Bogengängen	semicircular canals	Works 341	[69]
+146	Klang	timbre	Works 342	[70]
+147	Klangcurve	timbre curve	Works 342	[71]; Riemann’s term for a curve defined using the logarithm of the rate of pressure change or of its square.
+148	Labyrinthwasser	labyrinth fluid	Works 342	[69]; The rendering 'fluid of the labyrinth’ is also used on this page.
+149	Paukenhöhle	tympanic cavity	Works 342	[69]
+150	Steigbügelplatte	footplate of the stapes	Works 344	[69]
+151	Schneckenfenster	cochlear window	Works 345	[69]; Round window.
+152	Vorhofsfenster	vestibular window	Works 345	[69]; Oval window.
+153	Ambos-Paukengelenk	incudotympanic articulation	Works 346	[72]
+154	Pyramidenknochen	petrous pyramid	Works 346	[69]; Petrous portion of the temporal bone.
+155	Ambos-Hammergelenk	incudomalleolar joint	Works 347	[69]
+156	hinteren Paukenfelltasche	posterior pouch of the tympanic membrane	Works 350	[73]
+157	Linsenbeines	lenticular bone	Works 350	[74]; The lenticular process of the incus in modern anatomical terminology.
+158	Differentialquotienten	derivatives	Works 353	[52]; The historical name for derivatives in the discussion of orders of differentiation.
+159	Ableitung	derivation / derivative	Works 354	[75]; The operation itself and its result, respectively.
+160	System von Werthen	system of values	Works 362	[75]
+161	correspondirende Werthe	corresponding values	Works 364	[75]
+162	electrischen Bindungsapparaten	electrical condensers	Works 367	[51]
+163	Spannungselectricität	electrostatic charge	Works 368	[76]; The same word as on p. 49. Here the excess or deficiency of electricity varies in time.
+164	Stromintensität	current intensity	Works 368	[51]; In the stated equations the term is used for a vector whose components correspond to current densities.
+165	antelectrische Kraft	antielectric force	Works 370	[76]; A coefficient introduced by Riemann in his theory of electricity.
+166	Rückstandsbildung	formation of residual charge	Works 371	[77]
+167	disponible Ladung	available charge	Works 373	[76]
+168	verborgene Rückstand	latent residual charge	Works 373	[77]
+169	Beharrungszustandes	steady state	Works 377	[51]
+170	Verzweigungswerthe	branch values	Works 379	[57]
+171	Coefficientensystems	system of coefficients	Works 380	[78]; Matrix of a linear substitution.
+172	einändrig	single-valued	Works 381	[58]
+173	ganze Functionen	polynomials	Works 384	[65]; The coefficients are polynomials in x.
+174	conductibilitates resultantes	resultant conductivities	Works 392	[79]; Coefficients of the conductivity tensor.
+175	formae adjunctae	adjoint forms	Works 393	[78]
+176	expressiones characteristicas	characteristic expressions	Works 395	[79]
+177	mensura curvaturae	measure of curvature	Works 403	[64]
+178	kürzesten Linien	shortest lines	Works 405	[80]; Geodesics in this context.
+179	Centralcoordinaten	central coordinates	Works 406	[80]; Corresponding to normal coordinates after normalization of the quadratic form at the centre.
+180	ridotta	convergent	Works 424	[81]
+181	indice del valore complesso	point representing the complex value	Works 425	[61]
+182	rami	branches	Works 425	[58]
+183	Integrationsweg	path of integration	Works 428	[58]
+184	Potentialfunction	potential function	Works 431	[82]
+185	Grenzflächen der Convergenz	limiting surfaces of convergence	Works 432	[83]; The boundaries of the convergence regions of the indicated expansions.
+186	Kugelfunctionen	spherical harmonics	Works 432	[83]
+187	complexen Grösse	complex quantity	Works 433	[84]
+188	particularen Integralen	particular integrals	Works 435	[85]; Particular solutions of the differential equation.
+189	ganze elliptische Integrale	complete elliptic integrals	Works 436	[86]
+190	viertes Element	fourth element	Works 436	[87]; The argument z of the Gauss hypergeometric series, in historical terminology.
+191	elliptische Coordinate	elliptic coordinates	Works 437	[88]; Three-dimensional ellipsoidal coordinates in modern terminology.
+192	Leitungsfähigkeit	conductivity	Works 437	[89]; Thermal conductivity in the heat equation.
+193	Wärmebewegung	motion of heat	Works 437	[90]
+194	einfach ausgebreiteten	single-sheeted	Works 440	[91]
+195	Erzeugenden	generators	Works 440	[92]; The straight rulings of the cylindrical surface.
+196	Periodicitätsmoduln	moduli of periodicity	Works 441	[91]; Periods of an integral.
+197	conjugirt imaginäre Grössen	complex conjugate quantities	Works 442	[84]
+198	conjugirt imaginären Werth	complex conjugate value	Works 442	[84]
+199	harmonischen Pol	harmonic pole	Works 442	[93]; The point obtained by inversion in the indicated circle.
+200	Fläche vom kleinsten Inhalt	surface of least area	Works 445	[94]
+201	Querschnitt	cross-cut	Works 446	[91]
+202	Umkehrpunkt der Normale	point at which the normal reverses its direction of motion	Works 446	[95]; In the spherical image of the normal along a side of the polygon.
+203	Modulfunctionen	Modular Functions	Works 455	[96]
+204	numerus surdus	irrational number	Works 457	[97]; Latin terminology.
+205	complexe Periodenverhältniss	complex ratio of periods	Works 466	[98]
+206	Erläuterungen	explanations	Works 466	[98]; Richard Dedekind’s commentary on Riemann’s fragments XXVIII.
+207	relativen Primzahlen	relatively prime numbers	Works 469	[97]
+208	complementären Transformation	complementary transformation	Works 470	[96]; The period-ratio transformation $\omega$ $\mapsto$ $-$1/$\omega$.
+209	vollständiges Restsystem	complete residue system	Works 472	[98]
+210	Gefährte (socius)	companion (socius)	Works 476	[99]; A fraction with the same denominator and numerator the inverse of the given numerator modulo that denominator.
+211	begrenzend	bounding	Works 479	[100]; Constituting a boundary in the ambient space.
+212	Einstreck	one-dimensional extent	Works 479	[100]; Riemann’s historical vocabulary for dimensional pieces in analysis situs.
+213	n-Streck	n-dimensional extent	Works 479	[100]; Riemann’s historical vocabulary for dimensional pieces in analysis situs.
+214	Zweistrecks	two-dimensional extent	Works 479	[100]; Riemann’s historical vocabulary for dimensional pieces in analysis situs.
+215	Zusammenhang	connectivity	Works 480	[100]; Degree of connectivity in the specified dimension in this fragment.
+216	Vielstreck	multidimensional extent	Works 481	[100]; Riemann’s historical vocabulary for dimensional pieces in analysis situs.
+217	p-fach unendlichen Theta-Reihe	p-fold Infinite Theta Series	Works 483	[101]; The multiple theta series now commonly called the Riemann theta function.
+218	Functionaldeterminante	functional determinant	Works 485	[102]; Jacobian determinant.
+219	Abel’sche Functionen	Abelian functions	Works 488	[103]; Here Riemann uses the term for locally defined radical functions formed as square roots.
+220	Charakteristik	characteristic	Works 488	[101]
+221	ganze Function	polynomial	Works 491	[65]
+222	Gruppencharakteristik	group characteristic	Works 494	[103]; The componentwise sum modulo two of the characteristics of the pair.
+223	Moduln der Classe	moduli of the class	Works 504	[103]
+224	Eidolologie	eidolology	Works 508	[104]; Herbart’s study of the possibility and limits of knowledge, also called eidology.
+225	Erkenntnisstheorie	epistemology	Works 508	[105]
+226	Naturphilosophie	natural philosophy	Works 508	[106]
+227	Synechologie	synechology	Works 508	[107]; Herbart’s metaphysical study concerned with continuity, space and time.
+228	Geistesmasse	mental mass	Works 509	[108]; Riemann’s historical philosophical terminology.
+229	materiellen Trägers	material bearer	Works 509	[109]
+230	Vorstellungen	ideas	Works 509	[110]
+231	Erdseele	soul of the earth	Works 511	[111]; The historical philosophical conception discussed by Riemann in connection with Fechner.
+232	Zweckmässigkeit	purposiveness	Works 511	[112]
+233	elastischen Flüssigkeiten	elastic fluids	Works 513	[113]; Historical term for gases, distinguished from liquid fluids.
+234	Beseeltheit eines Dinges	that a thing possesses a soul	Works 515	[111]
+235	Zweck- und Wirkungsbezügen	relations of end and effect	Works 516	[109]
+236	Weltregierung	government of the world	Works 518	[114]; In these notes associated with a God acting in time.
+237	Willkür	free choice	Works 518	[115]
+238	Grenzmethode	method of limits	Works 519	[116]
+239	Correlativbegriffen	correlative concepts	Works 520	[116]
+240	Erklärungsweisen	modes of explanation	Works 521	[109]
+241	quantitative Verhältnisse	quantitative relations	Works 523	[109]
+242	Agens	agent	Works 524	[117]
+243	Realgrund	real ground	Works 524	[118]
+244	Trägheitsgesetz	law of inertia	Works 525	[109]
+245	Molecularmechanik	Molecular Mechanics	Works 526	[109]
+246	Gesammtaction	total action	Works 528	[109]
+247	ponderablen Atome	ponderable atoms	Works 529	[109]; Atoms of the ordinary mass-bearing matter in Riemann’s historical distinction.
+248	raumerfüllende Stoff	space-filling substance	Works 529	[109]; Riemann’s hypothetical medium in this natural-philosophical fragment.
+249	Hauptdilatationen	principal dilatations	Works 530	[119]; The quantities G₁ $-$ 1, G₂ $-$ 1, G₃ $-$ 1 defined in the fragment.
+250	Kraftmoment	moment of force	Works 531	[109]; Here used in the expression for a change of shape of a particle of substance.
+251	strahlende Wärme	radiant heat	Works 532	[109]
+252	beschleunigende Kraft	accelerating force	Works 533	[109]; The field quantity that produces the same acceleration at a point in space for each mass placed there.
+253	Potentialfunction	potential function	Works 534	[82]
+254	Wellensystem	system of waves	Works 536	[109]
+255	vollständigen Differential	exact differential	Works 538	[82]
+256	Habilitation	habilitation	Works 546	[120]; Postdoctoral university qualification for independent teaching.
+257	Privatdocent	Privatdozent	Works 546	[121]; Historical academic status of a lecturer authorized to teach independently.
+258	electrischen Rückstand	residual charge	Works 548	[122]
+259	Probevorlesung	trial lecture	Works 548	[120]
+260	ausserordentlichen Professor	extraordinary professor	Works 551	[121]; Historical German academic rank.
+261	Abel’schen Functionen	Abelian functions	Works 552	[103]
+262	ordentlichen Professor	ordinary professor	Works 554	[121]; Historical academic rank of a full professor.
+263	Preisaufgabe	prize problem	Works 555	[123]
+264	Verschwinden der Theta-Functionen	vanishing of the theta functions	Works 556	[103]
+265	Periodizitätsmoduln	moduli of periodicity	Suppl. 1	[124]
+266	Zerlegung	decomposition	Suppl. 1	[125]
+267	Charakteristik	characteristic	Suppl. 7	[126]
+268	Querschnitte	cross-cuts	Suppl. 10	[127]
+269	ganze Funktionen	polynomials	Suppl. 12	[65]; The degrees are given explicitly.
+270	zusammenhängenden	connected	Suppl. 12	[127]
+271	Dimension	degree	Suppl. 15	[128]; Degree of a polynomial in this context.
+272	Gruppencharakteristik	group characteristic	Suppl. 20	[129]; Characteristic encoding a system of factors under continuation across the cuts.
+273	zur selben Gruppe gehörig	members of the same group	Suppl. 20	[129]
+274	Klassenmoduln	class moduli	Suppl. 27	[130]
+275	Thetamoduln	theta moduli	Suppl. 32	[126]; The parameters of theta functions associated with their periods.
+276	Normalintegralen	normal integrals	Suppl. 33	[131]
+277	Integrale erster Gattung	integrals of the first kind	Suppl. 35	[131]
+278	identisch verschwinden	vanish identically	Suppl. 43	[132]
+279	azygetisch	azygetic	Suppl. 60	[129]
+280	Funktionaldeterminante	functional determinant	Suppl. 64	[133]; A Jacobian determinant.
+281	Verzweigungspunkt	branch point	Suppl. 67	[134]
+282	logarithmischer Integrale	logarithmic integrals	Suppl. 68	[134]; In this passage the integrals of the differential equation with logarithmic terms.
+283	bestimmte Integrale	Definite Integrals	Suppl. 69	[135]
+284	Umlauf	circuit	Suppl. 69	[136]; A closed path traversed around a point.
+285	lineare Verbindung	linear combination	Suppl. 70	[134]
+286	Doppelumlaufintegrale	double-circuit integrals	Suppl. 74	[136]; Double-loop contour integrals of the Pochhammer type.
+287	partikuläre Lösungen	particular solutions	Suppl. 77	[134]
+288	ganzen elliptischen Integrale	complete elliptic integrals	Suppl. 80	[137]
+289	vollständiges Differential	exact differential	Suppl. 80	[138]
+290	Exponentendifferenzen	differences of exponents	Suppl. 82	[139]
+291	symmetrisch-kongruente sphärische Dreiecke	symmetrically congruent spherical triangles	Suppl. 82	[134]; Triangles corresponding by reflection across a common side.
+292	ganze rationale Funktion	polynomial	Suppl. 83	[65]
+293	Kreisbogendreiecken	circular-arc triangles	Suppl. 94	[134]
+294	Klassenmoduln	class moduli	Suppl. 95	[130]
+295	Mathematische Noten	Mathematical Notes	Suppl. 95	[140]
+296	Doppeltangenten	bitangents	Suppl. 97	[141]
+297	Schnittkurve	curve of intersection	Suppl. 99	[142]
+298	totalen einfachen Differentials	total simple differential	Suppl. 99	[143]
+299	Verzweigungsschnitte	branch cuts	Suppl. 100	[144]
+300	transcendent normierten	transcendentally normalized	Suppl. 103	[131]; Here the normalization is specified by periods of the integrals of the first kind.
+301	Thetafunktionen	Theta Functions	Suppl. 105	[126]
+302	Periodizitätsmodul	periodicity modulus	Suppl. 106	[124]
+303	Integrallogarithmus	logarithmic integral	Suppl. 110	[145]; The special function li.
+304	semikonvergente Reihen	semiconvergent series	Suppl. 110	[146]; Also called asymptotic series in this usage.
+305	Verzeichnis	List	Suppl. 114	[147]
+306	une fonction uniforme	a single-valued function	Paris IX	[148]
+307	courants permanents	steady currents	Paris XX	[149]
+308	ordre de connexion	order of connectivity	Paris XX	[127]; In this address the order counts the cross-cuts that leave the surface in one piece.
+309	sections transverses	cross-cuts	Paris XX	[127]
+310	surfaces minima	minimal surfaces	Paris XX	[150]
+311	fonctions automorphes	automorphic functions	Paris XXVI	[151]
+312	problème de contour	boundary-value problem	Paris XXIX	[152]
+313	variété triplement étendue	triply extended manifold	Paris XXXI	[153]; A three-dimensional manifold.
+314	fonction entière	polynomial	Paris 125	[65]; Here the finite degree is specified. Compare the German text on p. 115.
+315	fonction uniforme	single-valued function	Paris 125	[43]
+316	points de ramification	branch points	Paris 125	[154]
+317	fonctions algébriques de z ramifiées	algebraic functions of z that branch	Paris 127	[154]
+318	intégrales de deuxième et de troisième espèces	integrals of the second and third kinds	Paris 128	[155]

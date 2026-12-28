@@ -8,7 +8,7 @@ pages with Charles Hermite's preface and Felix Klein's address, and pp. 125–12
 [2612.05001](https://hexagonmath.org/2612.05001); version 3 follows there when version 2 is public.
 
 The original stands first and the English after it. The contents lead to both languages, and a page number of the print in the margin opens the same place in the other language.
-An appendix gives a guide to the notation, a glossary with references, the misprints of the print and the sources.
+An appendix gives a guide to the notation, a glossary with references, the misprints of the print and the sources. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 ## What is new in version 3
 
