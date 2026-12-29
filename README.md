@@ -7,6 +7,8 @@ pages with Charles Hermite's preface and Felix Klein's address, and pp. 125–12
 **Reader, version 3, 24 December 2026:** [PDF](pdf/Riemann_Collected_Works_Original_and_English.pdf) (1,026 pages) · [LaTeX source](tex/). On Hexagon the edition is
 [2612.05001](https://hexagonmath.org/2612.05001); version 3 follows there when version 2 is public.
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Riemann_Works_original_and_English.epub) (EPUB, 2.4 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Riemann_Works_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 The original stands first and the English after it. The contents lead to both languages, and a page number of the print in the margin opens the same place in the other language.
 An appendix gives a guide to the notation, a glossary with references, the misprints of the print and the sources. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
